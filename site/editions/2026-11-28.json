@@ -1,0 +1,104 @@
+{
+  "number": 14,
+  "key": "2026-11-28",
+  "dateLabel": "Saturday, November 28, 2026",
+  "shortDate": "Nov 28, 2026",
+  "newsKey": "2026-11-27",
+  "newsDateLabel": "Friday, November 27, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-11-28T18:14:32.908Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "The Washington Post",
+      "date": "Nov 27",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
+      "lead": "Mexico condemns DEA tip line asking people",
+      "rest": "to report corrupt officials in Sinaloa",
+      "decoys": [
+        "to block Falklands oil drilling project",
+        "and picks a 17-hour trip instead",
+        "in booster seats until age 16"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Digg",
+      "date": "Nov 27",
+      "url": "https://digg.com/ai/h2hp8fjl",
+      "lead": "@taiyasaki congratulates Dr. Goli",
+      "rest": "on 3D reconstruction thesis defense",
+      "decoys": [
+        "to identify online ICE critics",
+        "amid economic and security pressure",
+        "with Anthropic's stance on distillation"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Nbc News",
+      "date": "Nov 27",
+      "url": "https://www.today.com/health/news/kate-middleton-kids-documentary-cancer-recovery-rcna611280",
+      "lead": "Kate Middleton Tearfully Shares How Her Kids Motivated Her",
+      "rest": "During Cancer Recovery in New Doc",
+      "decoys": [
+        "to Fight With the Brakes On",
+        "From Utah Curls to Bouncy Blowouts",
+        "From Texas A&M's Loss to Texas"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Los Angeles Times",
+      "date": "Nov 27",
+      "url": "https://www.latimes.com/world-nation/story/2026-11-27/aclu-seeks-to-block-federal-efforts-to-identify-online-ice-critics",
+      "lead": "ACLU seeks court order blocking Trump administration's efforts",
+      "rest": "to identify online ICE critics",
+      "decoys": [
+        "on 3D reconstruction thesis defense",
+        "on Princess Kate's cancer journey",
+        "to life in intestinal mucus"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Phys.org",
+      "date": "Nov 27",
+      "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
+      "lead": "Researchers explore the use of AI",
+      "rest": "and smart sensors to improve food safety quickly, affordably",
+      "decoys": [
+        "in the UK's top 100 a week after launch",
+        "with a 25-6 victory in the Class 6A final",
+        "in Afghan province, now being called 'goat' or 'grandmother'"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cbs News",
+      "date": "Nov 27",
+      "url": "https://www.cbsnews.com/video/woman-surprises-hospital-valet-who-supported-her-through-cancer-treatment-with-bills-tickets/",
+      "lead": "Woman surprises hospital valet who supported",
+      "rest": "her through cancer treatment with Bills tickets",
+      "decoys": [
+        "USA TODAY Sports Super 25, Week 15",
+        "uncover 92 species in its transformed gardens",
+        "will look like on November 28, 2026"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Wsj",
+      "date": "Nov 27",
+      "url": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews",
+      "lead": "How Starlink Limits Force Ukraine",
+      "rest": "to Fight With the Brakes On",
+      "decoys": [
+        "From Texas A&M's Loss to Texas",
+        "About So Much More Than Balloons",
+        "in Protoplanetary Disks Aren't From Planets"
+      ]
+    }
+  ]
+}

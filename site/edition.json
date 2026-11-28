@@ -1,103 +1,103 @@
 {
-  "number": 13,
-  "key": "2026-11-27",
-  "dateLabel": "Friday, November 27, 2026",
-  "shortDate": "Nov 27, 2026",
-  "newsKey": "2026-11-26",
-  "newsDateLabel": "Thursday, November 26, 2026",
+  "number": 14,
+  "key": "2026-11-28",
+  "dateLabel": "Saturday, November 28, 2026",
+  "shortDate": "Nov 28, 2026",
+  "newsKey": "2026-11-27",
+  "newsDateLabel": "Friday, November 27, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-11-27T19:28:27.137Z",
+  "generatedAt": "2026-11-28T18:14:32.908Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Usnews",
-      "date": "Nov 26",
-      "url": "https://www.usnews.com/news/world/articles/2026-11-26/australia-sanctions-two-people-over-antisemitic-attacks-that-it-blames-on-iran",
-      "lead": "Australia Sanctions Two People",
-      "rest": "Over Antisemitic Attacks That It Blames on Iran",
+      "outlet": "The Washington Post",
+      "date": "Nov 27",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
+      "lead": "Mexico condemns DEA tip line asking people",
+      "rest": "to report corrupt officials in Sinaloa",
       "decoys": [
-        "And 3 Stocks To Watch Heading Into Friday",
-        "in a Star System Used to Calibrate the JWST",
-        "After Netflix Posts Steamy Promo on Thanksgiving"
+        "to block Falklands oil drilling project",
+        "and picks a 17-hour trip instead",
+        "in booster seats until age 16"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Google News",
-      "date": "Nov 26",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNampwYTZjdEU1VXZZUjJNZnNYYXNIWE1NanFFMVFkYVBPc1R5cXl3NGQ1bDBWeXRuQWh0WkJTR0Nmem54SEtZazZvYTNuVEtkb1ViUUhUTk1IcjhlSTh4anV6Y3dybDU1THJfZS1TRmI0MV9ENVNVeXpHaERRXzJBY0lfcmdCeWN5STRRZzFSQnBPdWdOSlpFWWk4WQ?oc=5",
-      "lead": "Scientists Cracked Open a Mars Meteorite",
-      "rest": "And Found a Huge Surprise - ScienceAlert",
+      "outlet": "Digg",
+      "date": "Nov 27",
+      "url": "https://digg.com/ai/h2hp8fjl",
+      "lead": "@taiyasaki congratulates Dr. Goli",
+      "rest": "on 3D reconstruction thesis defense",
       "decoys": [
-        "at the 2026 Guangzhou International Automobile Exhibition",
-        "on Officiating Controversy in Chiefs-Bills Thanksgiving Thriller",
-        "After Netflix Posts Steamy Promo on Thanksgiving"
+        "to identify online ICE critics",
+        "amid economic and security pressure",
+        "with Anthropic's stance on distillation"
       ]
     },
     {
       "section": "Health",
-      "outlet": "The Guardian",
-      "date": "Nov 26",
-      "url": "https://www.theguardian.com/news/audio/2026/nov/27/why-arent-we-having-more-sex-podcast",
-      "lead": "Why aren’t we having",
-      "rest": "more sex? – podcast",
+      "outlet": "Nbc News",
+      "date": "Nov 27",
+      "url": "https://www.today.com/health/news/kate-middleton-kids-documentary-cancer-recovery-rcna611280",
+      "lead": "Kate Middleton Tearfully Shares How Her Kids Motivated Her",
+      "rest": "During Cancer Recovery in New Doc",
       "decoys": [
-        "one hub, zero installs",
-        "beats Baylor, @MarchMadnessMBB reports",
-        "breaks a high press?"
+        "to Fight With the Brakes On",
+        "From Utah Curls to Bouncy Blowouts",
+        "From Texas A&M's Loss to Texas"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Los Angeles Times",
+      "date": "Nov 27",
+      "url": "https://www.latimes.com/world-nation/story/2026-11-27/aclu-seeks-to-block-federal-efforts-to-identify-online-ice-critics",
+      "lead": "ACLU seeks court order blocking Trump administration's efforts",
+      "rest": "to identify online ICE critics",
+      "decoys": [
+        "on 3D reconstruction thesis defense",
+        "on Princess Kate's cancer journey",
+        "to life in intestinal mucus"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Phys.org",
+      "date": "Nov 27",
+      "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
+      "lead": "Researchers explore the use of AI",
+      "rest": "and smart sensors to improve food safety quickly, affordably",
+      "decoys": [
+        "in the UK's top 100 a week after launch",
+        "with a 25-6 victory in the Class 6A final",
+        "in Afghan province, now being called 'goat' or 'grandmother'"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cbs News",
+      "date": "Nov 27",
+      "url": "https://www.cbsnews.com/video/woman-surprises-hospital-valet-who-supported-her-through-cancer-treatment-with-bills-tickets/",
+      "lead": "Woman surprises hospital valet who supported",
+      "rest": "her through cancer treatment with Bills tickets",
+      "decoys": [
+        "USA TODAY Sports Super 25, Week 15",
+        "uncover 92 species in its transformed gardens",
+        "will look like on November 28, 2026"
       ]
     },
     {
       "section": "World",
       "outlet": "Wsj",
-      "date": "Nov 26",
-      "url": "https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697?mod=rss_worldnews",
-      "lead": "The AI Boom Looks Alive",
-      "rest": "and Well in Asia",
+      "date": "Nov 27",
+      "url": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews",
+      "lead": "How Starlink Limits Force Ukraine",
+      "rest": "to Fight With the Brakes On",
       "decoys": [
-        "To Track Hidden Ships",
-        "to a Deployed Marine",
-        "By Coming Out as Gay"
-      ]
-    },
-    {
-      "section": "Science",
-      "outlet": "Business Insider",
-      "date": "Nov 26",
-      "url": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11",
-      "lead": "What smart people are saying",
-      "rest": "about an AI-assisted theory of quantum gravity",
-      "decoys": [
-        "at least 10,000 jobs in AI push",
-        "on Thanksgiving as storm sweeps East Coast",
-        "to consider quitting OPEC earlier this year"
-      ]
-    },
-    {
-      "section": "Health",
-      "outlet": "Cnbc",
-      "date": "Nov 26",
-      "url": "https://www.cnbc.com/video/2026/11/27/good-chance-the-10-year-us-treasury-yield-will-hit-5point5-percent-in-2027.html",
-      "lead": "'Good chance' of 10-year UST yield",
-      "rest": "at 5.5 % in 2027: CreditSights",
-      "decoys": [
-        "and what broke in real wallets",
-        "to try to divide and conquer",
-        "over year in October, CNBC reports"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "Fox News",
-      "date": "Nov 26",
-      "url": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
-      "lead": "Iran accuses Zelenskyy of 'false flag' Kuwait",
-      "rest": "drone strike op to get Trump's attention",
-      "decoys": [
-        "like being pals with Hitler, says Zelensky",
-        "dependability is the key to customer loyalty",
-        "may be most vulnerable to screen time"
+        "From Texas A&M's Loss to Texas",
+        "About So Much More Than Balloons",
+        "in Protoplanetary Disks Aren't From Planets"
       ]
     }
   ]
