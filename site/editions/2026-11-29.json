@@ -1,0 +1,104 @@
+{
+  "number": 15,
+  "key": "2026-11-29",
+  "dateLabel": "Sunday, November 29, 2026",
+  "shortDate": "Nov 29, 2026",
+  "newsKey": "2026-11-28",
+  "newsDateLabel": "Saturday, November 28, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-11-29T18:41:43.982Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "The Guardian",
+      "date": "Nov 28",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "lead": "Greens could become Victoria’s official opposition,",
+      "rest": "leader says, as party doubles its numbers",
+      "decoys": [
+        "CFP committee knows how to fix this",
+        "first government role in half a century",
+        "used Starlink to attack US military bases"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "New York Post",
+      "date": "Nov 28",
+      "url": "https://nypost.com/2026/11/28/health/drug-ads-can-sway-ais-medical-advice-study-finds/",
+      "lead": "Drug ads can sway AI’s medical advice,",
+      "rest": "study finds — with potentially serious consequences",
+      "decoys": [
+        "first government role in half a century",
+        "CFP committee knows how to fix this",
+        "18 Houston: Walkoff field goal decides thriller"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Google News",
+      "date": "Nov 28",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
+      "lead": "Tracking measles cases",
+      "rest": "in the United States - KSL",
+      "decoys": [
+        "on Palestinian Authority to hold elections",
+        "amid RFK Jr.'s vaccine chaos: expert",
+        "and a claimed ~10% ATP increase"
+      ]
+    },
+    {
+      "section": "Politics",
+      "outlet": "Daily Express Us",
+      "date": "Nov 28",
+      "url": "https://www.the-express.com/news/us-news/220632/elon-musk-fuming-when",
+      "lead": "Elon Musk ‘fuming’ when he learned Iran",
+      "rest": "used Starlink to attack US military bases",
+      "decoys": [
+        "Neptune. Don’t redraw the solar system yet.",
+        "leader says, as party doubles its numbers",
+        "its first Iron Bowl in 7 years"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Abc News",
+      "date": "Nov 28",
+      "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+      "lead": "Armed men hijack UAE-owned cargo",
+      "rest": "ship off Somali coast heightening tensions",
+      "decoys": [
+        "are far more diverse than expected",
+        "gold-loan scrutiny as bullion prices fall",
+        "lights stays lit for 15 hours"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Digg",
+      "date": "Nov 28",
+      "url": "https://digg.com/ai/spk3ahne",
+      "lead": "_lyraaaa_ says an adversarial image takes aim",
+      "rest": "at one inkling2mini neuron",
+      "decoys": [
+        "amid debate over neutrality",
+        "in Jamal Musiala dispute",
+        "for MQL5 Expert Advisors"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Fox News",
+      "date": "Nov 28",
+      "url": "https://www.foxnews.com/health/feeling-lonely-marriage-shared-home-raises-dementia-risk-38-percent-study-finds",
+      "lead": "Feeling lonely in a marriage or shared",
+      "rest": "home raises dementia risk by 38%, study finds",
+      "decoys": [
+        "increase your monthly benefit? - The Washington Post",
+        "Sunday scaries —including a sweet Southern comfort watch",
+        "fees, finality and the mistakes that cost money"
+      ]
+    }
+  ]
+}

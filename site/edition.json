@@ -1,103 +1,103 @@
 {
-  "number": 14,
-  "key": "2026-11-28",
-  "dateLabel": "Saturday, November 28, 2026",
-  "shortDate": "Nov 28, 2026",
-  "newsKey": "2026-11-27",
-  "newsDateLabel": "Friday, November 27, 2026",
+  "number": 15,
+  "key": "2026-11-29",
+  "dateLabel": "Sunday, November 29, 2026",
+  "shortDate": "Nov 29, 2026",
+  "newsKey": "2026-11-28",
+  "newsDateLabel": "Saturday, November 28, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-11-28T18:14:32.908Z",
+  "generatedAt": "2026-11-29T18:41:43.982Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "The Washington Post",
-      "date": "Nov 27",
-      "url": "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
-      "lead": "Mexico condemns DEA tip line asking people",
-      "rest": "to report corrupt officials in Sinaloa",
+      "outlet": "The Guardian",
+      "date": "Nov 28",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "lead": "Greens could become Victoria’s official opposition,",
+      "rest": "leader says, as party doubles its numbers",
       "decoys": [
-        "to block Falklands oil drilling project",
-        "and picks a 17-hour trip instead",
-        "in booster seats until age 16"
+        "CFP committee knows how to fix this",
+        "first government role in half a century",
+        "used Starlink to attack US military bases"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "New York Post",
+      "date": "Nov 28",
+      "url": "https://nypost.com/2026/11/28/health/drug-ads-can-sway-ais-medical-advice-study-finds/",
+      "lead": "Drug ads can sway AI’s medical advice,",
+      "rest": "study finds — with potentially serious consequences",
+      "decoys": [
+        "first government role in half a century",
+        "CFP committee knows how to fix this",
+        "18 Houston: Walkoff field goal decides thriller"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Google News",
+      "date": "Nov 28",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
+      "lead": "Tracking measles cases",
+      "rest": "in the United States - KSL",
+      "decoys": [
+        "on Palestinian Authority to hold elections",
+        "amid RFK Jr.'s vaccine chaos: expert",
+        "and a claimed ~10% ATP increase"
+      ]
+    },
+    {
+      "section": "Politics",
+      "outlet": "Daily Express Us",
+      "date": "Nov 28",
+      "url": "https://www.the-express.com/news/us-news/220632/elon-musk-fuming-when",
+      "lead": "Elon Musk ‘fuming’ when he learned Iran",
+      "rest": "used Starlink to attack US military bases",
+      "decoys": [
+        "Neptune. Don’t redraw the solar system yet.",
+        "leader says, as party doubles its numbers",
+        "its first Iron Bowl in 7 years"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Abc News",
+      "date": "Nov 28",
+      "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+      "lead": "Armed men hijack UAE-owned cargo",
+      "rest": "ship off Somali coast heightening tensions",
+      "decoys": [
+        "are far more diverse than expected",
+        "gold-loan scrutiny as bullion prices fall",
+        "lights stays lit for 15 hours"
       ]
     },
     {
       "section": "Science",
       "outlet": "Digg",
-      "date": "Nov 27",
-      "url": "https://digg.com/ai/h2hp8fjl",
-      "lead": "@taiyasaki congratulates Dr. Goli",
-      "rest": "on 3D reconstruction thesis defense",
+      "date": "Nov 28",
+      "url": "https://digg.com/ai/spk3ahne",
+      "lead": "_lyraaaa_ says an adversarial image takes aim",
+      "rest": "at one inkling2mini neuron",
       "decoys": [
-        "to identify online ICE critics",
-        "amid economic and security pressure",
-        "with Anthropic's stance on distillation"
+        "amid debate over neutrality",
+        "in Jamal Musiala dispute",
+        "for MQL5 Expert Advisors"
       ]
     },
     {
       "section": "Health",
-      "outlet": "Nbc News",
-      "date": "Nov 27",
-      "url": "https://www.today.com/health/news/kate-middleton-kids-documentary-cancer-recovery-rcna611280",
-      "lead": "Kate Middleton Tearfully Shares How Her Kids Motivated Her",
-      "rest": "During Cancer Recovery in New Doc",
+      "outlet": "Fox News",
+      "date": "Nov 28",
+      "url": "https://www.foxnews.com/health/feeling-lonely-marriage-shared-home-raises-dementia-risk-38-percent-study-finds",
+      "lead": "Feeling lonely in a marriage or shared",
+      "rest": "home raises dementia risk by 38%, study finds",
       "decoys": [
-        "to Fight With the Brakes On",
-        "From Utah Curls to Bouncy Blowouts",
-        "From Texas A&M's Loss to Texas"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "Los Angeles Times",
-      "date": "Nov 27",
-      "url": "https://www.latimes.com/world-nation/story/2026-11-27/aclu-seeks-to-block-federal-efforts-to-identify-online-ice-critics",
-      "lead": "ACLU seeks court order blocking Trump administration's efforts",
-      "rest": "to identify online ICE critics",
-      "decoys": [
-        "on 3D reconstruction thesis defense",
-        "on Princess Kate's cancer journey",
-        "to life in intestinal mucus"
-      ]
-    },
-    {
-      "section": "Science",
-      "outlet": "Phys.org",
-      "date": "Nov 27",
-      "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
-      "lead": "Researchers explore the use of AI",
-      "rest": "and smart sensors to improve food safety quickly, affordably",
-      "decoys": [
-        "in the UK's top 100 a week after launch",
-        "with a 25-6 victory in the Class 6A final",
-        "in Afghan province, now being called 'goat' or 'grandmother'"
-      ]
-    },
-    {
-      "section": "Health",
-      "outlet": "Cbs News",
-      "date": "Nov 27",
-      "url": "https://www.cbsnews.com/video/woman-surprises-hospital-valet-who-supported-her-through-cancer-treatment-with-bills-tickets/",
-      "lead": "Woman surprises hospital valet who supported",
-      "rest": "her through cancer treatment with Bills tickets",
-      "decoys": [
-        "USA TODAY Sports Super 25, Week 15",
-        "uncover 92 species in its transformed gardens",
-        "will look like on November 28, 2026"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "Wsj",
-      "date": "Nov 27",
-      "url": "https://www.wsj.com/world/how-starlink-limits-force-ukraine-to-fight-with-the-brakes-on-3fd1d605?mod=rss_worldnews",
-      "lead": "How Starlink Limits Force Ukraine",
-      "rest": "to Fight With the Brakes On",
-      "decoys": [
-        "From Texas A&M's Loss to Texas",
-        "About So Much More Than Balloons",
-        "in Protoplanetary Disks Aren't From Planets"
+        "increase your monthly benefit? - The Washington Post",
+        "Sunday scaries —including a sweet Southern comfort watch",
+        "fees, finality and the mistakes that cost money"
       ]
     }
   ]
