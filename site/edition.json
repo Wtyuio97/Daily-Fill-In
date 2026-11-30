@@ -1,103 +1,103 @@
 {
-  "number": 15,
-  "key": "2026-11-29",
-  "dateLabel": "Sunday, November 29, 2026",
-  "shortDate": "Nov 29, 2026",
-  "newsKey": "2026-11-28",
-  "newsDateLabel": "Saturday, November 28, 2026",
+  "number": 16,
+  "key": "2026-11-30",
+  "dateLabel": "Monday, November 30, 2026",
+  "shortDate": "Nov 30, 2026",
+  "newsKey": null,
+  "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-11-29T18:41:43.982Z",
+  "generatedAt": "2026-11-30T23:24:33.571Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "The Guardian",
-      "date": "Nov 28",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
-      "lead": "Greens could become Victoria’s official opposition,",
-      "rest": "leader says, as party doubles its numbers",
+      "outlet": "Usnews",
+      "date": "Nov 30",
+      "url": "https://www.usnews.com/news/world/articles/2026-11-30/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-use",
+      "lead": "Iran Calls Seized Starlink Gear 'Lawful Spoils',",
+      "rest": "Does Not Address Reported Military Use",
       "decoys": [
-        "CFP committee knows how to fix this",
-        "first government role in half a century",
-        "used Starlink to attack US military bases"
+        "Steps Every Healthtech Developer Should Know",
+        "Reliable Event Publishing in Distributed Systems",
+        "Lessons from the Microsoft 365 Outage"
       ]
     },
     {
-      "section": "Science",
-      "outlet": "New York Post",
-      "date": "Nov 28",
-      "url": "https://nypost.com/2026/11/28/health/drug-ads-can-sway-ais-medical-advice-study-finds/",
-      "lead": "Drug ads can sway AI’s medical advice,",
-      "rest": "study finds — with potentially serious consequences",
-      "decoys": [
-        "first government role in half a century",
-        "CFP committee knows how to fix this",
-        "18 Houston: Walkoff field goal decides thriller"
-      ]
-    },
-    {
-      "section": "Health",
+      "section": "Business",
       "outlet": "Google News",
-      "date": "Nov 28",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5",
-      "lead": "Tracking measles cases",
-      "rest": "in the United States - KSL",
+      "date": "Nov 30",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5",
+      "lead": "World’s biggest producer Congo suspends export of cobalt critical",
+      "rest": "for rechargeable batteries - AP News",
       "decoys": [
-        "on Palestinian Authority to hold elections",
-        "amid RFK Jr.'s vaccine chaos: expert",
-        "and a claimed ~10% ATP increase"
+        "during perfect 6-0 season at home",
+        "but no sign of clogged arteries",
+        "to pressure Russia into ending war"
       ]
     },
     {
-      "section": "Politics",
-      "outlet": "Daily Express Us",
-      "date": "Nov 28",
-      "url": "https://www.the-express.com/news/us-news/220632/elon-musk-fuming-when",
-      "lead": "Elon Musk ‘fuming’ when he learned Iran",
-      "rest": "used Starlink to attack US military bases",
+      "section": "Tech",
+      "outlet": "Forbes",
+      "date": "Nov 30",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/your-next-customer-wont-find-you-on-google/",
+      "lead": "Your Next Customer Won't",
+      "rest": "Find You On Google",
       "decoys": [
-        "Neptune. Don’t redraw the solar system yet.",
-        "leader says, as party doubles its numbers",
-        "its first Iron Bowl in 7 years"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "Abc News",
-      "date": "Nov 28",
-      "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
-      "lead": "Armed men hijack UAE-owned cargo",
-      "rest": "ship off Somali coast heightening tensions",
-      "decoys": [
-        "are far more diverse than expected",
-        "gold-loan scrutiny as bullion prices fall",
-        "lights stays lit for 15 hours"
+        "Hopeless Sci-Fi Movies, Ranked",
+        "Recent Major Post-Op Milestone",
+        "Exemption Protects Personal Property"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Digg",
-      "date": "Nov 28",
-      "url": "https://digg.com/ai/spk3ahne",
-      "lead": "_lyraaaa_ says an adversarial image takes aim",
-      "rest": "at one inkling2mini neuron",
+      "outlet": "Massachusetts Institute Of Technology",
+      "date": "Nov 30",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "lead": "A new model helps AI",
+      "rest": "and humans team up effectively",
       "decoys": [
-        "amid debate over neutrality",
-        "in Jamal Musiala dispute",
-        "for MQL5 Expert Advisors"
+        "and permanent sweat, RockstarINTEL reports",
+        "and sending shockwaves across Europe",
+        "and may protect the kidneys"
       ]
     },
     {
-      "section": "Health",
-      "outlet": "Fox News",
-      "date": "Nov 28",
-      "url": "https://www.foxnews.com/health/feeling-lonely-marriage-shared-home-raises-dementia-risk-38-percent-study-finds",
-      "lead": "Feeling lonely in a marriage or shared",
-      "rest": "home raises dementia risk by 38%, study finds",
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Nov 30",
+      "url": "https://sports.yahoo.com/soccer/articles/holders-celtic-given-tough-scottish-112400613.html",
+      "lead": "Holders Celtic given tough",
+      "rest": "Scottish Cup 4th Round challenge",
       "decoys": [
-        "increase your monthly benefit? - The Washington Post",
-        "Sunday scaries —including a sweet Southern comfort watch",
-        "fees, finality and the mistakes that cost money"
+        "sides can steal the show",
+        "so few primary care doctors",
+        "warrants bill undermines Fourth Amendment"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Apnews",
+      "date": "Nov 30",
+      "url": "https://apnews.com/article/ava-duvernay-14th-amendment-birthright-citizenship-film-ddb6db3c75c8b2741f28c61eee21421b",
+      "lead": "Ava DuVernay on the battle",
+      "rest": "over birthright citizenship",
+      "decoys": [
+        "over incumbent Socialists",
+        "and Thailand, posts say",
+        "in Caribbean marine protection"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "New York Post",
+      "date": "Nov 30",
+      "url": "https://nypost.com/2026/11/30/us-news/trump-warns-israel-not-to-attack-iran-until-it-decides-who-will-be-prime-minister/",
+      "lead": "Trump warns Israel not to attack Iran",
+      "rest": "until it decides who will be prime minister",
+      "decoys": [
+        "for that don’t show up on a résumé",
+        "to give your brain a natural dopamine boost",
+        "and a Russian psychological study of 22 models"
       ]
     }
   ]
