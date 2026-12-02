@@ -1,0 +1,104 @@
+{
+  "number": 18,
+  "key": "2026-12-02",
+  "dateLabel": "Wednesday, December 2, 2026",
+  "shortDate": "Dec 2, 2026",
+  "newsKey": "2026-12-01",
+  "newsDateLabel": "Tuesday, December 1, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-02T07:59:24.221Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 1",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-01/what-europes-move-to-the-right-means-for-the-u-s",
+      "lead": "What Europe’s Move",
+      "rest": "to the Right Means for the U.S.",
+      "decoys": [
+        "Into Space Than Sell Them to Gamers",
+        "to TV and Trucks, Podcast Host Says",
+        "to make World-Class R&D Accessible to All"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "New York Post",
+      "date": "Dec 1",
+      "url": "https://nypost.com/2026/12/01/world-news/netflix-fined-456k-by-italian-court-for-michelangelos-david-joke/",
+      "lead": "Netflix fined over $450K by Italian court",
+      "rest": "for movie’s joke about famed statue’s penis",
+      "decoys": [
+        "at British airbase used by US troops",
+        "to work to protect US national security",
+        "as Arizona builds momentum heading into December"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Usa Today",
+      "date": "Dec 1",
+      "url": "https://www.usatoday.com/story/special/contributor-content/2026/12/01/aliencell-e1-create-like-a-master-without-the-scrap-pile/93036875007/",
+      "lead": "Aliencell E1: Create Like a Master,",
+      "rest": "Without the Scrap Pile",
+      "decoys": [
+        "And Someone’s Cutting Onions",
+        "on Forward Elias Lindholm",
+        "with 2–3.7% More FLOPs"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Google News",
+      "date": "Dec 1",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMS1xM0UtcDUxMkEydUlvTk9IWmpQVElvUzdXemdUNmJET1padW5RUjRTdzhiZFhybjRxbGYwMVJrY1ltNXI0di1TbTlsTGRpaC1WX3NNaUlkSVpVMVRLcXFyTmlwVl95Tlo2bk9HTVlVeTZSellTLUlHdVlWMUZETERiblFPdUVrN256Zm9FcXFNeUdoWDdCQWw3andhMC1EZmJmVGtiVTRUUEQyTW55eHJiLWhQUQ?oc=5",
+      "lead": "Researchers Map Underwater Valleys,",
+      "rest": "Ridges Beneath Antarctica - Gizmodo",
+      "decoys": [
+        "Air Base After Positive Test",
+        "Every Web Developer Should Check",
+        "Up 39% in Two Days"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 1",
+      "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-bowl-projections-195604058.html",
+      "lead": "Jacksonville State football bowl projections",
+      "rest": "ahead of Conference USA title game",
+      "decoys": [
+        "contract timeline as Super Bowl approaches",
+        "Eisenkot and Trump speak by phone",
+        "UCLA engineers put AI to work"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Nj",
+      "date": "Dec 1",
+      "url": "https://www.nj.com/live-entertainment/2026/12/broke-noah-kahan-fans-guide-to-the-cheapest-last-of-the-bugs-tour-tickets.html",
+      "lead": "Broke Noah Kahan fan’s guide",
+      "rest": "to the cheapest ‘Last Of The Bugs’ tour tickets",
+      "decoys": [
+        "over statue penis joke in Ryan Reynolds movie",
+        "after FSD won him over, Sawyer Merritt says",
+        "over $13 million due to plastic bag use"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "Abc News",
+      "date": "Dec 1",
+      "url": "https://abcnews.com/Health/acting-fda-commissioner-dr-sara-brenner/story?id=138560962",
+      "lead": "What to know",
+      "rest": "about acting FDA Commissioner Dr. Sara Brenner",
+      "decoys": [
+        "from holiday sellout to a two-per-customer frenzy",
+        "and learning with families in Sierra Leone",
+        "to work to protect US national security"
+      ]
+    }
+  ]
+}
