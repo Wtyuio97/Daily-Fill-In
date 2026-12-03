@@ -1,103 +1,103 @@
 {
-  "number": 18,
-  "key": "2026-12-02",
-  "dateLabel": "Wednesday, December 2, 2026",
-  "shortDate": "Dec 2, 2026",
-  "newsKey": "2026-12-01",
-  "newsDateLabel": "Tuesday, December 1, 2026",
+  "number": 19,
+  "key": "2026-12-03",
+  "dateLabel": "Thursday, December 3, 2026",
+  "shortDate": "Dec 3, 2026",
+  "newsKey": "2026-12-02",
+  "newsDateLabel": "Wednesday, December 2, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-02T07:59:24.221Z",
+  "generatedAt": "2026-12-03T12:36:06.690Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Usnews",
-      "date": "Dec 1",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-01/what-europes-move-to-the-right-means-for-the-u-s",
-      "lead": "What Europe’s Move",
-      "rest": "to the Right Means for the U.S.",
+      "outlet": "The Guardian",
+      "date": "Dec 2",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
+      "lead": "‘Real food on children’s plates’:",
+      "rest": "RFK Jr proposes new standards for US school lunches",
       "decoys": [
-        "Into Space Than Sell Them to Gamers",
-        "to TV and Trucks, Podcast Host Says",
-        "to make World-Class R&D Accessible to All"
+        "Researchers discover how losing DNA may drive evolution",
+        "What a new study means for your Spotify Wrapped 2026",
+        "new round of health concerns - The Independent"
       ]
     },
     {
       "section": "Business",
-      "outlet": "New York Post",
-      "date": "Dec 1",
-      "url": "https://nypost.com/2026/12/01/world-news/netflix-fined-456k-by-italian-court-for-michelangelos-david-joke/",
-      "lead": "Netflix fined over $450K by Italian court",
-      "rest": "for movie’s joke about famed statue’s penis",
+      "outlet": "Google News",
+      "date": "Dec 2",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWF2ZFR1c3F4WThjR1Eza3JTc1ozOXNrRWx4VUhXdlA4cmV2cGduZF9IRHEzajdPYUVBU1ppdTJEQ2NzelprdkUxeXhRRnRiRl9lOGlQb0xRTzJNVl9nX19ObzhsZWJOT05JX0s2MTVyckhUeHMyVVJ2N2NuQWlWUVhFVWJBUQ?oc=5",
+      "lead": "California sues Kalshi, accusing it of running",
+      "rest": "‘illegal sports gambling’ operation - The Guardian",
       "decoys": [
-        "at British airbase used by US troops",
-        "to work to protect US national security",
-        "as Arizona builds momentum heading into December"
+        "Nice Shake's return with L.A. holiday pop-up",
+        "Miller off waivers from division rival Cowboys",
+        "let’s not forget his wacky lefty politics"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Usa Today",
-      "date": "Dec 1",
-      "url": "https://www.usatoday.com/story/special/contributor-content/2026/12/01/aliencell-e1-create-like-a-master-without-the-scrap-pile/93036875007/",
-      "lead": "Aliencell E1: Create Like a Master,",
-      "rest": "Without the Scrap Pile",
+      "outlet": "New York Post",
+      "date": "Dec 2",
+      "url": "https://nypost.com/2026/12/02/opinion/hey-dario-quit-begging-big-brother-to-save-us-all-from-skynet/",
+      "lead": "Hey, Dario: Quit begging Big Brother",
+      "rest": "to save us all from Skynet",
       "decoys": [
-        "And Someone’s Cutting Onions",
-        "on Forward Elias Lindholm",
-        "with 2–3.7% More FLOPs"
+        "from company that assesses player equipment",
+        "at least 39,000 humanoid robots built",
+        "to Build, rollout date not included"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Google News",
-      "date": "Dec 1",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMS1xM0UtcDUxMkEydUlvTk9IWmpQVElvUzdXemdUNmJET1padW5RUjRTdzhiZFhybjRxbGYwMVJrY1ltNXI0di1TbTlsTGRpaC1WX3NNaUlkSVpVMVRLcXFyTmlwVl95Tlo2bk9HTVlVeTZSellTLUlHdVlWMUZETERiblFPdUVrN256Zm9FcXFNeUdoWDdCQWw3andhMC1EZmJmVGtiVTRUUEQyTW55eHJiLWhQUQ?oc=5",
-      "lead": "Researchers Map Underwater Valleys,",
-      "rest": "Ridges Beneath Antarctica - Gizmodo",
+      "outlet": "Digg",
+      "date": "Dec 2",
+      "url": "https://digg.com/ai/gqr9t6k7",
+      "lead": "Four manufacturers report",
+      "rest": "at least 39,000 humanoid robots built",
       "decoys": [
-        "Air Base After Positive Test",
-        "Every Web Developer Should Check",
-        "Up 39% in Two Days"
+        "from company that assesses player equipment",
+        "in some of his final interviews",
+        "on his reelection as Democratic leader"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 1",
-      "url": "https://sports.yahoo.com/college-football/articles/jacksonville-state-football-bowl-projections-195604058.html",
-      "lead": "Jacksonville State football bowl projections",
-      "rest": "ahead of Conference USA title game",
+      "date": "Dec 2",
+      "url": "https://sports.yahoo.com/college-football/articles/why-southern-miss-football-signed-003446168.html",
+      "lead": "Why Southern Miss football signed 18",
+      "rest": "junior college players in 2027 class",
       "decoys": [
-        "contract timeline as Super Bowl approaches",
-        "Eisenkot and Trump speak by phone",
-        "UCLA engineers put AI to work"
+        "funded UK security, Page Six reports",
+        "connected the chemistry that preceded life",
+        "of running ‘illegal sports gambling’ operation"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Nj",
-      "date": "Dec 1",
-      "url": "https://www.nj.com/live-entertainment/2026/12/broke-noah-kahan-fans-guide-to-the-cheapest-last-of-the-bugs-tour-tickets.html",
-      "lead": "Broke Noah Kahan fan’s guide",
-      "rest": "to the cheapest ‘Last Of The Bugs’ tour tickets",
+      "outlet": "Buzzfeed",
+      "date": "Dec 2",
+      "url": "https://www.buzzfeed.com/jeremyhayes/primary-secondary-hogwarts-house-quiz",
+      "lead": "This Quiz Will Tell You Both",
+      "rest": "Your Primary And Secondary Hogwarts Houses",
       "decoys": [
-        "over statue penis joke in Ryan Reynolds movie",
-        "after FSD won him over, Sawyer Merritt says",
-        "over $13 million due to plastic bag use"
+        "Decision Ahead of Georgia-Texas SEC Championship",
+        "'Star Wars' & More - Deadline",
+        "K-Beauty Products All Over Their Feeds"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Abc News",
-      "date": "Dec 1",
-      "url": "https://abcnews.com/Health/acting-fda-commissioner-dr-sara-brenner/story?id=138560962",
-      "lead": "What to know",
-      "rest": "about acting FDA Commissioner Dr. Sara Brenner",
+      "outlet": "Nbc News",
+      "date": "Dec 2",
+      "url": "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
+      "lead": "Prince Harry and Meghan",
+      "rest": "are denied special police protection",
       "decoys": [
-        "from holiday sellout to a two-per-customer frenzy",
-        "and learning with families in Sierra Leone",
-        "to work to protect US national security"
+        "distinguished herself in veterinary medicine",
+        "Who wins Week 13 showdown?",
+        "challenges decades-old Hilbert space problem"
       ]
     }
   ]

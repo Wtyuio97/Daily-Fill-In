@@ -1,0 +1,104 @@
+{
+  "number": 19,
+  "key": "2026-12-03",
+  "dateLabel": "Thursday, December 3, 2026",
+  "shortDate": "Dec 3, 2026",
+  "newsKey": "2026-12-02",
+  "newsDateLabel": "Wednesday, December 2, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-03T12:36:06.690Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "The Guardian",
+      "date": "Dec 2",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
+      "lead": "‘Real food on children’s plates’:",
+      "rest": "RFK Jr proposes new standards for US school lunches",
+      "decoys": [
+        "Researchers discover how losing DNA may drive evolution",
+        "What a new study means for your Spotify Wrapped 2026",
+        "new round of health concerns - The Independent"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 2",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWF2ZFR1c3F4WThjR1Eza3JTc1ozOXNrRWx4VUhXdlA4cmV2cGduZF9IRHEzajdPYUVBU1ppdTJEQ2NzelprdkUxeXhRRnRiRl9lOGlQb0xRTzJNVl9nX19ObzhsZWJOT05JX0s2MTVyckhUeHMyVVJ2N2NuQWlWUVhFVWJBUQ?oc=5",
+      "lead": "California sues Kalshi, accusing it of running",
+      "rest": "‘illegal sports gambling’ operation - The Guardian",
+      "decoys": [
+        "Nice Shake's return with L.A. holiday pop-up",
+        "Miller off waivers from division rival Cowboys",
+        "let’s not forget his wacky lefty politics"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "New York Post",
+      "date": "Dec 2",
+      "url": "https://nypost.com/2026/12/02/opinion/hey-dario-quit-begging-big-brother-to-save-us-all-from-skynet/",
+      "lead": "Hey, Dario: Quit begging Big Brother",
+      "rest": "to save us all from Skynet",
+      "decoys": [
+        "from company that assesses player equipment",
+        "at least 39,000 humanoid robots built",
+        "to Build, rollout date not included"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Digg",
+      "date": "Dec 2",
+      "url": "https://digg.com/ai/gqr9t6k7",
+      "lead": "Four manufacturers report",
+      "rest": "at least 39,000 humanoid robots built",
+      "decoys": [
+        "from company that assesses player equipment",
+        "in some of his final interviews",
+        "on his reelection as Democratic leader"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 2",
+      "url": "https://sports.yahoo.com/college-football/articles/why-southern-miss-football-signed-003446168.html",
+      "lead": "Why Southern Miss football signed 18",
+      "rest": "junior college players in 2027 class",
+      "decoys": [
+        "funded UK security, Page Six reports",
+        "connected the chemistry that preceded life",
+        "of running ‘illegal sports gambling’ operation"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Buzzfeed",
+      "date": "Dec 2",
+      "url": "https://www.buzzfeed.com/jeremyhayes/primary-secondary-hogwarts-house-quiz",
+      "lead": "This Quiz Will Tell You Both",
+      "rest": "Your Primary And Secondary Hogwarts Houses",
+      "decoys": [
+        "Decision Ahead of Georgia-Texas SEC Championship",
+        "'Star Wars' & More - Deadline",
+        "K-Beauty Products All Over Their Feeds"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "Nbc News",
+      "date": "Dec 2",
+      "url": "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
+      "lead": "Prince Harry and Meghan",
+      "rest": "are denied special police protection",
+      "decoys": [
+        "distinguished herself in veterinary medicine",
+        "Who wins Week 13 showdown?",
+        "challenges decades-old Hilbert space problem"
+      ]
+    }
+  ]
+}
