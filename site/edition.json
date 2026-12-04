@@ -1,103 +1,103 @@
 {
-  "number": 19,
-  "key": "2026-12-03",
-  "dateLabel": "Thursday, December 3, 2026",
-  "shortDate": "Dec 3, 2026",
-  "newsKey": "2026-12-02",
-  "newsDateLabel": "Wednesday, December 2, 2026",
+  "number": 20,
+  "key": "2026-12-04",
+  "dateLabel": "Friday, December 4, 2026",
+  "shortDate": "Dec 4, 2026",
+  "newsKey": "2026-12-03",
+  "newsDateLabel": "Thursday, December 3, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-03T12:36:06.690Z",
+  "generatedAt": "2026-12-04T19:02:54.066Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "The Guardian",
-      "date": "Dec 2",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
-      "lead": "‘Real food on children’s plates’:",
-      "rest": "RFK Jr proposes new standards for US school lunches",
+      "outlet": "Usnews",
+      "date": "Dec 3",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-03/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say",
+      "lead": "Japan Court Recognises Overseas Same-Sex Marriage",
+      "rest": "in First-Of-Its-Kind Ruling, Lawyers Say",
       "decoys": [
-        "Researchers discover how losing DNA may drive evolution",
-        "What a new study means for your Spotify Wrapped 2026",
-        "new round of health concerns - The Independent"
-      ]
-    },
-    {
-      "section": "Business",
-      "outlet": "Google News",
-      "date": "Dec 2",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWF2ZFR1c3F4WThjR1Eza3JTc1ozOXNrRWx4VUhXdlA4cmV2cGduZF9IRHEzajdPYUVBU1ppdTJEQ2NzelprdkUxeXhRRnRiRl9lOGlQb0xRTzJNVl9nX19ObzhsZWJOT05JX0s2MTVyckhUeHMyVVJ2N2NuQWlWUVhFVWJBUQ?oc=5",
-      "lead": "California sues Kalshi, accusing it of running",
-      "rest": "‘illegal sports gambling’ operation - The Guardian",
-      "decoys": [
-        "Nice Shake's return with L.A. holiday pop-up",
-        "Miller off waivers from division rival Cowboys",
-        "let’s not forget his wacky lefty politics"
-      ]
-    },
-    {
-      "section": "Tech",
-      "outlet": "New York Post",
-      "date": "Dec 2",
-      "url": "https://nypost.com/2026/12/02/opinion/hey-dario-quit-begging-big-brother-to-save-us-all-from-skynet/",
-      "lead": "Hey, Dario: Quit begging Big Brother",
-      "rest": "to save us all from Skynet",
-      "decoys": [
-        "from company that assesses player equipment",
-        "at least 39,000 humanoid robots built",
-        "to Build, rollout date not included"
+        "With Renewals Due April 30",
+        "at Hong Kong’s Cappu Films (EXCLUSIVE)",
+        "To Ease Holiday Stress"
       ]
     },
     {
       "section": "Science",
+      "outlet": "Google News",
+      "date": "Dec 3",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDlURGFUa1poeDdPbzFXeVRUa2RJZU9iNkxla3YwYTFMeEQyR1ZzRGppSVUzc0pweVNXb2NaRThJM0R4SER4MkRrczFiN1M0V1JaNVJwTUFsdGlDNVRRR0M2d1VBU0hjbVZ0Rkp0TWxqVmhneHdBRlVVSi1MN2lzWDQydFA0UzZ5NU82a2p4QnNUSWRDaTBqc2FuQTkxTkV5RjFNUFVoMF9BNDZjaGtXbTQ4NmNDWUJyS1h0UldXNVRwR0k?oc=5",
+      "lead": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites",
+      "rest": "from Cape Canaveral - Spaceflight Now",
+      "decoys": [
+        "in rare earth reserves, Prabowo says",
+        "at Worlds after run to final",
+        "in Serie A as a teenager"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cnbc",
+      "date": "Dec 3",
+      "url": "https://www.cnbc.com/video/2026/12/04/analyst-explains-why-china-cannot-easily-reverse-engineer-nvidia-chips.html",
+      "lead": "Analyst explains why China",
+      "rest": "cannot easily reverse-engineer Nvidia chips",
+      "decoys": [
+        "more than double cycle life",
+        "AMD is overbought: Paul Meeks",
+        "Guinness speed records, Bloomberg reports"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Wsj",
+      "date": "Dec 3",
+      "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews",
+      "lead": "The 48 Hours When Iran’s",
+      "rest": "Future Hung in the Balance",
+      "decoys": [
+        "Audiobook Of Iconic 80s Fantasy",
+        "Dark Matter in the Universe",
+        "/ TheLoveTriangle + ATELIER BRÜCKNER"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Johns Hopkins University",
+      "date": "Dec 3",
+      "url": "https://www.jhunewsletter.com/article/2026/12/throwback-thursday-why-the-obama-portraits-still-matter",
+      "lead": "Throwback Thursday: Why the",
+      "rest": "Obama portraits still matter",
+      "decoys": [
+        "record high, report says",
+        "don’t want for Christmas",
+        "code-execution flaw this week"
+      ]
+    },
+    {
+      "section": "Health",
       "outlet": "Digg",
-      "date": "Dec 2",
-      "url": "https://digg.com/ai/gqr9t6k7",
-      "lead": "Four manufacturers report",
-      "rest": "at least 39,000 humanoid robots built",
+      "date": "Dec 3",
+      "url": "https://digg.com/entertainment/v0fxwxs0",
+      "lead": "Jax Taylor says pathology report showed",
+      "rest": "clear margins after kidney tumor surgery",
       "decoys": [
-        "from company that assesses player equipment",
-        "in some of his final interviews",
-        "on his reelection as Democratic leader"
+        "AI research without the training wheels",
+        "proposed triumphal arch - The Guardian",
+        "basic incriminating facts beggars belief: Expert"
       ]
     },
     {
-      "section": "Sports",
-      "outlet": "Yahoo! News",
-      "date": "Dec 2",
-      "url": "https://sports.yahoo.com/college-football/articles/why-southern-miss-football-signed-003446168.html",
-      "lead": "Why Southern Miss football signed 18",
-      "rest": "junior college players in 2027 class",
+      "section": "World",
+      "outlet": "Fox News",
+      "date": "Dec 3",
+      "url": "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
+      "lead": "China targets humanoid-robot romance",
+      "rest": "with proposed 'one-click' emotional shutoff standard",
       "decoys": [
-        "funded UK security, Page Six reports",
-        "connected the chemistry that preceded life",
-        "of running ‘illegal sports gambling’ operation"
-      ]
-    },
-    {
-      "section": "Entertainment",
-      "outlet": "Buzzfeed",
-      "date": "Dec 2",
-      "url": "https://www.buzzfeed.com/jeremyhayes/primary-secondary-hogwarts-house-quiz",
-      "lead": "This Quiz Will Tell You Both",
-      "rest": "Your Primary And Secondary Hogwarts Houses",
-      "decoys": [
-        "Decision Ahead of Georgia-Texas SEC Championship",
-        "'Star Wars' & More - Deadline",
-        "K-Beauty Products All Over Their Feeds"
-      ]
-    },
-    {
-      "section": "Top story",
-      "outlet": "Nbc News",
-      "date": "Dec 2",
-      "url": "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
-      "lead": "Prince Harry and Meghan",
-      "rest": "are denied special police protection",
-      "decoys": [
-        "distinguished herself in veterinary medicine",
-        "Who wins Week 13 showdown?",
-        "challenges decades-old Hilbert space problem"
+        "in Serie A as a teenager",
+        "in Phoenix; advocates emphasize continued support",
+        "from Cape Canaveral - Spaceflight Now"
       ]
     }
   ]

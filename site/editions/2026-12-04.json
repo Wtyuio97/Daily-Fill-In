@@ -1,0 +1,104 @@
+{
+  "number": 20,
+  "key": "2026-12-04",
+  "dateLabel": "Friday, December 4, 2026",
+  "shortDate": "Dec 4, 2026",
+  "newsKey": "2026-12-03",
+  "newsDateLabel": "Thursday, December 3, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-04T19:02:54.066Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 3",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-03/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say",
+      "lead": "Japan Court Recognises Overseas Same-Sex Marriage",
+      "rest": "in First-Of-Its-Kind Ruling, Lawyers Say",
+      "decoys": [
+        "With Renewals Due April 30",
+        "at Hong Kong’s Cappu Films (EXCLUSIVE)",
+        "To Ease Holiday Stress"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Google News",
+      "date": "Dec 3",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDlURGFUa1poeDdPbzFXeVRUa2RJZU9iNkxla3YwYTFMeEQyR1ZzRGppSVUzc0pweVNXb2NaRThJM0R4SER4MkRrczFiN1M0V1JaNVJwTUFsdGlDNVRRR0M2d1VBU0hjbVZ0Rkp0TWxqVmhneHdBRlVVSi1MN2lzWDQydFA0UzZ5NU82a2p4QnNUSWRDaTBqc2FuQTkxTkV5RjFNUFVoMF9BNDZjaGtXbTQ4NmNDWUJyS1h0UldXNVRwR0k?oc=5",
+      "lead": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites",
+      "rest": "from Cape Canaveral - Spaceflight Now",
+      "decoys": [
+        "in rare earth reserves, Prabowo says",
+        "at Worlds after run to final",
+        "in Serie A as a teenager"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cnbc",
+      "date": "Dec 3",
+      "url": "https://www.cnbc.com/video/2026/12/04/analyst-explains-why-china-cannot-easily-reverse-engineer-nvidia-chips.html",
+      "lead": "Analyst explains why China",
+      "rest": "cannot easily reverse-engineer Nvidia chips",
+      "decoys": [
+        "more than double cycle life",
+        "AMD is overbought: Paul Meeks",
+        "Guinness speed records, Bloomberg reports"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Wsj",
+      "date": "Dec 3",
+      "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews",
+      "lead": "The 48 Hours When Iran’s",
+      "rest": "Future Hung in the Balance",
+      "decoys": [
+        "Audiobook Of Iconic 80s Fantasy",
+        "Dark Matter in the Universe",
+        "/ TheLoveTriangle + ATELIER BRÜCKNER"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Johns Hopkins University",
+      "date": "Dec 3",
+      "url": "https://www.jhunewsletter.com/article/2026/12/throwback-thursday-why-the-obama-portraits-still-matter",
+      "lead": "Throwback Thursday: Why the",
+      "rest": "Obama portraits still matter",
+      "decoys": [
+        "record high, report says",
+        "don’t want for Christmas",
+        "code-execution flaw this week"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Digg",
+      "date": "Dec 3",
+      "url": "https://digg.com/entertainment/v0fxwxs0",
+      "lead": "Jax Taylor says pathology report showed",
+      "rest": "clear margins after kidney tumor surgery",
+      "decoys": [
+        "AI research without the training wheels",
+        "proposed triumphal arch - The Guardian",
+        "basic incriminating facts beggars belief: Expert"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Fox News",
+      "date": "Dec 3",
+      "url": "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
+      "lead": "China targets humanoid-robot romance",
+      "rest": "with proposed 'one-click' emotional shutoff standard",
+      "decoys": [
+        "in Serie A as a teenager",
+        "in Phoenix; advocates emphasize continued support",
+        "from Cape Canaveral - Spaceflight Now"
+      ]
+    }
+  ]
+}
