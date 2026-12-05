@@ -1,103 +1,103 @@
 {
-  "number": 20,
-  "key": "2026-12-04",
-  "dateLabel": "Friday, December 4, 2026",
-  "shortDate": "Dec 4, 2026",
-  "newsKey": "2026-12-03",
-  "newsDateLabel": "Thursday, December 3, 2026",
+  "number": 21,
+  "key": "2026-12-05",
+  "dateLabel": "Saturday, December 5, 2026",
+  "shortDate": "Dec 5, 2026",
+  "newsKey": "2026-12-04",
+  "newsDateLabel": "Friday, December 4, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-04T19:02:54.066Z",
+  "generatedAt": "2026-12-05T18:46:35.932Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Usnews",
-      "date": "Dec 3",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-03/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say",
-      "lead": "Japan Court Recognises Overseas Same-Sex Marriage",
-      "rest": "in First-Of-Its-Kind Ruling, Lawyers Say",
+      "outlet": "The Guardian",
+      "date": "Dec 4",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "lead": "Trump picks Mike Waltz",
+      "rest": "as next White House press secretary",
       "decoys": [
-        "With Renewals Due April 30",
-        "at Hong Kong’s Cappu Films (EXCLUSIVE)",
-        "To Ease Holiday Stress"
+        "after Jensen Huang’s crushing Senate grilling",
+        "in first for Los Angeles County",
+        "to military under false pretenses: report"
       ]
     },
     {
       "section": "Science",
       "outlet": "Google News",
-      "date": "Dec 3",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDlURGFUa1poeDdPbzFXeVRUa2RJZU9iNkxla3YwYTFMeEQyR1ZzRGppSVUzc0pweVNXb2NaRThJM0R4SER4MkRrczFiN1M0V1JaNVJwTUFsdGlDNVRRR0M2d1VBU0hjbVZ0Rkp0TWxqVmhneHdBRlVVSi1MN2lzWDQydFA0UzZ5NU82a2p4QnNUSWRDaTBqc2FuQTkxTkV5RjFNUFVoMF9BNDZjaGtXbTQ4NmNDWUJyS1h0UldXNVRwR0k?oc=5",
-      "lead": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites",
-      "rest": "from Cape Canaveral - Spaceflight Now",
+      "date": "Dec 4",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUJLdDhTdFpyM0hORWg4SUU0Rm5ycl9qU2ExazdjUkZ2aGhaWlBSYmFGY21oejg4WGFRR3AxSG1ocFVoOUFhSVRlNFUzVTBPaUVPYk5oSlYxcFlEMzJNQWZ3VnZIcEp0cjdOUjVmSlZjTjV2eC1IYmhUQlBHeWZDLVZLalVxbGtWMUNvUGgwOUNQakdKdVE?oc=5",
+      "lead": "NASA astronaut gears up to run a marathon",
+      "rest": "on the space station - WCVB",
       "decoys": [
-        "in rare earth reserves, Prabowo says",
-        "at Worlds after run to final",
-        "in Serie A as a teenager"
+        "from mild cognitive impairment to dementia",
+        "as rivalry with U.S. tech expands",
+        "after Jensen Huang’s crushing Senate grilling"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "The Hill",
+      "date": "Dec 4",
+      "url": "https://thehill.com/newsletters/healthcare/6260829-lawmakers-scramble-for-year-end-health-package/",
+      "lead": "Lawmakers scramble",
+      "rest": "for year-end health package",
+      "decoys": [
+        "with built-in projection preview",
+        "on birthright citizenship fight",
+        "at predicting LLM performance"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Nbc News",
+      "date": "Dec 4",
+      "url": "https://www.nbcnews.com/video/china-announces-new-humanoid-robot-soldier-as-arms-race-with-u-s-expands-274696773534",
+      "lead": "China releases video of new humanoid robot soldier",
+      "rest": "as rivalry with U.S. tech expands",
+      "decoys": [
+        "on the space station - WMUR",
+        "to families spending holidays in hospital",
+        "from mild cognitive impairment to dementia"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Massachusetts Institute Of Technology",
+      "date": "Dec 4",
+      "url": "https://www.media.mit.edu/posts/beyond-the-stars-art-and-science-at-the-planetarium/",
+      "lead": "Beyond the stars:",
+      "rest": "Art and science at the planetarium",
+      "decoys": [
+        "‘You Can See Everything’ sees none",
+        "of December 18 release, per @marvel_updat3s",
+        "hottest new trend as 'funflation' bites"
       ]
     },
     {
       "section": "Health",
       "outlet": "Cnbc",
-      "date": "Dec 3",
-      "url": "https://www.cnbc.com/video/2026/12/04/analyst-explains-why-china-cannot-easily-reverse-engineer-nvidia-chips.html",
-      "lead": "Analyst explains why China",
-      "rest": "cannot easily reverse-engineer Nvidia chips",
+      "date": "Dec 4",
+      "url": "https://www.cnbc.com/video/2026/12/04/the-week-that-was-december-4-2026.html",
+      "lead": "The Week That Was:",
+      "rest": "December 4, 2026",
       "decoys": [
-        "more than double cycle life",
-        "AMD is overbought: Paul Meeks",
-        "Guinness speed records, Bloomberg reports"
+        "First Public Hearing",
+        "Post-Quantum Cryptography to Email",
+        "Subscription Tracker With TypeScript"
       ]
     },
     {
       "section": "World",
       "outlet": "Wsj",
-      "date": "Dec 3",
-      "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews",
-      "lead": "The 48 Hours When Iran’s",
-      "rest": "Future Hung in the Balance",
+      "date": "Dec 4",
+      "url": "https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews",
+      "lead": "The North Korean Youth Retreat",
+      "rest": "Accused of Indoctrinating Ukrainian Children",
       "decoys": [
-        "Audiobook Of Iconic 80s Fantasy",
-        "Dark Matter in the Universe",
-        "/ TheLoveTriangle + ATELIER BRÜCKNER"
-      ]
-    },
-    {
-      "section": "Science",
-      "outlet": "Johns Hopkins University",
-      "date": "Dec 3",
-      "url": "https://www.jhunewsletter.com/article/2026/12/throwback-thursday-why-the-obama-portraits-still-matter",
-      "lead": "Throwback Thursday: Why the",
-      "rest": "Obama portraits still matter",
-      "decoys": [
-        "record high, report says",
-        "don’t want for Christmas",
-        "code-execution flaw this week"
-      ]
-    },
-    {
-      "section": "Health",
-      "outlet": "Digg",
-      "date": "Dec 3",
-      "url": "https://digg.com/entertainment/v0fxwxs0",
-      "lead": "Jax Taylor says pathology report showed",
-      "rest": "clear margins after kidney tumor surgery",
-      "decoys": [
-        "AI research without the training wheels",
-        "proposed triumphal arch - The Guardian",
-        "basic incriminating facts beggars belief: Expert"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "Fox News",
-      "date": "Dec 3",
-      "url": "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
-      "lead": "China targets humanoid-robot romance",
-      "rest": "with proposed 'one-click' emotional shutoff standard",
-      "decoys": [
-        "in Serie A as a teenager",
-        "in Phoenix; advocates emphasize continued support",
-        "from Cape Canaveral - Spaceflight Now"
+        "China Hawks—and Testing Trump’s Truce",
+        "Pilot Rescued by Drone Boat",
+        "‘Concrete Land’ Wins Best Feature"
       ]
     }
   ]

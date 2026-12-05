@@ -1,0 +1,104 @@
+{
+  "number": 21,
+  "key": "2026-12-05",
+  "dateLabel": "Saturday, December 5, 2026",
+  "shortDate": "Dec 5, 2026",
+  "newsKey": "2026-12-04",
+  "newsDateLabel": "Friday, December 4, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-05T18:46:35.932Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "The Guardian",
+      "date": "Dec 4",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "lead": "Trump picks Mike Waltz",
+      "rest": "as next White House press secretary",
+      "decoys": [
+        "after Jensen Huang’s crushing Senate grilling",
+        "in first for Los Angeles County",
+        "to military under false pretenses: report"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Google News",
+      "date": "Dec 4",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUJLdDhTdFpyM0hORWg4SUU0Rm5ycl9qU2ExazdjUkZ2aGhaWlBSYmFGY21oejg4WGFRR3AxSG1ocFVoOUFhSVRlNFUzVTBPaUVPYk5oSlYxcFlEMzJNQWZ3VnZIcEp0cjdOUjVmSlZjTjV2eC1IYmhUQlBHeWZDLVZLalVxbGtWMUNvUGgwOUNQakdKdVE?oc=5",
+      "lead": "NASA astronaut gears up to run a marathon",
+      "rest": "on the space station - WCVB",
+      "decoys": [
+        "from mild cognitive impairment to dementia",
+        "as rivalry with U.S. tech expands",
+        "after Jensen Huang’s crushing Senate grilling"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "The Hill",
+      "date": "Dec 4",
+      "url": "https://thehill.com/newsletters/healthcare/6260829-lawmakers-scramble-for-year-end-health-package/",
+      "lead": "Lawmakers scramble",
+      "rest": "for year-end health package",
+      "decoys": [
+        "with built-in projection preview",
+        "on birthright citizenship fight",
+        "at predicting LLM performance"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Nbc News",
+      "date": "Dec 4",
+      "url": "https://www.nbcnews.com/video/china-announces-new-humanoid-robot-soldier-as-arms-race-with-u-s-expands-274696773534",
+      "lead": "China releases video of new humanoid robot soldier",
+      "rest": "as rivalry with U.S. tech expands",
+      "decoys": [
+        "on the space station - WMUR",
+        "to families spending holidays in hospital",
+        "from mild cognitive impairment to dementia"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Massachusetts Institute Of Technology",
+      "date": "Dec 4",
+      "url": "https://www.media.mit.edu/posts/beyond-the-stars-art-and-science-at-the-planetarium/",
+      "lead": "Beyond the stars:",
+      "rest": "Art and science at the planetarium",
+      "decoys": [
+        "‘You Can See Everything’ sees none",
+        "of December 18 release, per @marvel_updat3s",
+        "hottest new trend as 'funflation' bites"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cnbc",
+      "date": "Dec 4",
+      "url": "https://www.cnbc.com/video/2026/12/04/the-week-that-was-december-4-2026.html",
+      "lead": "The Week That Was:",
+      "rest": "December 4, 2026",
+      "decoys": [
+        "First Public Hearing",
+        "Post-Quantum Cryptography to Email",
+        "Subscription Tracker With TypeScript"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Wsj",
+      "date": "Dec 4",
+      "url": "https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews",
+      "lead": "The North Korean Youth Retreat",
+      "rest": "Accused of Indoctrinating Ukrainian Children",
+      "decoys": [
+        "China Hawks—and Testing Trump’s Truce",
+        "Pilot Rescued by Drone Boat",
+        "‘Concrete Land’ Wins Best Feature"
+      ]
+    }
+  ]
+}
