@@ -1,0 +1,104 @@
+{
+  "number": 22,
+  "key": "2026-12-06",
+  "dateLabel": "Sunday, December 6, 2026",
+  "shortDate": "Dec 6, 2026",
+  "newsKey": "2026-12-05",
+  "newsDateLabel": "Saturday, December 5, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-06T18:43:51.875Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 5",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-05/the-execution-of-nidal-hasan-a-reuters-eyewitness-account",
+      "lead": "The Execution of Nidal Hasan:",
+      "rest": "a Reuters Eyewitness Account",
+      "decoys": [
+        "Under 55, That Is.",
+        "in Cryptography So Far",
+        "Melania Trump’s Christmas Decorations"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVd1YmRWNFhHc21WMlB3RXp4WkxPb0xURmdYcmt3MUlybU55NzlKSlVzTFpHR2pWUGRuWlVxNl8yZUp3U0hKdUM4cjJYdjRuLW5CY3NGMHZPdjUySjVUMWRVdTVtRWJxQ2Qzd0R5ZVVfRDFmb1dveEVLN1htV1lnV0RIYVpjU181U0JFZWhWSWNUOHlacHlPa2VDY1k?oc=5",
+      "lead": "Southern California’s famed Roscoe’s House of Chicken",
+      "rest": "and Waffles suspends operations - AP News",
+      "decoys": [
+        "as Grand Canyon downs Santa Clara 83-78",
+        "and How to Fix It in Django",
+        "After Doubling Down On ‘Ponzi Scheme’ Claim"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "The Hill",
+      "date": "Dec 5",
+      "url": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/",
+      "lead": "Shrinking US population projection linked",
+      "rest": "to Trump policies sparks alarm",
+      "decoys": [
+        "despite Big Ten championship loss",
+        "with upper-body injury, TSN reports",
+        "despite 2029 release date leak"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Nbc News",
+      "date": "Dec 5",
+      "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-s-legal-team-requests-25-year-sentence-274723397897",
+      "lead": "Luigi Mangione’s legal",
+      "rest": "team requests 25-year sentence",
+      "decoys": [
+        "Nvidia scrutiny - Politico",
+        "05 Dec 2026 PST",
+        "Vance reboots compassionate conservatism"
+      ]
+    },
+    {
+      "section": "Politics",
+      "outlet": "Huffpost",
+      "date": "Dec 5",
+      "url": "https://www.huffpost.com/entry/ron-johnson-social-security-ponzi-scheme_n_6b14bef5e4b0a5ac15fa1bff",
+      "lead": "GOP Senator Faces Social Security Backlash",
+      "rest": "After Doubling Down On ‘Ponzi Scheme’ Claim",
+      "decoys": [
+        "and Waffles suspends operations - AP News",
+        "With Velvet Antlers - Cowboy State Daily",
+        "From an Increasingly Popular Way to Pay"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "The Guardian",
+      "date": "Dec 5",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+      "lead": "New York City activists rally against plan",
+      "rest": "to raze and rebuild public housing",
+      "decoys": [
+        "in Avengers: Doomsday clip, SlashFilm reports",
+        "and proposed 23-hour US trading discussed",
+        "for NFL Week 13 and Cowboys-Seahawks"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Business Standard",
+      "date": "Dec 5",
+      "url": "https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html",
+      "lead": "Nvidia delays 10-Q,",
+      "rest": "admits management failings amid mounting scrutiny",
+      "decoys": [
+        "of microbial activity on your skin",
+        "Jensen Huang's security clearance, China concerns",
+        "Big Ten Championship win over UCLA"
+      ]
+    }
+  ]
+}
