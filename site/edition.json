@@ -1,103 +1,103 @@
 {
-  "number": 22,
-  "key": "2026-12-06",
-  "dateLabel": "Sunday, December 6, 2026",
-  "shortDate": "Dec 6, 2026",
-  "newsKey": "2026-12-05",
-  "newsDateLabel": "Saturday, December 5, 2026",
+  "number": 23,
+  "key": "2026-12-07",
+  "dateLabel": "Monday, December 7, 2026",
+  "shortDate": "Dec 7, 2026",
+  "newsKey": null,
+  "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-06T18:43:51.875Z",
+  "generatedAt": "2026-12-07T23:49:47.831Z",
   "headlines": [
     {
       "section": "World",
       "outlet": "Usnews",
-      "date": "Dec 5",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-05/the-execution-of-nidal-hasan-a-reuters-eyewitness-account",
-      "lead": "The Execution of Nidal Hasan:",
-      "rest": "a Reuters Eyewitness Account",
+      "date": "Dec 7",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-07/french-holdout-student-protesters-risk-losing-a-year-as-they-keep-up-the-struggle",
+      "lead": "French Holdout Student Protesters Risk Losing a Year",
+      "rest": "as They Keep up the Struggle",
       "decoys": [
-        "Under 55, That Is.",
-        "in Cryptography So Far",
-        "Melania Trump’s Christmas Decorations"
+        "After U.S. Fighter Jet ‘Incorrectly Targeted’",
+        "to More Weight Loss Than Zepbound",
+        "Without Their Beloved Guide to Society’s Elite"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 5",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVd1YmRWNFhHc21WMlB3RXp4WkxPb0xURmdYcmt3MUlybU55NzlKSlVzTFpHR2pWUGRuWlVxNl8yZUp3U0hKdUM4cjJYdjRuLW5CY3NGMHZPdjUySjVUMWRVdTVtRWJxQ2Qzd0R5ZVVfRDFmb1dveEVLN1htV1lnV0RIYVpjU181U0JFZWhWSWNUOHlacHlPa2VDY1k?oc=5",
-      "lead": "Southern California’s famed Roscoe’s House of Chicken",
-      "rest": "and Waffles suspends operations - AP News",
+      "date": "Dec 7",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWV4MVp2ZXdJM2xwNmF3M3R4dFlyZ0Fpd0FaTzR2by1XQVB0VGpoSWpobG5JeVZ0Zm1LenhhcmFNN0ItME1Wb2xQVjFOaEdrYUlXajVLbnpDSXBvT3loQzNvS0szYnBKdmlfZUkyamdJLUxaRUVmRzZGSU01Nk5tb25Id2xpMXphTXk3b3BHTDNSZzJTdzlBVEY3Y19lZG9STWloVEEyM3l3SjA5ang0NktsbFRiN03SAbwBQVVfeXFMTUdzWmpUTTJkcGtwaGtqc2FUWkhaSm52YUlQaVNoN3QtSW1qeUg1ZmdYS3FnS1hBdDNiYnVkckttWE1EQ3c5WWt2aE1vMHJIdk1SNGhyUHM0Z2ZQSndwZ2prQlFTRE1zb2IxWkNobGhTbzAzajY0Rmw2bUdhcnp4NVg4Y2RqaGxyaHFhbWMtMHRQUFpiZnhRWi1aN0RnLV8zOEt4aG1Fck93ejRkakEzNFVoUTZJY1BiQmQ4VEM?oc=5",
+      "lead": "Tech trade volatility: Nvidia falls,",
+      "rest": "bitcoin bounces after nearing three-year low - CNBC",
       "decoys": [
-        "as Grand Canyon downs Santa Clara 83-78",
-        "and How to Fix It in Django",
-        "After Doubling Down On ‘Ponzi Scheme’ Claim"
+        "Vincent Kompany delivers good news for Bayern Munich",
+        "Jensen Huang committed a crime; chip-diversion probe continues",
+        "get on the train or get run over"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Business Insider",
+      "date": "Dec 7",
+      "url": "https://www.businessinsider.com/haneen-azhar-claude-code-ai-agents-entry-level-jobs-2026-12",
+      "lead": "Gen Z's AI dilemma:",
+      "rest": "get on the train or get run over",
+      "decoys": [
+        "Vincent Kompany delivers good news for Bayern Munich",
+        "Jensen Huang committed a crime; chip-diversion probe continues",
+        "bitcoin bounces after nearing three-year low - CNBC"
       ]
     },
     {
       "section": "Science",
-      "outlet": "The Hill",
-      "date": "Dec 5",
-      "url": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/",
-      "lead": "Shrinking US population projection linked",
-      "rest": "to Trump policies sparks alarm",
+      "outlet": "World Health Organization",
+      "date": "Dec 7",
+      "url": "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration",
+      "lead": "Advancing AI for health:",
+      "rest": "from innovation to impact through global collaboration",
       "decoys": [
-        "despite Big Ten championship loss",
-        "with upper-body injury, TSN reports",
-        "despite 2029 release date leak"
+        "after 42 days with no new infections",
+        "at Amazon and get it before Christmas",
+        "and Xbox shortages, NYT reports via Techmeme"
       ]
     },
     {
-      "section": "Health",
-      "outlet": "Nbc News",
-      "date": "Dec 5",
-      "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-s-legal-team-requests-25-year-sentence-274723397897",
-      "lead": "Luigi Mangione’s legal",
-      "rest": "team requests 25-year sentence",
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 7",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-wrong-kind-nfl-history-114548138.html",
+      "lead": "Bills make the wrong kind of NFL",
+      "rest": "history: 9 stats from loss to Patriots",
       "decoys": [
-        "Nvidia scrutiny - Politico",
-        "05 Dec 2026 PST",
-        "Vance reboots compassionate conservatism"
+        "'came home from the US too early'",
+        "even on holidays and at family tables",
+        "Vincent Kompany delivers good news for Bayern Munich"
       ]
     },
     {
-      "section": "Politics",
+      "section": "Entertainment",
       "outlet": "Huffpost",
-      "date": "Dec 5",
-      "url": "https://www.huffpost.com/entry/ron-johnson-social-security-ponzi-scheme_n_6b14bef5e4b0a5ac15fa1bff",
-      "lead": "GOP Senator Faces Social Security Backlash",
-      "rest": "After Doubling Down On ‘Ponzi Scheme’ Claim",
+      "date": "Dec 7",
+      "url": "https://www.huffpost.com/entry/justin-herbert-pervert_n_6b1685e1e4b011ad73a45b2e",
+      "lead": "NFL Host Calls Justin Herbert 'Justin Pervert'",
+      "rest": "In One Nasty Slip-Up",
       "decoys": [
-        "and Waffles suspends operations - AP News",
-        "With Velvet Antlers - Cowboy State Daily",
-        "From an Increasingly Popular Way to Pay"
+        "on AOC’s 2028 Dilemma",
+        "as New Losses Hit",
+        "With Merger Guidelines Revamp"
       ]
     },
     {
-      "section": "World",
-      "outlet": "The Guardian",
-      "date": "Dec 5",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
-      "lead": "New York City activists rally against plan",
-      "rest": "to raze and rebuild public housing",
+      "section": "Top story",
+      "outlet": "Apnews",
+      "date": "Dec 7",
+      "url": "https://apnews.com/article/pope-vatican-travel-croatia-slovenia-04bd8e5446a3315fab733c4c4c496328",
+      "lead": "Pope Leo XIV will visit Croatia",
+      "rest": "and Slovenia in May",
       "decoys": [
-        "in Avengers: Doomsday clip, SlashFilm reports",
-        "and proposed 23-hour US trading discussed",
-        "for NFL Week 13 and Cowboys-Seahawks"
-      ]
-    },
-    {
-      "section": "Business",
-      "outlet": "Business Standard",
-      "date": "Dec 5",
-      "url": "https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html",
-      "lead": "Nvidia delays 10-Q,",
-      "rest": "admits management failings amid mounting scrutiny",
-      "decoys": [
-        "of microbial activity on your skin",
-        "Jensen Huang's security clearance, China concerns",
-        "Big Ten Championship win over UCLA"
+        "into a near-quantum state",
+        "for the Iran war?",
+        "with one glaring problem"
       ]
     }
   ]
