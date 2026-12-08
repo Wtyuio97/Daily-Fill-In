@@ -1,103 +1,103 @@
 {
-  "number": 23,
-  "key": "2026-12-07",
-  "dateLabel": "Monday, December 7, 2026",
-  "shortDate": "Dec 7, 2026",
+  "number": 24,
+  "key": "2026-12-08",
+  "dateLabel": "Tuesday, December 8, 2026",
+  "shortDate": "Dec 8, 2026",
   "newsKey": null,
   "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-07T23:49:47.831Z",
+  "generatedAt": "2026-12-08T21:56:35.456Z",
   "headlines": [
     {
       "section": "World",
       "outlet": "Usnews",
-      "date": "Dec 7",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-07/french-holdout-student-protesters-risk-losing-a-year-as-they-keep-up-the-struggle",
-      "lead": "French Holdout Student Protesters Risk Losing a Year",
-      "rest": "as They Keep up the Struggle",
+      "date": "Dec 8",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-08/exclusive-russia-readies-ground-for-central-bank-chief-to-stay-on-and-handle-ukraine-war-fallout",
+      "lead": "Exclusive-Russia Readies Ground for Central Bank Chief",
+      "rest": "to Stay on and Handle Ukraine War Fallout",
       "decoys": [
-        "After U.S. Fighter Jet ‘Incorrectly Targeted’",
-        "to More Weight Loss Than Zepbound",
-        "Without Their Beloved Guide to Society’s Elite"
+        "for Second Time in Three Days, Data Shows",
+        "from Roman Space Telescope - NASA Science (.gov)",
+        "To 1 Very Simple Kennedy Center Question"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 7",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWV4MVp2ZXdJM2xwNmF3M3R4dFlyZ0Fpd0FaTzR2by1XQVB0VGpoSWpobG5JeVZ0Zm1LenhhcmFNN0ItME1Wb2xQVjFOaEdrYUlXajVLbnpDSXBvT3loQzNvS0szYnBKdmlfZUkyamdJLUxaRUVmRzZGSU01Nk5tb25Id2xpMXphTXk3b3BHTDNSZzJTdzlBVEY3Y19lZG9STWloVEEyM3l3SjA5ang0NktsbFRiN03SAbwBQVVfeXFMTUdzWmpUTTJkcGtwaGtqc2FUWkhaSm52YUlQaVNoN3QtSW1qeUg1ZmdYS3FnS1hBdDNiYnVkckttWE1EQ3c5WWt2aE1vMHJIdk1SNGhyUHM0Z2ZQSndwZ2prQlFTRE1zb2IxWkNobGhTbzAzajY0Rmw2bUdhcnp4NVg4Y2RqaGxyaHFhbWMtMHRQUFpiZnhRWi1aN0RnLV8zOEt4aG1Fck93ejRkakEzNFVoUTZJY1BiQmQ4VEM?oc=5",
-      "lead": "Tech trade volatility: Nvidia falls,",
-      "rest": "bitcoin bounces after nearing three-year low - CNBC",
+      "date": "Dec 8",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5",
+      "lead": "Nvidia board sued by investor",
+      "rest": "for rehiring Huang after affairs - Yahoo Finance",
       "decoys": [
-        "Vincent Kompany delivers good news for Bayern Munich",
-        "Jensen Huang committed a crime; chip-diversion probe continues",
-        "get on the train or get run over"
+        "at the second attempt in the Youth League",
+        "in security cameras in tribute to British actor",
+        "to get your discs spinning on the go"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Business Insider",
-      "date": "Dec 7",
-      "url": "https://www.businessinsider.com/haneen-azhar-claude-code-ai-agents-entry-level-jobs-2026-12",
-      "lead": "Gen Z's AI dilemma:",
-      "rest": "get on the train or get run over",
+      "outlet": "Forbes",
+      "date": "Dec 8",
+      "url": "https://www.forbes.com/sites/grrlscientist/2026/12/08/city-crows-are-bigger-scaredy-cats-than-country-crows/",
+      "lead": "City Crows Are Bigger Scaredy Cats",
+      "rest": "Than Country Crows",
       "decoys": [
-        "Vincent Kompany delivers good news for Bayern Munich",
-        "Jensen Huang committed a crime; chip-diversion probe continues",
-        "bitcoin bounces after nearing three-year low - CNBC"
+        "in Petit Planet",
+        "On in November",
+        "in Stojan Medical Systems"
       ]
     },
     {
       "section": "Science",
-      "outlet": "World Health Organization",
-      "date": "Dec 7",
-      "url": "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration",
-      "lead": "Advancing AI for health:",
-      "rest": "from innovation to impact through global collaboration",
+      "outlet": "Npr",
+      "date": "Dec 8",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
+      "lead": "Scientists install sensors in Lake Superior",
+      "rest": "to spot and study 'ghost particles'",
       "decoys": [
-        "after 42 days with no new infections",
-        "at Amazon and get it before Christmas",
-        "and Xbox shortages, NYT reports via Techmeme"
+        "for kids—with parental controls in tow",
+        "about illegal voting scandal in NJ",
+        "in backing Infantino in FIFA election"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 7",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-wrong-kind-nfl-history-114548138.html",
-      "lead": "Bills make the wrong kind of NFL",
-      "rest": "history: 9 stats from loss to Patriots",
+      "date": "Dec 8",
+      "url": "https://sports.yahoo.com/tennis/articles/serena-williams-coach-remains-tight-095053508.html",
+      "lead": "Serena Williams’ Coach Remains Tight-lipped",
+      "rest": "On American’s 2027 Tournament Plans",
       "decoys": [
-        "'came home from the US too early'",
-        "even on holidays and at family tables",
-        "Vincent Kompany delivers good news for Bayern Munich"
+        "in Trump’s Red Carpet Rant",
+        "to Pay for D.C. Projects",
+        "In Recurring Role Alongside Stanley Tucci"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Huffpost",
-      "date": "Dec 7",
-      "url": "https://www.huffpost.com/entry/justin-herbert-pervert_n_6b1685e1e4b011ad73a45b2e",
-      "lead": "NFL Host Calls Justin Herbert 'Justin Pervert'",
-      "rest": "In One Nasty Slip-Up",
+      "outlet": "Nbc News",
+      "date": "Dec 8",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/banksy-sees-eyes-michael-caine-security-cameras-tribute-british-actor-rcna613454",
+      "lead": "Banksy sees the eyes of Michael Caine",
+      "rest": "in security cameras in tribute to British actor",
       "decoys": [
-        "on AOC’s 2028 Dilemma",
-        "as New Losses Hit",
-        "With Merger Guidelines Revamp"
+        "for rehiring Huang after affairs - Yahoo Finance",
+        "to succeed Chuck Schumer as leader — yet",
+        "to get your discs spinning on the go"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Apnews",
-      "date": "Dec 7",
-      "url": "https://apnews.com/article/pope-vatican-travel-croatia-slovenia-04bd8e5446a3315fab733c4c4c496328",
-      "lead": "Pope Leo XIV will visit Croatia",
-      "rest": "and Slovenia in May",
+      "outlet": "New York Post",
+      "date": "Dec 8",
+      "url": "https://nypost.com/2026/12/08/us-news/dramatic-moment-boat-explodes-twice-after-running-aground-in-massachusetts-during-storm/",
+      "lead": "Dramatic moment boat explodes",
+      "rest": "after running aground in Massachusetts during storm",
       "decoys": [
-        "into a near-quantum state",
-        "for the Iran war?",
-        "with one glaring problem"
+        "as PSG, Real Madrid and Chelsea circle",
+        "and awareness programs to keep children safe",
+        "to AI’s growing ability to influence people"
       ]
     }
   ]
