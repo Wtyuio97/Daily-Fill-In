@@ -1,103 +1,103 @@
 {
-  "number": 24,
-  "key": "2026-12-08",
-  "dateLabel": "Tuesday, December 8, 2026",
-  "shortDate": "Dec 8, 2026",
+  "number": 25,
+  "key": "2026-12-09",
+  "dateLabel": "Wednesday, December 9, 2026",
+  "shortDate": "Dec 9, 2026",
   "newsKey": null,
   "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-08T21:56:35.456Z",
+  "generatedAt": "2026-12-10T00:54:13.630Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Usnews",
-      "date": "Dec 8",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-08/exclusive-russia-readies-ground-for-central-bank-chief-to-stay-on-and-handle-ukraine-war-fallout",
-      "lead": "Exclusive-Russia Readies Ground for Central Bank Chief",
-      "rest": "to Stay on and Handle Ukraine War Fallout",
+      "outlet": "The Guardian",
+      "date": "Dec 9",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+      "lead": "Fed expected to raise interest rates",
+      "rest": "despite Trump pressure – US politics live",
       "decoys": [
-        "for Second Time in Three Days, Data Shows",
-        "from Roman Space Telescope - NASA Science (.gov)",
-        "To 1 Very Simple Kennedy Center Question"
+        "in Mali, Reuters reports—but ‘nothing concrete’ yet",
+        "as traders await Fed interest rate decision",
+        "and investors just put in $500 million"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 8",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5",
-      "lead": "Nvidia board sued by investor",
-      "rest": "for rehiring Huang after affairs - Yahoo Finance",
+      "date": "Dec 9",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9HOGE4TXZ5RDdpNUlVZHloVEx1S1pnTFZ5XzMzdjlkcFBidlFYMUFYQWxWQUNEaVFzOFdHTncwSW9JNm5FWFZ5dG9paEwxT2ZoMk04MVdnTHA0dUtZY3pGNW9pdEROcU03RXF2NDFEU01XVkU0ZzRZMFpQRU5QeHRhcmFseFB2bUNZYUZuZ09weUxLNDVCanZBdFpRVzJvVjRJVWJ2TkdVaUxqb0xQYnFFcTlzOU0?oc=5",
+      "lead": "Microsoft's new workplace reality:",
+      "rest": "Give 1,000% or take a buyout - Yahoo Finance",
       "decoys": [
-        "at the second attempt in the Youth League",
-        "in security cameras in tribute to British actor",
-        "to get your discs spinning on the go"
+        "Can these body-scan startups map the future of health?",
+        "here are 5 ideas for new UFC titles",
+        "Why Piper Sandler thinks the sell-off is overdone"
       ]
     },
     {
       "section": "Tech",
       "outlet": "Forbes",
-      "date": "Dec 8",
-      "url": "https://www.forbes.com/sites/grrlscientist/2026/12/08/city-crows-are-bigger-scaredy-cats-than-country-crows/",
-      "lead": "City Crows Are Bigger Scaredy Cats",
-      "rest": "Than Country Crows",
+      "date": "Dec 9",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/09/governance-and-data-location-real-barriers-to-enterprise-ai-adoption/",
+      "lead": "Governance And Data Location:",
+      "rest": "Real Barriers To Enterprise AI Adoption",
       "decoys": [
-        "in Petit Planet",
-        "On in November",
-        "in Stojan Medical Systems"
+        "Only the Crash Logs Knew Why.",
+        "Can Bucs defend their Carling Knockout title?",
+        "Is Making Miscarriages More Dangerous"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Npr",
-      "date": "Dec 8",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
-      "lead": "Scientists install sensors in Lake Superior",
-      "rest": "to spot and study 'ghost particles'",
+      "outlet": "Nbc News",
+      "date": "Dec 9",
+      "url": "https://www.nbcnews.com/science/environment/el-nino-sea-lions-seabirds-marine-animals-death-rcna613559",
+      "lead": "Sea lions, seabirds and other marine animals likely",
+      "rest": "to die as El Niño heats the ocean",
       "decoys": [
-        "for kids—with parental controls in tow",
-        "about illegal voting scandal in NJ",
-        "in backing Infantino in FIFA election"
+        "to know before Friday's title fight - ESPN",
+        "to 32% higher risk of chronic bowel disease",
+        "in Canyonlands with a mysterious origin - SFGATE"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 8",
-      "url": "https://sports.yahoo.com/tennis/articles/serena-williams-coach-remains-tight-095053508.html",
-      "lead": "Serena Williams’ Coach Remains Tight-lipped",
-      "rest": "On American’s 2027 Tournament Plans",
+      "date": "Dec 9",
+      "url": "https://sports.yahoo.com/nfl/articles/adam-schefter-says-drake-maye-125000341.html",
+      "lead": "Adam Schefter says when Drake Maye",
+      "rest": "is expected to return from injury",
       "decoys": [
-        "in Trump’s Red Carpet Rant",
-        "to Pay for D.C. Projects",
-        "In Recurring Role Alongside Stanley Tucci"
+        "Dortmund surprise set for another milestone",
+        "tech jitters linger as Fed looms",
+        "rocky past of giant gas planets"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Nbc News",
-      "date": "Dec 8",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/banksy-sees-eyes-michael-caine-security-cameras-tribute-british-actor-rcna613454",
-      "lead": "Banksy sees the eyes of Michael Caine",
-      "rest": "in security cameras in tribute to British actor",
+      "outlet": "Buzzfeed",
+      "date": "Dec 9",
+      "url": "https://www.buzzfeed.com/shelbo998/which-iconic-christmas-character-are-you",
+      "lead": "Which Iconic Christmas",
+      "rest": "Character Are You?",
       "decoys": [
-        "for rehiring Huang after affairs - Yahoo Finance",
-        "to succeed Chuck Schumer as leader — yet",
-        "to get your discs spinning on the go"
+        "December 9, 2026",
+        "We Beat Next?",
+        "Cream 'Magically Erases Wrinkles'"
       ]
     },
     {
       "section": "Top story",
       "outlet": "New York Post",
-      "date": "Dec 8",
-      "url": "https://nypost.com/2026/12/08/us-news/dramatic-moment-boat-explodes-twice-after-running-aground-in-massachusetts-during-storm/",
-      "lead": "Dramatic moment boat explodes",
-      "rest": "after running aground in Massachusetts during storm",
+      "date": "Dec 9",
+      "url": "https://nypost.com/2026/12/09/us-news/former-usc-president-calls-for-rule-enforcement-to-pull-american-higher-education-out-of-sudden-collapse/",
+      "lead": "Former USC president calls boycotting,",
+      "rest": "divesting from Israeli institutions ‘a betrayal of our values’",
       "decoys": [
-        "as PSG, Real Madrid and Chelsea circle",
-        "and awareness programs to keep children safe",
-        "to AI’s growing ability to influence people"
+        "after bringing wheelbarrow onto private property to retrieve deer",
+        "for my business and ended up training my own",
+        "Give 1,000% or take a buyout - Yahoo Finance"
       ]
     }
   ]

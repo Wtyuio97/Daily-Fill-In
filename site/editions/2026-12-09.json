@@ -1,0 +1,104 @@
+{
+  "number": 25,
+  "key": "2026-12-09",
+  "dateLabel": "Wednesday, December 9, 2026",
+  "shortDate": "Dec 9, 2026",
+  "newsKey": null,
+  "newsDateLabel": null,
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-10T00:54:13.630Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "The Guardian",
+      "date": "Dec 9",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+      "lead": "Fed expected to raise interest rates",
+      "rest": "despite Trump pressure – US politics live",
+      "decoys": [
+        "in Mali, Reuters reports—but ‘nothing concrete’ yet",
+        "as traders await Fed interest rate decision",
+        "and investors just put in $500 million"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 9",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9HOGE4TXZ5RDdpNUlVZHloVEx1S1pnTFZ5XzMzdjlkcFBidlFYMUFYQWxWQUNEaVFzOFdHTncwSW9JNm5FWFZ5dG9paEwxT2ZoMk04MVdnTHA0dUtZY3pGNW9pdEROcU03RXF2NDFEU01XVkU0ZzRZMFpQRU5QeHRhcmFseFB2bUNZYUZuZ09weUxLNDVCanZBdFpRVzJvVjRJVWJ2TkdVaUxqb0xQYnFFcTlzOU0?oc=5",
+      "lead": "Microsoft's new workplace reality:",
+      "rest": "Give 1,000% or take a buyout - Yahoo Finance",
+      "decoys": [
+        "Can these body-scan startups map the future of health?",
+        "here are 5 ideas for new UFC titles",
+        "Why Piper Sandler thinks the sell-off is overdone"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Forbes",
+      "date": "Dec 9",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/09/governance-and-data-location-real-barriers-to-enterprise-ai-adoption/",
+      "lead": "Governance And Data Location:",
+      "rest": "Real Barriers To Enterprise AI Adoption",
+      "decoys": [
+        "Only the Crash Logs Knew Why.",
+        "Can Bucs defend their Carling Knockout title?",
+        "Is Making Miscarriages More Dangerous"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Nbc News",
+      "date": "Dec 9",
+      "url": "https://www.nbcnews.com/science/environment/el-nino-sea-lions-seabirds-marine-animals-death-rcna613559",
+      "lead": "Sea lions, seabirds and other marine animals likely",
+      "rest": "to die as El Niño heats the ocean",
+      "decoys": [
+        "to know before Friday's title fight - ESPN",
+        "to 32% higher risk of chronic bowel disease",
+        "in Canyonlands with a mysterious origin - SFGATE"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 9",
+      "url": "https://sports.yahoo.com/nfl/articles/adam-schefter-says-drake-maye-125000341.html",
+      "lead": "Adam Schefter says when Drake Maye",
+      "rest": "is expected to return from injury",
+      "decoys": [
+        "Dortmund surprise set for another milestone",
+        "tech jitters linger as Fed looms",
+        "rocky past of giant gas planets"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Buzzfeed",
+      "date": "Dec 9",
+      "url": "https://www.buzzfeed.com/shelbo998/which-iconic-christmas-character-are-you",
+      "lead": "Which Iconic Christmas",
+      "rest": "Character Are You?",
+      "decoys": [
+        "December 9, 2026",
+        "We Beat Next?",
+        "Cream 'Magically Erases Wrinkles'"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "New York Post",
+      "date": "Dec 9",
+      "url": "https://nypost.com/2026/12/09/us-news/former-usc-president-calls-for-rule-enforcement-to-pull-american-higher-education-out-of-sudden-collapse/",
+      "lead": "Former USC president calls boycotting,",
+      "rest": "divesting from Israeli institutions ‘a betrayal of our values’",
+      "decoys": [
+        "after bringing wheelbarrow onto private property to retrieve deer",
+        "for my business and ended up training my own",
+        "Give 1,000% or take a buyout - Yahoo Finance"
+      ]
+    }
+  ]
+}
