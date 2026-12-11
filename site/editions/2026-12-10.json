@@ -1,0 +1,104 @@
+{
+  "number": 26,
+  "key": "2026-12-10",
+  "dateLabel": "Thursday, December 10, 2026",
+  "shortDate": "Dec 10, 2026",
+  "newsKey": null,
+  "newsDateLabel": null,
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-11T03:25:19.813Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 10",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-10/germany-awards-contracts-for-military-satellites-to-inspect-disrupt-spacecraft",
+      "lead": "Germany Awards Contracts for Military Satellites",
+      "rest": "to Inspect, Disrupt Spacecraft",
+      "decoys": [
+        "by His Own Budget",
+        "Over Home Prayer Gatherings",
+        "to Rust and Go"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 10",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd096THpHdGFYNFFUWFRpQ1RpSWVpTUVFZnBPOWUtUDVEOW9sS3lsR2dUOHJLcUVmbC04WmN0UGgxeWtPLWRTaDB6eEJ5VFp4NGFoQU5kNTBOMVB0dkRyeVl3VER0UHJLVHNYaWVTb1J2aFBYb1FhOWFfTUhQeTR4TXRzQVI?oc=5",
+      "lead": "Wall Street banks given $60bn capital boost",
+      "rest": "by final Basel rules - Financial Times",
+      "decoys": [
+        "to make your inbox a calmer place",
+        "from Alzheimer’s: study - New York Post",
+        "as probes into AI chip sales deepen"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Tech Crunch",
+      "date": "Dec 10",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "lead": "Sunflower’s AI email app is designed",
+      "rest": "to make your inbox a calmer place",
+      "decoys": [
+        "by final Basel rules - Financial Times",
+        "from Alzheimer’s: study - New York Post",
+        "as probes into AI chip sales deepen"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Cornell Chronicle",
+      "date": "Dec 10",
+      "url": "https://news.cornell.edu/stories/2026/12/matthew-delisa-elected-national-academy-inventors",
+      "lead": "Matthew DeLisa elected",
+      "rest": "to National Academy of Inventors",
+      "decoys": [
+        "to Maryland Theatre Dec. 12-13",
+        "To Study How We Move",
+        "But Annual Level at 3.7%"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 10",
+      "url": "https://sports.yahoo.com/nba/article/the-rockets-are-rolling-and-kevin-durant-has-a-reduced-role-is-it-sustainable-153017804.html",
+      "lead": "The Rockets are rolling and Kevin Durant",
+      "rest": "has a reduced role. Is it sustainable?",
+      "decoys": [
+        "swindled 245 free flights is finally grounded",
+        "'doesn't want to take on the board'",
+        "Xbox Series X inspired by Avengers: Doomsday"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Rolling Stone",
+      "date": "Dec 10",
+      "url": "https://www.rollingstone.com/music/music-features/50-years-ago-rush-2112-concert-1235673026/",
+      "lead": "50 Years Ago Today:",
+      "rest": "Rush Play the Only ‘2112’-Era Concert Captured on Film",
+      "decoys": [
+        "Will It Consume Tesla's Megapack Output? - Investor's Business Daily",
+        "in an S&P 500 ETF Grow to by 2040?",
+        "He Hasn’t Retired And It's Pretty NSFW"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "The Guardian",
+      "date": "Dec 10",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/tennessee-parade-fried-bologna-sandwich",
+      "lead": "Meat is marshal: Tennessee town picks",
+      "rest": "fried bologna sandwich to lead parade",
+      "decoys": [
+        "accused of rigging fights - ESPN",
+        "long he celebrated win over Bills",
+        "system or just your bank account?"
+      ]
+    }
+  ]
+}
