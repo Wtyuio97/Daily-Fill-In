@@ -1,103 +1,103 @@
 {
-  "number": 26,
-  "key": "2026-12-10",
-  "dateLabel": "Thursday, December 10, 2026",
-  "shortDate": "Dec 10, 2026",
+  "number": 27,
+  "key": "2026-12-11",
+  "dateLabel": "Friday, December 11, 2026",
+  "shortDate": "Dec 11, 2026",
   "newsKey": null,
   "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-11T03:25:19.813Z",
+  "generatedAt": "2026-12-12T03:22:00.200Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Usnews",
-      "date": "Dec 10",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-10/germany-awards-contracts-for-military-satellites-to-inspect-disrupt-spacecraft",
-      "lead": "Germany Awards Contracts for Military Satellites",
-      "rest": "to Inspect, Disrupt Spacecraft",
+      "outlet": "The Washington Post",
+      "date": "Dec 11",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/",
+      "lead": "U.S. Embassy in Ukraine closes temporarily",
+      "rest": "after major missile attack on Kyiv",
       "decoys": [
-        "by His Own Budget",
-        "Over Home Prayer Gatherings",
-        "to Rust and Go"
+        "with service dog can come home",
+        "in Seattle. Health officials must respond",
+        "as interim chief ahead of retirement"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 10",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd096THpHdGFYNFFUWFRpQ1RpSWVpTUVFZnBPOWUtUDVEOW9sS3lsR2dUOHJLcUVmbC04WmN0UGgxeWtPLWRTaDB6eEJ5VFp4NGFoQU5kNTBOMVB0dkRyeVl3VER0UHJLVHNYaWVTb1J2aFBYb1FhOWFfTUhQeTR4TXRzQVI?oc=5",
-      "lead": "Wall Street banks given $60bn capital boost",
-      "rest": "by final Basel rules - Financial Times",
+      "date": "Dec 11",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGlvUW5Rd2ZXVThvQTJQMzRwTGdONFZOXzNZLVptTGllSFA5T2dWVDBLSTA0a1NuMlJqX01oMzNsTlo4emw2V1doWWNCRmFoR1RvNUZPV1FweThwb3hLek9mbEV0NTB0VnFEQ3dCazlXU0F5Z3Y5cEN5MUY2WVhpQ3otMTQ?oc=5",
+      "lead": "Brazil backs ‘big tech tax’,",
+      "rest": "inflaming US tensions - Financial Times",
       "decoys": [
-        "to make your inbox a calmer place",
-        "from Alzheimer’s: study - New York Post",
-        "as probes into AI chip sales deepen"
+        "after major missile attack on Kyiv",
+        "to simpler cooling for future machines",
+        "with service dog can come home"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Tech Crunch",
-      "date": "Dec 10",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "lead": "Sunflower’s AI email app is designed",
-      "rest": "to make your inbox a calmer place",
+      "outlet": "Forbes",
+      "date": "Dec 11",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/how-to-keep-enterprise-software-from-turning-into-shelfware/",
+      "lead": "How To Keep Enterprise Software",
+      "rest": "From Turning Into Shelfware",
       "decoys": [
-        "by final Basel rules - Financial Times",
-        "from Alzheimer’s: study - New York Post",
-        "as probes into AI chip sales deepen"
+        "on AI, Rate Concerns",
+        "for Friday, Dec. 11",
+        "In A Major Role"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Cornell Chronicle",
-      "date": "Dec 10",
-      "url": "https://news.cornell.edu/stories/2026/12/matthew-delisa-elected-national-academy-inventors",
-      "lead": "Matthew DeLisa elected",
-      "rest": "to National Academy of Inventors",
+      "outlet": "Fox News",
+      "date": "Dec 11",
+      "url": "https://www.foxnews.com/tech/what-do-you-think-celebrity-passport-hack-is-personal-info-safe",
+      "lead": "WEIGH IN: After celebrity passport hack,",
+      "rest": "is your personal info safe?",
       "decoys": [
-        "to Maryland Theatre Dec. 12-13",
-        "To Study How We Move",
-        "But Annual Level at 3.7%"
+        "reveal hidden history, scientists find",
+        "be bigger than you think",
+        "is a war on prosperity"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 10",
-      "url": "https://sports.yahoo.com/nba/article/the-rockets-are-rolling-and-kevin-durant-has-a-reduced-role-is-it-sustainable-153017804.html",
-      "lead": "The Rockets are rolling and Kevin Durant",
-      "rest": "has a reduced role. Is it sustainable?",
+      "date": "Dec 11",
+      "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-responds-man-city-152034444.html",
+      "lead": "Enzo Maresca responds",
+      "rest": "to Man City legend's Enzo Fernández criticism",
       "decoys": [
-        "swindled 245 free flights is finally grounded",
-        "'doesn't want to take on the board'",
-        "Xbox Series X inspired by Avengers: Doomsday"
+        "to mystery boyfriend after Aaron Rodgers drama",
+        "as stunned customer finds feet poking out",
+        "in Japan. Here's what TikTok doesn't show."
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Rolling Stone",
-      "date": "Dec 10",
-      "url": "https://www.rollingstone.com/music/music-features/50-years-ago-rush-2112-concert-1235673026/",
-      "lead": "50 Years Ago Today:",
-      "rest": "Rush Play the Only ‘2112’-Era Concert Captured on Film",
+      "outlet": "Business Insider",
+      "date": "Dec 11",
+      "url": "https://www.businessinsider.com/visited-punch-viral-baby-monkey-ikea-orangutan-japanese-zoo-ichikawa2026-3",
+      "lead": "I visited Punch, the famous baby monkey,",
+      "rest": "in Japan. Here's what TikTok doesn't show.",
       "decoys": [
-        "Will It Consume Tesla's Megapack Output? - Investor's Business Daily",
-        "in an S&P 500 ETF Grow to by 2040?",
-        "He Hasn’t Retired And It's Pretty NSFW"
+        "as stunned customer finds feet poking out",
+        "for Chuck Schumer’s Senate seat in 2028",
+        "to Trump as persecution exposes deeper threats"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "The Guardian",
-      "date": "Dec 10",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/tennessee-parade-fried-bologna-sandwich",
-      "lead": "Meat is marshal: Tennessee town picks",
-      "rest": "fried bologna sandwich to lead parade",
+      "outlet": "Raw Story",
+      "date": "Dec 11",
+      "url": "https://www.rawstory.com/space-force-2678695551/",
+      "lead": "Americans footing $121B Pentagon 'secret' they’re",
+      "rest": "'not allowed to know about': analysis",
       "decoys": [
-        "accused of rigging fights - ESPN",
-        "long he celebrated win over Bills",
-        "system or just your bank account?"
+        "Dolly Parton gives emotional cancer update",
+        "ahead of exciting Week 6 weekend",
+        "record $3.64 a mile in November"
       ]
     }
   ]
