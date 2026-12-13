@@ -1,103 +1,103 @@
 {
-  "number": 27,
-  "key": "2026-12-11",
-  "dateLabel": "Friday, December 11, 2026",
-  "shortDate": "Dec 11, 2026",
+  "number": 28,
+  "key": "2026-12-12",
+  "dateLabel": "Saturday, December 12, 2026",
+  "shortDate": "Dec 12, 2026",
   "newsKey": null,
   "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-12T03:22:00.200Z",
+  "generatedAt": "2026-12-13T02:00:36.322Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "The Washington Post",
-      "date": "Dec 11",
-      "url": "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/",
-      "lead": "U.S. Embassy in Ukraine closes temporarily",
-      "rest": "after major missile attack on Kyiv",
+      "outlet": "Los Angeles Times",
+      "date": "Dec 12",
+      "url": "https://www.latimes.com/science/story/2026-12-12/trump-officials-issue-ban-on-synthetic-kratom-but-not-plant-favored-by-supplement-industry",
+      "lead": "Trump officials issue a ban on synthetic kratom",
+      "rest": "but not the plant favored by supplement industry",
       "decoys": [
-        "with service dog can come home",
-        "in Seattle. Health officials must respond",
-        "as interim chief ahead of retirement"
+        "to fight AI hackers with AI - Axios",
+        "to do her own gift shopping for grandkids",
+        "in a week amid gas shortages and flu"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 11",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGlvUW5Rd2ZXVThvQTJQMzRwTGdONFZOXzNZLVptTGllSFA5T2dWVDBLSTA0a1NuMlJqX01oMzNsTlo4emw2V1doWWNCRmFoR1RvNUZPV1FweThwb3hLek9mbEV0NTB0VnFEQ3dCazlXU0F5Z3Y5cEN5MUY2WVhpQ3otMTQ?oc=5",
-      "lead": "Brazil backs ‘big tech tax’,",
-      "rest": "inflaming US tensions - Financial Times",
+      "date": "Dec 12",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUlVMd0hoXzRHbk1ObmVUdWk0MUx4V0NFVDZwVWt6WHcwb1FxN1EycWxLZVVUSTg3V2duTGVSZXVjbXdoLTJHOWQ3WkdkQ0xZN3N0OXRzRGdPQXl0TUtILUdtNUFRcjhRVzZaUENTWDh1NlJBRHptY2RwVQ?oc=5",
+      "lead": "Trump wants federal agencies",
+      "rest": "to fight AI hackers with AI - Axios",
       "decoys": [
-        "after major missile attack on Kyiv",
-        "to simpler cooling for future machines",
-        "with service dog can come home"
+        "with one canvas (the page is never touched)",
+        "in a week amid gas shortages and flu",
+        "but not the plant favored by supplement industry"
       ]
     },
     {
       "section": "Tech",
       "outlet": "Forbes",
-      "date": "Dec 11",
-      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/how-to-keep-enterprise-software-from-turning-into-shelfware/",
-      "lead": "How To Keep Enterprise Software",
-      "rest": "From Turning Into Shelfware",
+      "date": "Dec 12",
+      "url": "https://www.forbes.com/sites/traversmark/2026/12/12/2-small-bedtime-habits-for-much-happier-mornings-by-a-psychologist/",
+      "lead": "2 Small ‘Bedtime Habits’",
+      "rest": "For Much Happier Mornings, By A Psychologist",
       "decoys": [
-        "on AI, Rate Concerns",
-        "for Friday, Dec. 11",
-        "In A Major Role"
+        "to Watch vs. Commanders in Week 14",
+        "but That May Be an Illusion",
+        "To Win 15K New Customers—Here’s How"
       ]
     },
     {
       "section": "Science",
       "outlet": "Fox News",
-      "date": "Dec 11",
-      "url": "https://www.foxnews.com/tech/what-do-you-think-celebrity-passport-hack-is-personal-info-safe",
-      "lead": "WEIGH IN: After celebrity passport hack,",
-      "rest": "is your personal info safe?",
+      "date": "Dec 12",
+      "url": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+      "lead": "How AI could affect",
+      "rest": "your holiday return refunds",
       "decoys": [
-        "reveal hidden history, scientists find",
-        "be bigger than you think",
-        "is a war on prosperity"
+        "What to watch, prediction",
+        "road-rage video goes viral",
+        "some snow starting this weekend"
       ]
     },
     {
       "section": "Sports",
-      "outlet": "Yahoo! News",
-      "date": "Dec 11",
-      "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-responds-man-city-152034444.html",
-      "lead": "Enzo Maresca responds",
-      "rest": "to Man City legend's Enzo Fernández criticism",
+      "outlet": "Apnews",
+      "date": "Dec 12",
+      "url": "https://apnews.com/article/golf-mauritius-open-forrest-finch-65228002f8afc33385e87846a45cb642",
+      "lead": "Grant Forrest is third-round leader at Mauritius Open",
+      "rest": "after content creator Finch misses cut",
       "decoys": [
-        "to mystery boyfriend after Aaron Rodgers drama",
-        "as stunned customer finds feet poking out",
-        "in Japan. Here's what TikTok doesn't show."
+        "about your cancer diagnosis in advance",
+        "but processing is its real advantage",
+        "to rival SpaceX, offers auto positioning"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Business Insider",
-      "date": "Dec 11",
-      "url": "https://www.businessinsider.com/visited-punch-viral-baby-monkey-ikea-orangutan-japanese-zoo-ichikawa2026-3",
-      "lead": "I visited Punch, the famous baby monkey,",
-      "rest": "in Japan. Here's what TikTok doesn't show.",
+      "outlet": "Rolling Stone",
+      "date": "Dec 12",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-music-documentaries-of-2026-1235670335/",
+      "lead": "The Best Music",
+      "rest": "Documentaries of 2026",
       "decoys": [
-        "as stunned customer finds feet poking out",
-        "for Chuck Schumer’s Senate seat in 2028",
-        "to Trump as persecution exposes deeper threats"
+        "'Generational' NFL Draft Prospect?",
+        "Favor LNG Vessel Economics",
+        "Chelsea Live From Anywhere"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Raw Story",
-      "date": "Dec 11",
-      "url": "https://www.rawstory.com/space-force-2678695551/",
-      "lead": "Americans footing $121B Pentagon 'secret' they’re",
-      "rest": "'not allowed to know about': analysis",
+      "outlet": "Nj",
+      "date": "Dec 12",
+      "url": "https://www.nj.com/advice/2026/12/miss-manners-grandma-gives-us-mothers-money-to-buy-her-presents-for-kids.html",
+      "lead": "Miss Manners: Grandma gives us mothers money",
+      "rest": "to buy ‘her’ presents for kids",
       "decoys": [
-        "Dolly Parton gives emotional cancer update",
-        "ahead of exciting Week 6 weekend",
-        "record $3.64 a mile in November"
+        "to rival SpaceX, offers auto positioning",
+        "on TSA's airport security body scanners?",
+        "about your cancer diagnosis in advance"
       ]
     }
   ]

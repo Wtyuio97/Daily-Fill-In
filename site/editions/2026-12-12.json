@@ -1,0 +1,104 @@
+{
+  "number": 28,
+  "key": "2026-12-12",
+  "dateLabel": "Saturday, December 12, 2026",
+  "shortDate": "Dec 12, 2026",
+  "newsKey": null,
+  "newsDateLabel": null,
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-13T02:00:36.322Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Los Angeles Times",
+      "date": "Dec 12",
+      "url": "https://www.latimes.com/science/story/2026-12-12/trump-officials-issue-ban-on-synthetic-kratom-but-not-plant-favored-by-supplement-industry",
+      "lead": "Trump officials issue a ban on synthetic kratom",
+      "rest": "but not the plant favored by supplement industry",
+      "decoys": [
+        "to fight AI hackers with AI - Axios",
+        "to do her own gift shopping for grandkids",
+        "in a week amid gas shortages and flu"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 12",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUlVMd0hoXzRHbk1ObmVUdWk0MUx4V0NFVDZwVWt6WHcwb1FxN1EycWxLZVVUSTg3V2duTGVSZXVjbXdoLTJHOWQ3WkdkQ0xZN3N0OXRzRGdPQXl0TUtILUdtNUFRcjhRVzZaUENTWDh1NlJBRHptY2RwVQ?oc=5",
+      "lead": "Trump wants federal agencies",
+      "rest": "to fight AI hackers with AI - Axios",
+      "decoys": [
+        "with one canvas (the page is never touched)",
+        "in a week amid gas shortages and flu",
+        "but not the plant favored by supplement industry"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Forbes",
+      "date": "Dec 12",
+      "url": "https://www.forbes.com/sites/traversmark/2026/12/12/2-small-bedtime-habits-for-much-happier-mornings-by-a-psychologist/",
+      "lead": "2 Small ‘Bedtime Habits’",
+      "rest": "For Much Happier Mornings, By A Psychologist",
+      "decoys": [
+        "to Watch vs. Commanders in Week 14",
+        "but That May Be an Illusion",
+        "To Win 15K New Customers—Here’s How"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Fox News",
+      "date": "Dec 12",
+      "url": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+      "lead": "How AI could affect",
+      "rest": "your holiday return refunds",
+      "decoys": [
+        "What to watch, prediction",
+        "road-rage video goes viral",
+        "some snow starting this weekend"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Apnews",
+      "date": "Dec 12",
+      "url": "https://apnews.com/article/golf-mauritius-open-forrest-finch-65228002f8afc33385e87846a45cb642",
+      "lead": "Grant Forrest is third-round leader at Mauritius Open",
+      "rest": "after content creator Finch misses cut",
+      "decoys": [
+        "about your cancer diagnosis in advance",
+        "but processing is its real advantage",
+        "to rival SpaceX, offers auto positioning"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Rolling Stone",
+      "date": "Dec 12",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-music-documentaries-of-2026-1235670335/",
+      "lead": "The Best Music",
+      "rest": "Documentaries of 2026",
+      "decoys": [
+        "'Generational' NFL Draft Prospect?",
+        "Favor LNG Vessel Economics",
+        "Chelsea Live From Anywhere"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "Nj",
+      "date": "Dec 12",
+      "url": "https://www.nj.com/advice/2026/12/miss-manners-grandma-gives-us-mothers-money-to-buy-her-presents-for-kids.html",
+      "lead": "Miss Manners: Grandma gives us mothers money",
+      "rest": "to buy ‘her’ presents for kids",
+      "decoys": [
+        "to rival SpaceX, offers auto positioning",
+        "on TSA's airport security body scanners?",
+        "about your cancer diagnosis in advance"
+      ]
+    }
+  ]
+}
