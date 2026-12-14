@@ -1,103 +1,103 @@
 {
-  "number": 28,
-  "key": "2026-12-12",
-  "dateLabel": "Saturday, December 12, 2026",
-  "shortDate": "Dec 12, 2026",
+  "number": 29,
+  "key": "2026-12-13",
+  "dateLabel": "Sunday, December 13, 2026",
+  "shortDate": "Dec 13, 2026",
   "newsKey": null,
   "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-13T02:00:36.322Z",
+  "generatedAt": "2026-12-14T01:54:31.834Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Los Angeles Times",
+      "outlet": "The Guardian",
       "date": "Dec 12",
-      "url": "https://www.latimes.com/science/story/2026-12-12/trump-officials-issue-ban-on-synthetic-kratom-but-not-plant-favored-by-supplement-industry",
-      "lead": "Trump officials issue a ban on synthetic kratom",
-      "rest": "but not the plant favored by supplement industry",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+      "lead": "Republicans stave off Democratic challenges",
+      "rest": "in two Louisiana congressional runoffs",
       "decoys": [
-        "to fight AI hackers with AI - Axios",
-        "to do her own gift shopping for grandkids",
-        "in a week amid gas shortages and flu"
+        "in India after 8-day search",
+        "and I’m not going back",
+        "on Jake Dickert, interim AD"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 12",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUlVMd0hoXzRHbk1ObmVUdWk0MUx4V0NFVDZwVWt6WHcwb1FxN1EycWxLZVVUSTg3V2duTGVSZXVjbXdoLTJHOWQ3WkdkQ0xZN3N0OXRzRGdPQXl0TUtILUdtNUFRcjhRVzZaUENTWDh1NlJBRHptY2RwVQ?oc=5",
-      "lead": "Trump wants federal agencies",
-      "rest": "to fight AI hackers with AI - Axios",
+      "date": "Dec 13",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IYi1lb0c4a3R5TVYxX0NoT1VYWnV3NS1Ma29tSkJCRjlwenNGY09UQWlHNHkySkVSOXZMYjJsMEdfbDQyZnNGYkFLZ0ZteTF6Z1pwS2Njaml2c1R6UHZmWg?oc=5",
+      "lead": "Ivosidenib and Intensive Chemotherapy",
+      "rest": "in IDH1 -Mutant Acute Myeloid Leukemia - NEJM",
       "decoys": [
-        "with one canvas (the page is never touched)",
-        "in a week amid gas shortages and flu",
-        "but not the plant favored by supplement industry"
+        "at a Time - The New York Times",
+        "in Surprise ‘SNL’ Cameo With Robert De Niro",
+        "for Your Blood Pressure, Kidney Health, and More"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Forbes",
-      "date": "Dec 12",
-      "url": "https://www.forbes.com/sites/traversmark/2026/12/12/2-small-bedtime-habits-for-much-happier-mornings-by-a-psychologist/",
-      "lead": "2 Small ‘Bedtime Habits’",
-      "rest": "For Much Happier Mornings, By A Psychologist",
+      "outlet": "Fox News",
+      "date": "Dec 13",
+      "url": "https://www.foxnews.com/us/open-cockpit-biplane-flips-emergency-landing-flagler-beach-father-son-walk-away-unhurt",
+      "lead": "Open-cockpit biplane flips during emergency landing",
+      "rest": "on Flagler Beach; father, son walk away unhurt",
       "decoys": [
-        "to Watch vs. Commanders in Week 14",
-        "but That May Be an Illusion",
-        "To Win 15K New Customers—Here’s How"
+        "as insiders flag widening rift with Trump: report",
+        "with young voters and how we fight back",
+        "to do your email homework—then ask before sending"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Fox News",
-      "date": "Dec 12",
-      "url": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
-      "lead": "How AI could affect",
-      "rest": "your holiday return refunds",
+      "outlet": "Space",
+      "date": "Dec 13",
+      "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
+      "lead": "A distant star's dusty disk may hold a",
+      "rest": "portrait of our solar system as a baby",
       "decoys": [
-        "What to watch, prediction",
-        "road-rage video goes viral",
-        "some snow starting this weekend"
+        "how RFK Jr is mishandling the measles response",
+        "big kids busy and it’s 38% off",
+        "CFP teams of all time, per ESPN"
       ]
     },
     {
       "section": "Sports",
-      "outlet": "Apnews",
-      "date": "Dec 12",
-      "url": "https://apnews.com/article/golf-mauritius-open-forrest-finch-65228002f8afc33385e87846a45cb642",
-      "lead": "Grant Forrest is third-round leader at Mauritius Open",
-      "rest": "after content creator Finch misses cut",
+      "outlet": "Yahoo! News",
+      "date": "Dec 13",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-14-expert-picks-134500277.html",
+      "lead": "NFL Week 14 expert picks,",
+      "rest": "score predictions: Titans vs. Lions",
       "decoys": [
-        "about your cancer diagnosis in advance",
-        "but processing is its real advantage",
-        "to rival SpaceX, offers auto positioning"
+        "are diving — for now",
+        "off synthetic data as real",
+        "foreign leaders and policy meetings"
       ]
     },
     {
       "section": "Entertainment",
       "outlet": "Rolling Stone",
-      "date": "Dec 12",
-      "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-music-documentaries-of-2026-1235670335/",
-      "lead": "The Best Music",
-      "rest": "Documentaries of 2026",
+      "date": "Dec 13",
+      "url": "https://www.rollingstone.com/music/music-pictures/jingle-ball-2026-all-the-action-onstage-and-backstage-1235675037/",
+      "lead": "Jingle Ball 2026:",
+      "rest": "All the Action Onstage and Backstage",
       "decoys": [
-        "'Generational' NFL Draft Prospect?",
-        "Favor LNG Vessel Economics",
-        "Chelsea Live From Anywhere"
+        "Cells Are Tuning Into Broadcasted Messages",
+        "Here's How To Do It Right",
+        "Powers of Attorney, and Incapacity Risks"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Nj",
-      "date": "Dec 12",
-      "url": "https://www.nj.com/advice/2026/12/miss-manners-grandma-gives-us-mothers-money-to-buy-her-presents-for-kids.html",
-      "lead": "Miss Manners: Grandma gives us mothers money",
-      "rest": "to buy ‘her’ presents for kids",
+      "outlet": "Cbs News",
+      "date": "Dec 13",
+      "url": "https://www.cbsnews.com/news/man-eater-bengal-tiger-captured-india/",
+      "lead": "\"Man-eater\" tiger captured",
+      "rest": "in India after 8-day search",
       "decoys": [
-        "to rival SpaceX, offers auto positioning",
-        "on TSA's airport security body scanners?",
-        "about your cancer diagnosis in advance"
+        "to join his meatgrinder war",
+        "in two Louisiana congressional runoffs",
+        "on Jake Dickert, interim AD"
       ]
     }
   ]
