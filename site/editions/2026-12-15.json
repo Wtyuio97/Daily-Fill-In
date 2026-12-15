@@ -1,0 +1,104 @@
+{
+  "number": 31,
+  "key": "2026-12-15",
+  "dateLabel": "Tuesday, December 15, 2026",
+  "shortDate": "Dec 15, 2026",
+  "newsKey": "2026-12-14",
+  "newsDateLabel": "Monday, December 14, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-15T07:39:32.084Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 14",
+      "url": "https://www.usnews.com/news/national-news/articles/2026-12-14/massive-east-coast-storm-brings-flood-and-tornado-threats-to-florida",
+      "lead": "Massive East Coast Storm Brings Flood",
+      "rest": "and Tornado Threats to Florida",
+      "decoys": [
+        "on Arch Manning’s 2027 Future",
+        "as a 2027 IEEE Fellow",
+        "In Downtown Crystal Lake Thursday"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 14",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2hKZmpYU3lpTnUzeUNwYTVxODB2R0RMajVzUGNFelRrdjNxTlRaX1ZxaW13MjJRWVJUSDRGMGdoSlFDMUxvS0RtOWZNU0dQVGFwT0VSckg0bDQycEoyeXYza3RTNFcwazU1cm1pTFY0U2ZrNDRVUGo1czlPd3FhcEt0Yzg2LTZJbzhIYUtfeExJb3lWemRmeUsyX3FsWlU?oc=5",
+      "lead": "Eric Trump loses $1bn",
+      "rest": "as his family’s crypto empire collapses - The Times",
+      "decoys": [
+        "for every child—how family conflict can affect mental health",
+        "to control your Mac by voice with ChatGPT",
+        "over alleged $75 bet on her own election"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Usa Today",
+      "date": "Dec 14",
+      "url": "https://www.usatoday.com/story/cars/news/2026/12/14/chinese-car-ban-american-shoppers-reader-reactions/93231359007/",
+      "lead": "Would Americans buy cheap Chinese cars?",
+      "rest": "Our readers weigh in",
+      "decoys": [
+        "Cafe Olli is closing",
+        "down women’s biological clock?",
+        "of Serbia blast damage"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Ieee Spectrum - Robotics",
+      "date": "Dec 14",
+      "url": "https://spectrum.ieee.org/tryengineering-at-20",
+      "lead": "IEEE TryEngineering At 20 Continues",
+      "rest": "to Inspire Future Engineers",
+      "decoys": [
+        "to USAID Ukraine Contract",
+        "After Signing Record-Breaking Contract",
+        "For Frankfort Village Board"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 14",
+      "url": "https://sports.yahoo.com/soccer/articles/mls-cup-final-vancouver-england-193822697.html",
+      "lead": "MLS Cup Final: Vancouver",
+      "rest": "And New England Seek First League Title",
+      "decoys": [
+        "(And Me) After Claiming He Has Children",
+        "to Transfer Portal Before Las Vegas Bowl",
+        "at the Edge of the Solar System"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Vulture",
+      "date": "Dec 14",
+      "url": "http://www.vulture.com/article/mick-jagger-should-do-a-solo-tour.html",
+      "lead": "Mick Jagger Should Just Get His",
+      "rest": "Rocks Off With a Solo Tour",
+      "decoys": [
+        "is cheeky calendar’s Miss December 2027",
+        "Dominated 2028 Field—What Do Polls Show?",
+        "Tony Rojas Makes His 2027 Decision"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "Kron4",
+      "date": "Dec 14",
+      "url": "https://www.kron4.com/news/bay-area/large-police-presence-at-south-san-francisco-high-school-due-to-reported-threat/",
+      "lead": "Large police presence at",
+      "rest": "South San Francisco High School due to reported threat",
+      "decoys": [
+        "EEG cap to track dog health and sleep",
+        "‘Only thing that’s bitter here is our chocolate’",
+        "I think we're going to turn around strongly this month"
+      ]
+    }
+  ]
+}

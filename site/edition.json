@@ -1,103 +1,103 @@
 {
-  "number": 29,
-  "key": "2026-12-13",
-  "dateLabel": "Sunday, December 13, 2026",
-  "shortDate": "Dec 13, 2026",
-  "newsKey": null,
-  "newsDateLabel": null,
+  "number": 31,
+  "key": "2026-12-15",
+  "dateLabel": "Tuesday, December 15, 2026",
+  "shortDate": "Dec 15, 2026",
+  "newsKey": "2026-12-14",
+  "newsDateLabel": "Monday, December 14, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-14T01:54:31.834Z",
+  "generatedAt": "2026-12-15T07:39:32.084Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "The Guardian",
-      "date": "Dec 12",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
-      "lead": "Republicans stave off Democratic challenges",
-      "rest": "in two Louisiana congressional runoffs",
+      "outlet": "Usnews",
+      "date": "Dec 14",
+      "url": "https://www.usnews.com/news/national-news/articles/2026-12-14/massive-east-coast-storm-brings-flood-and-tornado-threats-to-florida",
+      "lead": "Massive East Coast Storm Brings Flood",
+      "rest": "and Tornado Threats to Florida",
       "decoys": [
-        "in India after 8-day search",
-        "and I’m not going back",
-        "on Jake Dickert, interim AD"
+        "on Arch Manning’s 2027 Future",
+        "as a 2027 IEEE Fellow",
+        "In Downtown Crystal Lake Thursday"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 13",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IYi1lb0c4a3R5TVYxX0NoT1VYWnV3NS1Ma29tSkJCRjlwenNGY09UQWlHNHkySkVSOXZMYjJsMEdfbDQyZnNGYkFLZ0ZteTF6Z1pwS2Njaml2c1R6UHZmWg?oc=5",
-      "lead": "Ivosidenib and Intensive Chemotherapy",
-      "rest": "in IDH1 -Mutant Acute Myeloid Leukemia - NEJM",
+      "date": "Dec 14",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2hKZmpYU3lpTnUzeUNwYTVxODB2R0RMajVzUGNFelRrdjNxTlRaX1ZxaW13MjJRWVJUSDRGMGdoSlFDMUxvS0RtOWZNU0dQVGFwT0VSckg0bDQycEoyeXYza3RTNFcwazU1cm1pTFY0U2ZrNDRVUGo1czlPd3FhcEt0Yzg2LTZJbzhIYUtfeExJb3lWemRmeUsyX3FsWlU?oc=5",
+      "lead": "Eric Trump loses $1bn",
+      "rest": "as his family’s crypto empire collapses - The Times",
       "decoys": [
-        "at a Time - The New York Times",
-        "in Surprise ‘SNL’ Cameo With Robert De Niro",
-        "for Your Blood Pressure, Kidney Health, and More"
+        "for every child—how family conflict can affect mental health",
+        "to control your Mac by voice with ChatGPT",
+        "over alleged $75 bet on her own election"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Fox News",
-      "date": "Dec 13",
-      "url": "https://www.foxnews.com/us/open-cockpit-biplane-flips-emergency-landing-flagler-beach-father-son-walk-away-unhurt",
-      "lead": "Open-cockpit biplane flips during emergency landing",
-      "rest": "on Flagler Beach; father, son walk away unhurt",
+      "outlet": "Usa Today",
+      "date": "Dec 14",
+      "url": "https://www.usatoday.com/story/cars/news/2026/12/14/chinese-car-ban-american-shoppers-reader-reactions/93231359007/",
+      "lead": "Would Americans buy cheap Chinese cars?",
+      "rest": "Our readers weigh in",
       "decoys": [
-        "as insiders flag widening rift with Trump: report",
-        "with young voters and how we fight back",
-        "to do your email homework—then ask before sending"
+        "Cafe Olli is closing",
+        "down women’s biological clock?",
+        "of Serbia blast damage"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Space",
-      "date": "Dec 13",
-      "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-      "lead": "A distant star's dusty disk may hold a",
-      "rest": "portrait of our solar system as a baby",
+      "outlet": "Ieee Spectrum - Robotics",
+      "date": "Dec 14",
+      "url": "https://spectrum.ieee.org/tryengineering-at-20",
+      "lead": "IEEE TryEngineering At 20 Continues",
+      "rest": "to Inspire Future Engineers",
       "decoys": [
-        "how RFK Jr is mishandling the measles response",
-        "big kids busy and it’s 38% off",
-        "CFP teams of all time, per ESPN"
+        "to USAID Ukraine Contract",
+        "After Signing Record-Breaking Contract",
+        "For Frankfort Village Board"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 13",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-14-expert-picks-134500277.html",
-      "lead": "NFL Week 14 expert picks,",
-      "rest": "score predictions: Titans vs. Lions",
+      "date": "Dec 14",
+      "url": "https://sports.yahoo.com/soccer/articles/mls-cup-final-vancouver-england-193822697.html",
+      "lead": "MLS Cup Final: Vancouver",
+      "rest": "And New England Seek First League Title",
       "decoys": [
-        "are diving — for now",
-        "off synthetic data as real",
-        "foreign leaders and policy meetings"
+        "(And Me) After Claiming He Has Children",
+        "to Transfer Portal Before Las Vegas Bowl",
+        "at the Edge of the Solar System"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Rolling Stone",
-      "date": "Dec 13",
-      "url": "https://www.rollingstone.com/music/music-pictures/jingle-ball-2026-all-the-action-onstage-and-backstage-1235675037/",
-      "lead": "Jingle Ball 2026:",
-      "rest": "All the Action Onstage and Backstage",
+      "outlet": "Vulture",
+      "date": "Dec 14",
+      "url": "http://www.vulture.com/article/mick-jagger-should-do-a-solo-tour.html",
+      "lead": "Mick Jagger Should Just Get His",
+      "rest": "Rocks Off With a Solo Tour",
       "decoys": [
-        "Cells Are Tuning Into Broadcasted Messages",
-        "Here's How To Do It Right",
-        "Powers of Attorney, and Incapacity Risks"
+        "is cheeky calendar’s Miss December 2027",
+        "Dominated 2028 Field—What Do Polls Show?",
+        "Tony Rojas Makes His 2027 Decision"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Cbs News",
-      "date": "Dec 13",
-      "url": "https://www.cbsnews.com/news/man-eater-bengal-tiger-captured-india/",
-      "lead": "\"Man-eater\" tiger captured",
-      "rest": "in India after 8-day search",
+      "outlet": "Kron4",
+      "date": "Dec 14",
+      "url": "https://www.kron4.com/news/bay-area/large-police-presence-at-south-san-francisco-high-school-due-to-reported-threat/",
+      "lead": "Large police presence at",
+      "rest": "South San Francisco High School due to reported threat",
       "decoys": [
-        "to join his meatgrinder war",
-        "in two Louisiana congressional runoffs",
-        "on Jake Dickert, interim AD"
+        "EEG cap to track dog health and sleep",
+        "‘Only thing that’s bitter here is our chocolate’",
+        "I think we're going to turn around strongly this month"
       ]
     }
   ]
