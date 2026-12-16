@@ -1,0 +1,104 @@
+{
+  "number": 32,
+  "key": "2026-12-16",
+  "dateLabel": "Wednesday, December 16, 2026",
+  "shortDate": "Dec 16, 2026",
+  "newsKey": "2026-12-15",
+  "newsDateLabel": "Tuesday, December 15, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-16T19:55:19.894Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "The Guardian",
+      "date": "Dec 15",
+      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "lead": "‘Another tone-deaf decision’: Temper Trap says Albanese used",
+      "rest": "hit song without permission to promote AI agenda",
+      "decoys": [
+        "of children shapes business decisions in Ethiopian businesses",
+        "laureate presenting random numbers as research data",
+        "could drive him to work for China"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Digg",
+      "date": "Dec 15",
+      "url": "https://digg.com/tech/l58m1rw3",
+      "lead": "Viral post claims AI exposed a Nobel",
+      "rest": "laureate presenting random numbers as research data",
+      "decoys": [
+        "major bullish reversal may be in play",
+        "LNG imports, but not shift crude sourcing",
+        "could drive him to work for China"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Google News",
+      "date": "Dec 15",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5",
+      "lead": "Adenovirus cases rising as Houston doctor",
+      "rest": "warns of respiratory illness symptoms - KHOU",
+      "decoys": [
+        "in summer 2027 than January – Romano",
+        "with the US, says Economist Andy Xie",
+        "to a 17% lower risk of depression"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "The Washington Post",
+      "date": "Dec 15",
+      "url": "https://www.washingtonpost.com/world/2026/12/15/trump-xi-have-spent-year-meetings-settled-little/",
+      "lead": "Trump and Xi met four times this year,",
+      "rest": "but little has been resolved",
+      "decoys": [
+        "to normalise ties with Israel",
+        "to discourage them leaving country",
+        "amid scrutiny over China chips"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Phys.org",
+      "date": "Dec 15",
+      "url": "https://phys.org/news/2026-12-succession-birth-gender-children-business.html",
+      "lead": "Succession begins at birth: How the gender",
+      "rest": "of children shapes business decisions in Ethiopian businesses",
+      "decoys": [
+        "hit song without permission to promote AI agenda",
+        "LNG imports, but not shift crude sourcing",
+        "major bullish reversal may be in play"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cnbc",
+      "date": "Dec 15",
+      "url": "https://www.cnbc.com/video/2026/12/15/anchors-on-jensen.html",
+      "lead": "Squawk Box Asia Anchors",
+      "rest": "on Jensen Huang",
+      "decoys": [
+        "Into A Jazz Celebration",
+        "From the G20 Summit",
+        "To Make Oscars Shortlists"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Abc News",
+      "date": "Dec 15",
+      "url": "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
+      "lead": "Cuba to pardon more",
+      "rest": "than 700 people",
+      "decoys": [
+        "for New York",
+        "at industrial scale",
+        "into Eredivisie coach"
+      ]
+    }
+  ]
+}
