@@ -3,101 +3,101 @@
   "key": "2026-12-15",
   "dateLabel": "Tuesday, December 15, 2026",
   "shortDate": "Dec 15, 2026",
-  "newsKey": "2026-12-14",
-  "newsDateLabel": "Monday, December 14, 2026",
+  "newsKey": null,
+  "newsDateLabel": null,
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-15T07:39:32.084Z",
+  "generatedAt": "2026-12-16T04:45:06.115Z",
   "headlines": [
     {
       "section": "World",
       "outlet": "Usnews",
-      "date": "Dec 14",
-      "url": "https://www.usnews.com/news/national-news/articles/2026-12-14/massive-east-coast-storm-brings-flood-and-tornado-threats-to-florida",
-      "lead": "Massive East Coast Storm Brings Flood",
-      "rest": "and Tornado Threats to Florida",
+      "date": "Dec 15",
+      "url": "https://www.usnews.com/news/economy/articles/2026-12-15/wholesale-inflation-falls-on-lower-gas-prices-but-underlying-issues-emerge",
+      "lead": "Wholesale Inflation Falls on Lower Gas Prices,",
+      "rest": "But Underlying Issues Emerge",
       "decoys": [
-        "on Arch Manning’s 2027 Future",
-        "as a 2027 IEEE Fellow",
-        "In Downtown Crystal Lake Thursday"
+        "for Expanded Epstein Probe",
+        "To Gillette Stadium",
+        "As Westbrook Outlet Mall Lineup Dwindles"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 14",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2hKZmpYU3lpTnUzeUNwYTVxODB2R0RMajVzUGNFelRrdjNxTlRaX1ZxaW13MjJRWVJUSDRGMGdoSlFDMUxvS0RtOWZNU0dQVGFwT0VSckg0bDQycEoyeXYza3RTNFcwazU1cm1pTFY0U2ZrNDRVUGo1czlPd3FhcEt0Yzg2LTZJbzhIYUtfeExJb3lWemRmeUsyX3FsWlU?oc=5",
-      "lead": "Eric Trump loses $1bn",
-      "rest": "as his family’s crypto empire collapses - The Times",
+      "date": "Dec 15",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeHdXWE9GVGh1bjk4VE82bGFDV2xmdnFEZllVeUlLMXZseHpDZXBRY1RsR2NKX0gxZXh3OEJEaDNZQjZZSGoxaXVKamJGbVRndzBEM3FwekFSRzVEZlpleUdhMVZjMVI4Ui1FYVZzdUlwaGJ1UGVneGJ4R2t2VFE5TlBNRTBCOVFoNXlRNTg2amFtbmtNemFKYUoxWG5EM2NqUzdmaUZBUGVjMi16eko5ZzgtcGducUZsWTljbEFpUC1kaDd5dldKYllPZWFiV19xWkFIMkI3QTRtTzJuMjl1M0kyTHZlMms?oc=5",
+      "lead": "Bread recalled after aluminum fragments found.",
+      "rest": "See affected products - USA Today",
       "decoys": [
-        "for every child—how family conflict can affect mental health",
-        "to control your Mac by voice with ChatGPT",
-        "over alleged $75 bet on her own election"
+        "US take draws praise and concern",
+        "record third consecutive MLS MVP award",
+        "that finally stopped my thigh chafing"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Usa Today",
-      "date": "Dec 14",
-      "url": "https://www.usatoday.com/story/cars/news/2026/12/14/chinese-car-ban-american-shoppers-reader-reactions/93231359007/",
-      "lead": "Would Americans buy cheap Chinese cars?",
-      "rest": "Our readers weigh in",
+      "outlet": "Business Insider",
+      "date": "Dec 15",
+      "url": "https://www.businessinsider.com/anthropic-ai-agents-slack-messages-bureaucracy-paperwork-2026-12",
+      "lead": "Anthropic says 97% of messages",
+      "rest": "in its public channels are written by AI agents",
       "decoys": [
-        "Cafe Olli is closing",
-        "down women’s biological clock?",
-        "of Serbia blast damage"
+        "since early March but are stubbornly high for mid-December",
+        "to survive into adulthood in the wilds of China",
+        "at international competition for work on phthalate risk reduction"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Ieee Spectrum - Robotics",
-      "date": "Dec 14",
-      "url": "https://spectrum.ieee.org/tryengineering-at-20",
-      "lead": "IEEE TryEngineering At 20 Continues",
-      "rest": "to Inspire Future Engineers",
+      "outlet": "Massachusetts Institute Of Technology",
+      "date": "Dec 15",
+      "url": "https://news.mit.edu/2026/era-action-energy-transition-roger-martella-1215",
+      "lead": "The era of action",
+      "rest": "for the energy transition",
       "decoys": [
-        "to USAID Ukraine Contract",
-        "After Signing Record-Breaking Contract",
-        "For Frankfort Village Board"
+        "on migrants and media",
+        "without Trump's 250-foot arch",
+        "in 2026, @agermanidis says"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 14",
-      "url": "https://sports.yahoo.com/soccer/articles/mls-cup-final-vancouver-england-193822697.html",
-      "lead": "MLS Cup Final: Vancouver",
-      "rest": "And New England Seek First League Title",
+      "date": "Dec 15",
+      "url": "https://sports.yahoo.com/college-football/articles/former-fsu-quarterback-enter-transfer-164345054.html",
+      "lead": "Former FSU quarterback",
+      "rest": "to enter transfer portal",
       "decoys": [
-        "(And Me) After Claiming He Has Children",
-        "to Transfer Portal Before Las Vegas Bowl",
-        "at the Edge of the Solar System"
+        "to engineer higher-burnup fuels",
+        "for low mutation rate",
+        "with ALMA, NRAO reports"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Vulture",
-      "date": "Dec 14",
-      "url": "http://www.vulture.com/article/mick-jagger-should-do-a-solo-tour.html",
-      "lead": "Mick Jagger Should Just Get His",
-      "rest": "Rocks Off With a Solo Tour",
+      "outlet": "Apnews",
+      "date": "Dec 15",
+      "url": "https://apnews.com/article/christmas-carol-hotline-ai-illinois-3b52fa6f4316ada3c0367eb0c056f60a",
+      "lead": "Dial-A-Carol is still serving up Christmas favorites sung live",
+      "rest": "over the phone by real people",
       "decoys": [
-        "is cheeky calendar’s Miss December 2027",
-        "Dominated 2028 Field—What Do Polls Show?",
-        "Tony Rojas Makes His 2027 Decision"
+        "with $2.5B lifeline - Light Reading",
+        "for Tyson Fury vs. Anthony Joshua",
+        "in Pennsylvania, California amid 2028 speculation"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Kron4",
-      "date": "Dec 14",
-      "url": "https://www.kron4.com/news/bay-area/large-police-presence-at-south-san-francisco-high-school-due-to-reported-threat/",
-      "lead": "Large police presence at",
-      "rest": "South San Francisco High School due to reported threat",
+      "outlet": "Cbs News",
+      "date": "Dec 15",
+      "url": "https://www.cbsnews.com/video/trump-on-russia-ukraine-war-good-relationship-with-chinas-xi-path-forward-with-iran/",
+      "lead": "Trump on Russia-Ukraine war, \"good relationship\"",
+      "rest": "with China's Xi, path forward with Iran",
       "decoys": [
-        "EEG cap to track dog health and sleep",
-        "‘Only thing that’s bitter here is our chocolate’",
-        "I think we're going to turn around strongly this month"
+        "in Maine near NH border, officials say",
+        "into the properties of plant virus RNA",
+        "for GTP seat felt \"a bit strange\""
       ]
     }
   ]
