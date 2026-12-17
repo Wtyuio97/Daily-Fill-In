@@ -1,103 +1,103 @@
 {
-  "number": 32,
-  "key": "2026-12-16",
-  "dateLabel": "Wednesday, December 16, 2026",
-  "shortDate": "Dec 16, 2026",
-  "newsKey": "2026-12-15",
-  "newsDateLabel": "Tuesday, December 15, 2026",
+  "number": 33,
+  "key": "2026-12-17",
+  "dateLabel": "Thursday, December 17, 2026",
+  "shortDate": "Dec 17, 2026",
+  "newsKey": "2026-12-16",
+  "newsDateLabel": "Wednesday, December 16, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-16T19:55:19.894Z",
+  "generatedAt": "2026-12-17T16:32:55.586Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "The Guardian",
-      "date": "Dec 15",
-      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-      "lead": "‘Another tone-deaf decision’: Temper Trap says Albanese used",
-      "rest": "hit song without permission to promote AI agenda",
-      "decoys": [
-        "of children shapes business decisions in Ethiopian businesses",
-        "laureate presenting random numbers as research data",
-        "could drive him to work for China"
-      ]
-    },
-    {
-      "section": "Science",
-      "outlet": "Digg",
-      "date": "Dec 15",
-      "url": "https://digg.com/tech/l58m1rw3",
-      "lead": "Viral post claims AI exposed a Nobel",
-      "rest": "laureate presenting random numbers as research data",
-      "decoys": [
-        "major bullish reversal may be in play",
-        "LNG imports, but not shift crude sourcing",
-        "could drive him to work for China"
-      ]
-    },
-    {
-      "section": "Health",
-      "outlet": "Google News",
-      "date": "Dec 15",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDh1U3ZYRGFGbVgtSWlfRGJMZXJyaHZqRXE2LVNPUm9zX1l3a3JHVURYMHRmejY4LTVTNEk5Mmx2ajNPcFVSSHB6dkxnVHlYMVR2RDhOR3F6OXcyazhyNlZSWDhXUTdzYnBiX3hpREpUZUpuZXpZOVRoSFFEZG1ib09PbU5FajB5M2xEYy1KWXpTQUlObTBSMHY2cC1YV0ViMmFHcTc1OUtrVnE1UFM3M0EwRGlhaEJmb1pfYVdvVEY0Y0ZhOWFTeTYxMUd2R0M3enhicGFZMzdDT0w1WlQyZ1ozcTk2Y1R0czZZ?oc=5",
-      "lead": "Adenovirus cases rising as Houston doctor",
-      "rest": "warns of respiratory illness symptoms - KHOU",
-      "decoys": [
-        "in summer 2027 than January – Romano",
-        "with the US, says Economist Andy Xie",
-        "to a 17% lower risk of depression"
-      ]
-    },
-    {
-      "section": "World",
       "outlet": "The Washington Post",
-      "date": "Dec 15",
-      "url": "https://www.washingtonpost.com/world/2026/12/15/trump-xi-have-spent-year-meetings-settled-little/",
-      "lead": "Trump and Xi met four times this year,",
-      "rest": "but little has been resolved",
+      "date": "Dec 16",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
+      "lead": "White House denies Trump changed Taiwan,",
+      "rest": "chips policy in Xi dinner",
       "decoys": [
-        "to normalise ties with Israel",
-        "to discourage them leaving country",
-        "amid scrutiny over China chips"
+        "of anti-govt protests in Israel",
+        "text a ‘100% human’ blessing",
+        "deal covering 2 billion people"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 16",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0laSkVEVWwxVTYzMFEzdlV0RzBJZmZCVkxRdjhpeG10V2VmZkV2S0NkbzFYNjlEVGd2Q0ZzYlhlRTNkY09ZSVMtR0NpTkRmbFMzeldkVHBMS2x2dlJoa0xtMTI4OXlVZU9nYk5BREx6bDNLM0dKbUQwdTlKSWFCREJvTk1NQ0pl?oc=5",
+      "lead": "Chipotle Abandons Nonstick Sheets on Its Grills",
+      "rest": "After Online Backlash - The New York Times",
+      "decoys": [
+        "About The Neuromancer Books Before The Series Debuts",
+        "in One of Worst Losses of Season",
+        "over Native Jobs for 3 Customer Tenants"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Al Jazeera",
+      "date": "Dec 16",
+      "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
+      "lead": "What is ‘AI for All’,",
+      "rest": "South Korea’s free alternative to ChatGPT?",
+      "decoys": [
+        "Chinese cars through 2042, Gizmodo reports",
+        "school football head coach in California",
+        "there's a court waiting for you!"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Phys.org",
-      "date": "Dec 15",
-      "url": "https://phys.org/news/2026-12-succession-birth-gender-children-business.html",
-      "lead": "Succession begins at birth: How the gender",
-      "rest": "of children shapes business decisions in Ethiopian businesses",
+      "outlet": "Business Insider",
+      "date": "Dec 16",
+      "url": "https://www.businessinsider.com/spacex-pay-workers-ai-data-center-starbase-texas-hourly-salary-2026-12",
+      "lead": "Here's how much SpaceX expects",
+      "rest": "to pay workers at its Starbase data center",
       "decoys": [
-        "hit song without permission to promote AI agenda",
-        "LNG imports, but not shift crude sourcing",
-        "major bullish reversal may be in play"
+        "to bring robots into everyday life in Asia",
+        "for how light energy may spill between photosystems",
+        "in first bowl game played in Puerto Rico"
       ]
     },
     {
-      "section": "Health",
-      "outlet": "Cnbc",
-      "date": "Dec 15",
-      "url": "https://www.cnbc.com/video/2026/12/15/anchors-on-jensen.html",
-      "lead": "Squawk Box Asia Anchors",
-      "rest": "on Jensen Huang",
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 16",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/kenwood-academy-student-makes-cps-043137612.html",
+      "lead": "Kenwood Academy student makes CPS history",
+      "rest": "with Division I flag football scholarship",
       "decoys": [
-        "Into A Jazz Celebration",
-        "From the G20 Summit",
-        "To Make Oscars Shortlists"
+        "over Portland in close 75-68 victory",
+        "to try to rein in AI",
+        "to keep rupiah assets attractive: Economist"
       ]
     },
     {
-      "section": "World",
-      "outlet": "Abc News",
-      "date": "Dec 15",
-      "url": "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
-      "lead": "Cuba to pardon more",
-      "rest": "than 700 people",
+      "section": "Entertainment",
+      "outlet": "Rolling Stone",
+      "date": "Dec 16",
+      "url": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
+      "lead": "Jennie’s New Documentary Takes Fans Behind",
+      "rest": "the Scenes of Her 2026 Festival Run",
       "decoys": [
-        "for New York",
-        "at industrial scale",
-        "into Eredivisie coach"
+        "An Open-Weight Research Team in a Rust Harness",
+        "& Rally Fans: “You Didn’t Want Safe”",
+        "and Turnover in Focus in CMC Data"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "The New York Times",
+      "date": "Dec 16",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+      "lead": "Congress Clears Veterans Bill",
+      "rest": "After Bitter Funding Fight",
+      "decoys": [
+        "For Important Development Vote",
+        "in the Hot Seat",
+        "To East Granby Taproom"
       ]
     }
   ]

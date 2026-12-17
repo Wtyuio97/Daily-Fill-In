@@ -1,0 +1,104 @@
+{
+  "number": 33,
+  "key": "2026-12-17",
+  "dateLabel": "Thursday, December 17, 2026",
+  "shortDate": "Dec 17, 2026",
+  "newsKey": "2026-12-16",
+  "newsDateLabel": "Wednesday, December 16, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-17T16:32:55.586Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "The Washington Post",
+      "date": "Dec 16",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
+      "lead": "White House denies Trump changed Taiwan,",
+      "rest": "chips policy in Xi dinner",
+      "decoys": [
+        "of anti-govt protests in Israel",
+        "text a ‘100% human’ blessing",
+        "deal covering 2 billion people"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 16",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0laSkVEVWwxVTYzMFEzdlV0RzBJZmZCVkxRdjhpeG10V2VmZkV2S0NkbzFYNjlEVGd2Q0ZzYlhlRTNkY09ZSVMtR0NpTkRmbFMzeldkVHBMS2x2dlJoa0xtMTI4OXlVZU9nYk5BREx6bDNLM0dKbUQwdTlKSWFCREJvTk1NQ0pl?oc=5",
+      "lead": "Chipotle Abandons Nonstick Sheets on Its Grills",
+      "rest": "After Online Backlash - The New York Times",
+      "decoys": [
+        "About The Neuromancer Books Before The Series Debuts",
+        "in One of Worst Losses of Season",
+        "over Native Jobs for 3 Customer Tenants"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Al Jazeera",
+      "date": "Dec 16",
+      "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
+      "lead": "What is ‘AI for All’,",
+      "rest": "South Korea’s free alternative to ChatGPT?",
+      "decoys": [
+        "Chinese cars through 2042, Gizmodo reports",
+        "school football head coach in California",
+        "there's a court waiting for you!"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Business Insider",
+      "date": "Dec 16",
+      "url": "https://www.businessinsider.com/spacex-pay-workers-ai-data-center-starbase-texas-hourly-salary-2026-12",
+      "lead": "Here's how much SpaceX expects",
+      "rest": "to pay workers at its Starbase data center",
+      "decoys": [
+        "to bring robots into everyday life in Asia",
+        "for how light energy may spill between photosystems",
+        "in first bowl game played in Puerto Rico"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 16",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/kenwood-academy-student-makes-cps-043137612.html",
+      "lead": "Kenwood Academy student makes CPS history",
+      "rest": "with Division I flag football scholarship",
+      "decoys": [
+        "over Portland in close 75-68 victory",
+        "to try to rein in AI",
+        "to keep rupiah assets attractive: Economist"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Rolling Stone",
+      "date": "Dec 16",
+      "url": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
+      "lead": "Jennie’s New Documentary Takes Fans Behind",
+      "rest": "the Scenes of Her 2026 Festival Run",
+      "decoys": [
+        "An Open-Weight Research Team in a Rust Harness",
+        "& Rally Fans: “You Didn’t Want Safe”",
+        "and Turnover in Focus in CMC Data"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "The New York Times",
+      "date": "Dec 16",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+      "lead": "Congress Clears Veterans Bill",
+      "rest": "After Bitter Funding Fight",
+      "decoys": [
+        "For Important Development Vote",
+        "in the Hot Seat",
+        "To East Granby Taproom"
+      ]
+    }
+  ]
+}
