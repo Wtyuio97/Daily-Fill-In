@@ -1,0 +1,104 @@
+{
+  "number": 34,
+  "key": "2026-12-18",
+  "dateLabel": "Friday, December 18, 2026",
+  "shortDate": "Dec 18, 2026",
+  "newsKey": "2026-12-17",
+  "newsDateLabel": "Thursday, December 17, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-18T16:14:35.477Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 17",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-17/lutnick-throws-rubio-bessent-and-trump-under-the-bus",
+      "lead": "Lutnick Throws Rubio,",
+      "rest": "Bessent and Trump Under the Bus",
+      "decoys": [
+        "Fan Theory With This Important Reveal",
+        "Only the TypeScript You Need for React",
+        "of $35.0 Million Public Offering"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Fox News",
+      "date": "Dec 17",
+      "url": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp",
+      "lead": "Courtroom miracle: Thomas Castellanos wins TRO to start",
+      "rest": "for Texas Tech against Miami in CFP",
+      "decoys": [
+        "to test AI biology hypotheses, Reuters reports",
+        "in Ladera Ranch affecting children and teens",
+        "to approve Trump projects before new Congress"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Google News",
+      "date": "Dec 17",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFk5YjB3ZS1DQ1Zya1RVemlyNEYwWVVMVk01N0xKdlh2NExVZFczZ2lTRkJuNlhfRjFtM2poQ2pvb214STVhQ1lHb3B5ek16UmVjenprZGRaSHVDQXNINXdDLW85bWtSMWhJSUVTYy16ZzZscS1mcGxIbURQVWNpYUVSWnJjSUc5ME1ULWZsYjVUM0pnNUE?oc=5",
+      "lead": "Google is ending unrestricted anonymous search",
+      "rest": "after decades - Android Police",
+      "decoys": [
+        "over Celsius, says Jim Cramer",
+        "in win at Passaic Valley",
+        "to learn what proteins do"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Masslive",
+      "date": "Dec 17",
+      "url": "https://www.masslive.com/highschoolsports/2026/12/hs-scoreboard-click-to-see-results-from-across-the-state-on-dec-17.html",
+      "lead": "Click to see results from",
+      "rest": "across the state on Dec. 17",
+      "decoys": [
+        "with new Achilles injury - SFGATE",
+        "to \"ram through\" D.C. golf course",
+        "to temperatures you could experience outdoors"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 17",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/frost-snap-slow-start-shutting-041342763.html",
+      "lead": "Frost Snap Out Of",
+      "rest": "Slow Start Shutting Out Vancouver",
+      "decoys": [
+        "Epstein Transparency Bill. Now What?",
+        "of $35.0 Million Public Offering",
+        "Album Makes Top 10 Debut"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "New York Post",
+      "date": "Dec 17",
+      "url": "https://pagesix.com/2026/12/17/celebrity-news/jessica-biel-admits-resentment-over-husband-justin-timberlakes-acting-career/",
+      "lead": "Jessica Biel admits resentment over husband",
+      "rest": "Justin Timberlake’s acting career: ‘This is f–ked up’",
+      "decoys": [
+        "what to do in the next 30 seconds",
+        "New York State title — with a twist",
+        "no pause button, and what one GPU really costs"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "Nj",
+      "date": "Dec 17",
+      "url": "https://www.nj.com/highschoolsports/2026/12/matching-14-point-outings-lead-clifton-boys-basketball-in-win-at-passaic-valley.html",
+      "lead": "Matching 14-point outings lead Clifton boys basketball",
+      "rest": "in win at Passaic Valley",
+      "decoys": [
+        "after decades - Android Police",
+        "over Celsius, says Jim Cramer",
+        "after Sixers knock off Mavericks"
+      ]
+    }
+  ]
+}

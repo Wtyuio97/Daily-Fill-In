@@ -1,103 +1,103 @@
 {
-  "number": 33,
-  "key": "2026-12-17",
-  "dateLabel": "Thursday, December 17, 2026",
-  "shortDate": "Dec 17, 2026",
-  "newsKey": "2026-12-16",
-  "newsDateLabel": "Wednesday, December 16, 2026",
+  "number": 34,
+  "key": "2026-12-18",
+  "dateLabel": "Friday, December 18, 2026",
+  "shortDate": "Dec 18, 2026",
+  "newsKey": "2026-12-17",
+  "newsDateLabel": "Thursday, December 17, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-17T16:32:55.586Z",
+  "generatedAt": "2026-12-18T16:14:35.477Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "The Washington Post",
-      "date": "Dec 16",
-      "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
-      "lead": "White House denies Trump changed Taiwan,",
-      "rest": "chips policy in Xi dinner",
+      "outlet": "Usnews",
+      "date": "Dec 17",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-17/lutnick-throws-rubio-bessent-and-trump-under-the-bus",
+      "lead": "Lutnick Throws Rubio,",
+      "rest": "Bessent and Trump Under the Bus",
       "decoys": [
-        "of anti-govt protests in Israel",
-        "text a ‘100% human’ blessing",
-        "deal covering 2 billion people"
+        "Fan Theory With This Important Reveal",
+        "Only the TypeScript You Need for React",
+        "of $35.0 Million Public Offering"
       ]
     },
     {
       "section": "Business",
-      "outlet": "Google News",
-      "date": "Dec 16",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0laSkVEVWwxVTYzMFEzdlV0RzBJZmZCVkxRdjhpeG10V2VmZkV2S0NkbzFYNjlEVGd2Q0ZzYlhlRTNkY09ZSVMtR0NpTkRmbFMzeldkVHBMS2x2dlJoa0xtMTI4OXlVZU9nYk5BREx6bDNLM0dKbUQwdTlKSWFCREJvTk1NQ0pl?oc=5",
-      "lead": "Chipotle Abandons Nonstick Sheets on Its Grills",
-      "rest": "After Online Backlash - The New York Times",
+      "outlet": "Fox News",
+      "date": "Dec 17",
+      "url": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp",
+      "lead": "Courtroom miracle: Thomas Castellanos wins TRO to start",
+      "rest": "for Texas Tech against Miami in CFP",
       "decoys": [
-        "About The Neuromancer Books Before The Series Debuts",
-        "in One of Worst Losses of Season",
-        "over Native Jobs for 3 Customer Tenants"
+        "to test AI biology hypotheses, Reuters reports",
+        "in Ladera Ranch affecting children and teens",
+        "to approve Trump projects before new Congress"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Al Jazeera",
-      "date": "Dec 16",
-      "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
-      "lead": "What is ‘AI for All’,",
-      "rest": "South Korea’s free alternative to ChatGPT?",
+      "outlet": "Google News",
+      "date": "Dec 17",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFk5YjB3ZS1DQ1Zya1RVemlyNEYwWVVMVk01N0xKdlh2NExVZFczZ2lTRkJuNlhfRjFtM2poQ2pvb214STVhQ1lHb3B5ek16UmVjenprZGRaSHVDQXNINXdDLW85bWtSMWhJSUVTYy16ZzZscS1mcGxIbURQVWNpYUVSWnJjSUc5ME1ULWZsYjVUM0pnNUE?oc=5",
+      "lead": "Google is ending unrestricted anonymous search",
+      "rest": "after decades - Android Police",
       "decoys": [
-        "Chinese cars through 2042, Gizmodo reports",
-        "school football head coach in California",
-        "there's a court waiting for you!"
+        "over Celsius, says Jim Cramer",
+        "in win at Passaic Valley",
+        "to learn what proteins do"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Business Insider",
-      "date": "Dec 16",
-      "url": "https://www.businessinsider.com/spacex-pay-workers-ai-data-center-starbase-texas-hourly-salary-2026-12",
-      "lead": "Here's how much SpaceX expects",
-      "rest": "to pay workers at its Starbase data center",
+      "outlet": "Masslive",
+      "date": "Dec 17",
+      "url": "https://www.masslive.com/highschoolsports/2026/12/hs-scoreboard-click-to-see-results-from-across-the-state-on-dec-17.html",
+      "lead": "Click to see results from",
+      "rest": "across the state on Dec. 17",
       "decoys": [
-        "to bring robots into everyday life in Asia",
-        "for how light energy may spill between photosystems",
-        "in first bowl game played in Puerto Rico"
+        "with new Achilles injury - SFGATE",
+        "to \"ram through\" D.C. golf course",
+        "to temperatures you could experience outdoors"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 16",
-      "url": "https://sports.yahoo.com/high-school-sports/articles/kenwood-academy-student-makes-cps-043137612.html",
-      "lead": "Kenwood Academy student makes CPS history",
-      "rest": "with Division I flag football scholarship",
+      "date": "Dec 17",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/frost-snap-slow-start-shutting-041342763.html",
+      "lead": "Frost Snap Out Of",
+      "rest": "Slow Start Shutting Out Vancouver",
       "decoys": [
-        "over Portland in close 75-68 victory",
-        "to try to rein in AI",
-        "to keep rupiah assets attractive: Economist"
+        "Epstein Transparency Bill. Now What?",
+        "of $35.0 Million Public Offering",
+        "Album Makes Top 10 Debut"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "Rolling Stone",
-      "date": "Dec 16",
-      "url": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
-      "lead": "Jennie’s New Documentary Takes Fans Behind",
-      "rest": "the Scenes of Her 2026 Festival Run",
+      "outlet": "New York Post",
+      "date": "Dec 17",
+      "url": "https://pagesix.com/2026/12/17/celebrity-news/jessica-biel-admits-resentment-over-husband-justin-timberlakes-acting-career/",
+      "lead": "Jessica Biel admits resentment over husband",
+      "rest": "Justin Timberlake’s acting career: ‘This is f–ked up’",
       "decoys": [
-        "An Open-Weight Research Team in a Rust Harness",
-        "& Rally Fans: “You Didn’t Want Safe”",
-        "and Turnover in Focus in CMC Data"
+        "what to do in the next 30 seconds",
+        "New York State title — with a twist",
+        "no pause button, and what one GPU really costs"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "The New York Times",
-      "date": "Dec 16",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-      "lead": "Congress Clears Veterans Bill",
-      "rest": "After Bitter Funding Fight",
+      "outlet": "Nj",
+      "date": "Dec 17",
+      "url": "https://www.nj.com/highschoolsports/2026/12/matching-14-point-outings-lead-clifton-boys-basketball-in-win-at-passaic-valley.html",
+      "lead": "Matching 14-point outings lead Clifton boys basketball",
+      "rest": "in win at Passaic Valley",
       "decoys": [
-        "For Important Development Vote",
-        "in the Hot Seat",
-        "To East Granby Taproom"
+        "after decades - Android Police",
+        "over Celsius, says Jim Cramer",
+        "after Sixers knock off Mavericks"
       ]
     }
   ]
