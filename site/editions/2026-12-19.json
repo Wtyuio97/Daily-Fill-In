@@ -1,0 +1,104 @@
+{
+  "number": 35,
+  "key": "2026-12-19",
+  "dateLabel": "Saturday, December 19, 2026",
+  "shortDate": "Dec 19, 2026",
+  "newsKey": "2026-12-18",
+  "newsDateLabel": "Friday, December 18, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-19T15:28:18.239Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 18",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-18/russia-accuses-ukraine-of-black-sea-escalation",
+      "lead": "Russia Accuses Ukraine",
+      "rest": "of Black Sea Escalation",
+      "decoys": [
+        "mark International Migrants Day",
+        "Masterpiece Is Essential Viewing",
+        "Trump Secured the Border"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 18",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
+      "lead": "New details emerge about Trump administration’s role",
+      "rest": "in Nvidia CEO’s reinstatement - MS NOW",
+      "decoys": [
+        "for Glenn’s seventh straight Bay County crown",
+        "in back yard after crossing California highway",
+        "on new AI tools within city government"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Digg",
+      "date": "Dec 18",
+      "url": "https://digg.com/ai/oedt4gnx",
+      "lead": "Researchers say Weight-Space Sampling gives",
+      "rest": "LLMs variety at temperature zero",
+      "decoys": [
+        "will block LLM pretraining research",
+        "always know what Codex did",
+        "asks followers not to protest"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Nbc News",
+      "date": "Dec 18",
+      "url": "https://www.nbcnews.com/now/video/the-christmas-bird-count-over-100-years-of-citizen-science-275554373766",
+      "lead": "The 'Christmas Bird Count':",
+      "rest": "Over 100 years of citizen science",
+      "decoys": [
+        "in the dark can reshape materials",
+        "before buying car insurance in 2027",
+        "in 4-3 overtime win against Montreal"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Entertainment And Sports Programming Network",
+      "date": "Dec 18",
+      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+      "lead": "MLB does away with Pride Night uniforms,",
+      "rest": "cites 'needless, counterproductive controversy'",
+      "decoys": [
+        "off late Rutherford rally",
+        "Don’t fire the historians.",
+        "Inside Luigi Mangione’s sentencing"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "New York Post",
+      "date": "Dec 18",
+      "url": "https://pagesix.com/2026/12/18/celebrity-news/dax-shepard-recalls-holiday-incident-that-exposed-drinking-problem-to-his-family/",
+      "lead": "Dax Shepard recalls holiday incident that",
+      "rest": "exposed drinking problem to his family",
+      "decoys": [
+        "tightens up defensively, holds off Roxbury",
+        "Kansas State beats Little Rock 88-76",
+        "will tell you when to sell"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "Abc News",
+      "date": "Dec 18",
+      "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+      "lead": "Pentagon ramps up military planning",
+      "rest": "for potential operation targeting Cuba: Officials",
+      "decoys": [
+        "before buying car insurance in 2027",
+        "Over 100 years of citizen science",
+        "in chaos after partial radar outage"
+      ]
+    }
+  ]
+}

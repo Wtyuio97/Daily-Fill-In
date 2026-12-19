@@ -1,103 +1,103 @@
 {
-  "number": 34,
-  "key": "2026-12-18",
-  "dateLabel": "Friday, December 18, 2026",
-  "shortDate": "Dec 18, 2026",
-  "newsKey": "2026-12-17",
-  "newsDateLabel": "Thursday, December 17, 2026",
+  "number": 35,
+  "key": "2026-12-19",
+  "dateLabel": "Saturday, December 19, 2026",
+  "shortDate": "Dec 19, 2026",
+  "newsKey": "2026-12-18",
+  "newsDateLabel": "Friday, December 18, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-18T16:14:35.477Z",
+  "generatedAt": "2026-12-19T15:28:18.239Z",
   "headlines": [
     {
       "section": "World",
       "outlet": "Usnews",
-      "date": "Dec 17",
-      "url": "https://www.usnews.com/news/politics/articles/2026-12-17/lutnick-throws-rubio-bessent-and-trump-under-the-bus",
-      "lead": "Lutnick Throws Rubio,",
-      "rest": "Bessent and Trump Under the Bus",
+      "date": "Dec 18",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-18/russia-accuses-ukraine-of-black-sea-escalation",
+      "lead": "Russia Accuses Ukraine",
+      "rest": "of Black Sea Escalation",
       "decoys": [
-        "Fan Theory With This Important Reveal",
-        "Only the TypeScript You Need for React",
-        "of $35.0 Million Public Offering"
+        "mark International Migrants Day",
+        "Masterpiece Is Essential Viewing",
+        "Trump Secured the Border"
       ]
     },
     {
       "section": "Business",
-      "outlet": "Fox News",
-      "date": "Dec 17",
-      "url": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp",
-      "lead": "Courtroom miracle: Thomas Castellanos wins TRO to start",
-      "rest": "for Texas Tech against Miami in CFP",
+      "outlet": "Google News",
+      "date": "Dec 18",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
+      "lead": "New details emerge about Trump administration’s role",
+      "rest": "in Nvidia CEO’s reinstatement - MS NOW",
       "decoys": [
-        "to test AI biology hypotheses, Reuters reports",
-        "in Ladera Ranch affecting children and teens",
-        "to approve Trump projects before new Congress"
+        "for Glenn’s seventh straight Bay County crown",
+        "in back yard after crossing California highway",
+        "on new AI tools within city government"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Google News",
-      "date": "Dec 17",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFk5YjB3ZS1DQ1Zya1RVemlyNEYwWVVMVk01N0xKdlh2NExVZFczZ2lTRkJuNlhfRjFtM2poQ2pvb214STVhQ1lHb3B5ek16UmVjenprZGRaSHVDQXNINXdDLW85bWtSMWhJSUVTYy16ZzZscS1mcGxIbURQVWNpYUVSWnJjSUc5ME1ULWZsYjVUM0pnNUE?oc=5",
-      "lead": "Google is ending unrestricted anonymous search",
-      "rest": "after decades - Android Police",
+      "outlet": "Digg",
+      "date": "Dec 18",
+      "url": "https://digg.com/ai/oedt4gnx",
+      "lead": "Researchers say Weight-Space Sampling gives",
+      "rest": "LLMs variety at temperature zero",
       "decoys": [
-        "over Celsius, says Jim Cramer",
-        "in win at Passaic Valley",
-        "to learn what proteins do"
+        "will block LLM pretraining research",
+        "always know what Codex did",
+        "asks followers not to protest"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Masslive",
-      "date": "Dec 17",
-      "url": "https://www.masslive.com/highschoolsports/2026/12/hs-scoreboard-click-to-see-results-from-across-the-state-on-dec-17.html",
-      "lead": "Click to see results from",
-      "rest": "across the state on Dec. 17",
+      "outlet": "Nbc News",
+      "date": "Dec 18",
+      "url": "https://www.nbcnews.com/now/video/the-christmas-bird-count-over-100-years-of-citizen-science-275554373766",
+      "lead": "The 'Christmas Bird Count':",
+      "rest": "Over 100 years of citizen science",
       "decoys": [
-        "with new Achilles injury - SFGATE",
-        "to \"ram through\" D.C. golf course",
-        "to temperatures you could experience outdoors"
+        "in the dark can reshape materials",
+        "before buying car insurance in 2027",
+        "in 4-3 overtime win against Montreal"
       ]
     },
     {
       "section": "Sports",
-      "outlet": "Yahoo! News",
-      "date": "Dec 17",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/frost-snap-slow-start-shutting-041342763.html",
-      "lead": "Frost Snap Out Of",
-      "rest": "Slow Start Shutting Out Vancouver",
+      "outlet": "Entertainment And Sports Programming Network",
+      "date": "Dec 18",
+      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+      "lead": "MLB does away with Pride Night uniforms,",
+      "rest": "cites 'needless, counterproductive controversy'",
       "decoys": [
-        "Epstein Transparency Bill. Now What?",
-        "of $35.0 Million Public Offering",
-        "Album Makes Top 10 Debut"
+        "off late Rutherford rally",
+        "Don’t fire the historians.",
+        "Inside Luigi Mangione’s sentencing"
       ]
     },
     {
       "section": "Entertainment",
       "outlet": "New York Post",
-      "date": "Dec 17",
-      "url": "https://pagesix.com/2026/12/17/celebrity-news/jessica-biel-admits-resentment-over-husband-justin-timberlakes-acting-career/",
-      "lead": "Jessica Biel admits resentment over husband",
-      "rest": "Justin Timberlake’s acting career: ‘This is f–ked up’",
+      "date": "Dec 18",
+      "url": "https://pagesix.com/2026/12/18/celebrity-news/dax-shepard-recalls-holiday-incident-that-exposed-drinking-problem-to-his-family/",
+      "lead": "Dax Shepard recalls holiday incident that",
+      "rest": "exposed drinking problem to his family",
       "decoys": [
-        "what to do in the next 30 seconds",
-        "New York State title — with a twist",
-        "no pause button, and what one GPU really costs"
+        "tightens up defensively, holds off Roxbury",
+        "Kansas State beats Little Rock 88-76",
+        "will tell you when to sell"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Nj",
-      "date": "Dec 17",
-      "url": "https://www.nj.com/highschoolsports/2026/12/matching-14-point-outings-lead-clifton-boys-basketball-in-win-at-passaic-valley.html",
-      "lead": "Matching 14-point outings lead Clifton boys basketball",
-      "rest": "in win at Passaic Valley",
+      "outlet": "Abc News",
+      "date": "Dec 18",
+      "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+      "lead": "Pentagon ramps up military planning",
+      "rest": "for potential operation targeting Cuba: Officials",
       "decoys": [
-        "after decades - Android Police",
-        "over Celsius, says Jim Cramer",
-        "after Sixers knock off Mavericks"
+        "before buying car insurance in 2027",
+        "Over 100 years of citizen science",
+        "in chaos after partial radar outage"
       ]
     }
   ]
