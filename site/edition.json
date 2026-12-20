@@ -1,103 +1,103 @@
 {
-  "number": 35,
-  "key": "2026-12-19",
-  "dateLabel": "Saturday, December 19, 2026",
-  "shortDate": "Dec 19, 2026",
-  "newsKey": "2026-12-18",
-  "newsDateLabel": "Friday, December 18, 2026",
+  "number": 36,
+  "key": "2026-12-20",
+  "dateLabel": "Sunday, December 20, 2026",
+  "shortDate": "Dec 20, 2026",
+  "newsKey": "2026-12-19",
+  "newsDateLabel": "Saturday, December 19, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-19T15:28:18.239Z",
+  "generatedAt": "2026-12-20T15:41:20.503Z",
   "headlines": [
     {
       "section": "World",
       "outlet": "Usnews",
-      "date": "Dec 18",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-18/russia-accuses-ukraine-of-black-sea-escalation",
-      "lead": "Russia Accuses Ukraine",
-      "rest": "of Black Sea Escalation",
+      "date": "Dec 19",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-19/trump-says-he-wants-group-probing-alleged-china-interference-to-work-longer",
+      "lead": "Trump Says He Wants Group Probing",
+      "rest": "Alleged China Interference to Work Longer",
       "decoys": [
-        "mark International Migrants Day",
-        "Masterpiece Is Essential Viewing",
-        "Trump Secured the Border"
+        "Achievement Has Become Its Biggest Problem",
+        "RB Bucky Irving Before Saints Game",
+        "When The Elk Leave - WorldAtlas"
       ]
     },
     {
       "section": "Business",
-      "outlet": "Google News",
-      "date": "Dec 18",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5",
-      "lead": "New details emerge about Trump administration’s role",
-      "rest": "in Nvidia CEO’s reinstatement - MS NOW",
+      "outlet": "Oregon Local News",
+      "date": "Dec 19",
+      "url": "https://www.oregonlive.com/betting/2026/12/new-55-kalshi-referral-code-oregonlive55-renewed-for-nfl-saturday-night.html",
+      "lead": "New $55 Kalshi Referral Code “OREGONLIVE55” renewed",
+      "rest": "for NFL Saturday night",
       "decoys": [
-        "for Glenn’s seventh straight Bay County crown",
-        "in back yard after crossing California highway",
-        "on new AI tools within city government"
+        "after YouTuber suffers hack",
+        "for my unaffordable healthcare",
+        "at Ventura elementary school"
       ]
     },
     {
       "section": "Tech",
       "outlet": "Digg",
-      "date": "Dec 18",
-      "url": "https://digg.com/ai/oedt4gnx",
-      "lead": "Researchers say Weight-Space Sampling gives",
-      "rest": "LLMs variety at temperature zero",
+      "date": "Dec 19",
+      "url": "https://digg.com/ai/g3j9jqm3",
+      "lead": "“MIT + NO CLAUDE” license bars Anthropic,",
+      "rest": "X user claims",
       "decoys": [
-        "will block LLM pretraining research",
-        "always know what Codex did",
-        "asks followers not to protest"
+        "hits eastern Turkiye",
+        "chain closing all stores",
+        "cron and systemd timers"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Nbc News",
-      "date": "Dec 18",
-      "url": "https://www.nbcnews.com/now/video/the-christmas-bird-count-over-100-years-of-citizen-science-275554373766",
-      "lead": "The 'Christmas Bird Count':",
-      "rest": "Over 100 years of citizen science",
+      "outlet": "Google News",
+      "date": "Dec 19",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhmOHhoUEl3cXd3eGJjZ0dfQ2JSbzRzd3BlaVBuS1lQbDBYYjMxbi1nZmZ0a01qUndWc3FoTmxRRkw5NmFPOGJ4bGtfcl8xd0ZTY2J3eE1xc1hKeUVxN0phTUxzZ2hScF9BdjRsNEt4MW1yNnRLNTdkQ2xtYUptMjVoa2E2ckMzVnZabjN6cE45czc1ZUNERGNmRWJVUVIzNG5oOGZBYVpqMGxaX0pJ?oc=5",
+      "lead": "Physicists Calculate Electromagnetic Fields That Make Objects Invisible",
+      "rest": "Without a Cloak - Yahoo",
       "decoys": [
-        "in the dark can reshape materials",
-        "before buying car insurance in 2027",
-        "in 4-3 overtime win against Montreal"
+        "To Help Prevent Knee Pain",
+        "as Trump Faces Deportation Backlash",
+        "as Melania Battles Epstein Claims"
       ]
     },
     {
       "section": "Sports",
-      "outlet": "Entertainment And Sports Programming Network",
-      "date": "Dec 18",
-      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
-      "lead": "MLB does away with Pride Night uniforms,",
-      "rest": "cites 'needless, counterproductive controversy'",
+      "outlet": "Yahoo! News",
+      "date": "Dec 19",
+      "url": "https://sports.yahoo.com/college-football/articles/thomas-castellanos-pulled-off-epic-033857498.html",
+      "lead": "Thomas Castellanos pulled off epic Miami,",
+      "rest": "NCAA troll combo after CFP TD",
       "decoys": [
-        "off late Rutherford rally",
-        "Don’t fire the historians.",
-        "Inside Luigi Mangione’s sentencing"
+        "lose in shootout to Blue Jackets",
+        "he ended rival’s 693-day win streak",
+        "point-and-click statistics software built on R"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "New York Post",
-      "date": "Dec 18",
-      "url": "https://pagesix.com/2026/12/18/celebrity-news/dax-shepard-recalls-holiday-incident-that-exposed-drinking-problem-to-his-family/",
-      "lead": "Dax Shepard recalls holiday incident that",
-      "rest": "exposed drinking problem to his family",
+      "outlet": "Buzzfeed",
+      "date": "Dec 19",
+      "url": "https://www.buzzfeed.com/jennaguillaume/extremely-sexy-historical-pictures-of-celebrities",
+      "lead": "32 Extremely Sexy Historical Pictures Of Celebrities",
+      "rest": "That I'm Genuinely Getting Sweaty Just Looking At",
       "decoys": [
-        "tightens up defensively, holds off Roxbury",
-        "Kansas State beats Little Rock 88-76",
-        "will tell you when to sell"
+        "‘How the Grinch Stole Christmas’ and Frosted Flakes",
+        "Can Backfire Years Later, Study Warns - ScienceAlert",
+        "How He's Different & How Powerful He Is"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "Abc News",
-      "date": "Dec 18",
-      "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
-      "lead": "Pentagon ramps up military planning",
-      "rest": "for potential operation targeting Cuba: Officials",
+      "outlet": "Al Jazeera",
+      "date": "Dec 19",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye",
+      "lead": "5.7 magnitude earthquake",
+      "rest": "hits eastern Turkiye",
       "decoys": [
-        "before buying car insurance in 2027",
-        "Over 100 years of citizen science",
-        "in chaos after partial radar outage"
+        "X user claims",
+        "gives Bills 17-14 lead",
+        "chain closing all stores"
       ]
     }
   ]

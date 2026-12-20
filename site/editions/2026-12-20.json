@@ -1,0 +1,104 @@
+{
+  "number": 36,
+  "key": "2026-12-20",
+  "dateLabel": "Sunday, December 20, 2026",
+  "shortDate": "Dec 20, 2026",
+  "newsKey": "2026-12-19",
+  "newsDateLabel": "Saturday, December 19, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-20T15:41:20.503Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 19",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-19/trump-says-he-wants-group-probing-alleged-china-interference-to-work-longer",
+      "lead": "Trump Says He Wants Group Probing",
+      "rest": "Alleged China Interference to Work Longer",
+      "decoys": [
+        "Achievement Has Become Its Biggest Problem",
+        "RB Bucky Irving Before Saints Game",
+        "When The Elk Leave - WorldAtlas"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Oregon Local News",
+      "date": "Dec 19",
+      "url": "https://www.oregonlive.com/betting/2026/12/new-55-kalshi-referral-code-oregonlive55-renewed-for-nfl-saturday-night.html",
+      "lead": "New $55 Kalshi Referral Code “OREGONLIVE55” renewed",
+      "rest": "for NFL Saturday night",
+      "decoys": [
+        "after YouTuber suffers hack",
+        "for my unaffordable healthcare",
+        "at Ventura elementary school"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Digg",
+      "date": "Dec 19",
+      "url": "https://digg.com/ai/g3j9jqm3",
+      "lead": "“MIT + NO CLAUDE” license bars Anthropic,",
+      "rest": "X user claims",
+      "decoys": [
+        "hits eastern Turkiye",
+        "chain closing all stores",
+        "cron and systemd timers"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Google News",
+      "date": "Dec 19",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhmOHhoUEl3cXd3eGJjZ0dfQ2JSbzRzd3BlaVBuS1lQbDBYYjMxbi1nZmZ0a01qUndWc3FoTmxRRkw5NmFPOGJ4bGtfcl8xd0ZTY2J3eE1xc1hKeUVxN0phTUxzZ2hScF9BdjRsNEt4MW1yNnRLNTdkQ2xtYUptMjVoa2E2ckMzVnZabjN6cE45czc1ZUNERGNmRWJVUVIzNG5oOGZBYVpqMGxaX0pJ?oc=5",
+      "lead": "Physicists Calculate Electromagnetic Fields That Make Objects Invisible",
+      "rest": "Without a Cloak - Yahoo",
+      "decoys": [
+        "To Help Prevent Knee Pain",
+        "as Trump Faces Deportation Backlash",
+        "as Melania Battles Epstein Claims"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 19",
+      "url": "https://sports.yahoo.com/college-football/articles/thomas-castellanos-pulled-off-epic-033857498.html",
+      "lead": "Thomas Castellanos pulled off epic Miami,",
+      "rest": "NCAA troll combo after CFP TD",
+      "decoys": [
+        "lose in shootout to Blue Jackets",
+        "he ended rival’s 693-day win streak",
+        "point-and-click statistics software built on R"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Buzzfeed",
+      "date": "Dec 19",
+      "url": "https://www.buzzfeed.com/jennaguillaume/extremely-sexy-historical-pictures-of-celebrities",
+      "lead": "32 Extremely Sexy Historical Pictures Of Celebrities",
+      "rest": "That I'm Genuinely Getting Sweaty Just Looking At",
+      "decoys": [
+        "‘How the Grinch Stole Christmas’ and Frosted Flakes",
+        "Can Backfire Years Later, Study Warns - ScienceAlert",
+        "How He's Different & How Powerful He Is"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "Al Jazeera",
+      "date": "Dec 19",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye",
+      "lead": "5.7 magnitude earthquake",
+      "rest": "hits eastern Turkiye",
+      "decoys": [
+        "X user claims",
+        "gives Bills 17-14 lead",
+        "chain closing all stores"
+      ]
+    }
+  ]
+}
