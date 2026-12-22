@@ -1,0 +1,104 @@
+{
+  "number": 38,
+  "key": "2026-12-22",
+  "dateLabel": "Tuesday, December 22, 2026",
+  "shortDate": "Dec 22, 2026",
+  "newsKey": "2026-12-21",
+  "newsDateLabel": "Monday, December 21, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-22T17:33:20.317Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 21",
+      "url": "https://www.usnews.com/news/us/articles/2026-12-21/delek-pbf-refineries-get-26-million-in-us-defense-production-act-funds-to-expand-fuel-output",
+      "lead": "Delek, PBF Refineries Get $26 Million",
+      "rest": "in US Defense Production Act Funds to Expand Fuel Output",
+      "decoys": [
+        "Than a Minute) to Help You Avoid Getting Sick",
+        "After Midterm Loss - The New York Times",
+        "but She Has Stories From Twice Those Years"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Apnews",
+      "date": "Dec 21",
+      "url": "https://apnews.com/article/china-tibet-forced-labor-transfer-xinjiang-f7ff668fce1efb7d910e69f104e67027",
+      "lead": "Report says China's labor programs",
+      "rest": "in Tibet use coercion",
+      "decoys": [
+        "across Bay Area airports",
+        "during holidays - AOL.com",
+        "into contemporary art space"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Google News",
+      "date": "Dec 21",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdV8xdGVOR2hBREpYclR2cnhIQXdFaGpsby1NWmhyRnF2R0RoU0x0XzNMX0JESGRmYUoxd0FjTmwyOFR5SEZ0TVZSdC1LVlRSZGJ4VmZUYWc1US0tTXFYOUtxcXNxVlpUenN6VEVoXzhtbEFjVFY5bkQxUmc3MWdWZVZ5ZnkyNGpU?oc=5",
+      "lead": "The holiday ‘tripledemic’: COVID, flu",
+      "rest": "and RSV are all rising - San Francisco Chronicle",
+      "decoys": [
+        "in the browser and works with the network off",
+        "to fall below 500 for 1st time since 1989",
+        "After five years of war, don’t expect Putin to waver"
+      ]
+    },
+    {
+      "section": "Politics",
+      "outlet": "The Guardian",
+      "date": "Dec 21",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+      "lead": "One Nation tells members of $16m",
+      "rest": "war chest ahead of next federal election",
+      "decoys": [
+        "that is the Sydney Hobart Yacht Race",
+        "time—with a $2,200 computer on your face",
+        "inspire 75 years after their Christmas assassination"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Abc News",
+      "date": "Dec 21",
+      "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
+      "lead": "Homicides in Jamaica on pace",
+      "rest": "to fall below 500 for 1st time since 1989",
+      "decoys": [
+        "in the browser and works with the network off",
+        "and RSV are all rising - San Francisco Chronicle",
+        "to tighten AI export controls amid Nvidia turmoil"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Newsweek",
+      "date": "Dec 21",
+      "url": "https://www.newsweek.com/cancer-bleach-clinical-trial-tumor-fda-trump-covid-12848351",
+      "lead": "Cancer Bleach Trial:",
+      "rest": "Inventor Pushes FDA on Trump-Style Disinfectant Shots",
+      "decoys": [
+        "Madonna, Chase Infiniti, Lady Gaga and More",
+        "Restore CDC Staff as Measles Cases Surge",
+        "Dragonfire - One Eyed King Officially Announced"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cnbc",
+      "date": "Dec 21",
+      "url": "https://www.cnbc.com/video/2026/12/21/microsofts-nadella-warns-of-rising-ai-security-costs-as-openai-expands-access-to-unreleased-models.html",
+      "lead": "Microsoft’s Nadella warns of rising AI security costs",
+      "rest": "as OpenAI expands access to unreleased models",
+      "decoys": [
+        "on Claude research limits—with a Chinchilla citation",
+        "into a goalscoring machine for Aston Villa",
+        "as energy shortages, gas crisis spark blackouts"
+      ]
+    }
+  ]
+}
