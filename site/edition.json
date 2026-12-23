@@ -1,103 +1,103 @@
 {
-  "number": 38,
-  "key": "2026-12-22",
-  "dateLabel": "Tuesday, December 22, 2026",
-  "shortDate": "Dec 22, 2026",
-  "newsKey": "2026-12-21",
-  "newsDateLabel": "Monday, December 21, 2026",
+  "number": 39,
+  "key": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "shortDate": "Dec 23, 2026",
+  "newsKey": "2026-12-22",
+  "newsDateLabel": "Tuesday, December 22, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-22T17:33:20.317Z",
+  "generatedAt": "2026-12-23T17:15:26.238Z",
   "headlines": [
     {
       "section": "World",
       "outlet": "Usnews",
-      "date": "Dec 21",
-      "url": "https://www.usnews.com/news/us/articles/2026-12-21/delek-pbf-refineries-get-26-million-in-us-defense-production-act-funds-to-expand-fuel-output",
-      "lead": "Delek, PBF Refineries Get $26 Million",
-      "rest": "in US Defense Production Act Funds to Expand Fuel Output",
+      "date": "Dec 22",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-22/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber",
+      "lead": "US Judge Blocks New York City Delivery",
+      "rest": "Driver Protection Law in Win for Amazon, Uber",
       "decoys": [
-        "Than a Minute) to Help You Avoid Getting Sick",
-        "After Midterm Loss - The New York Times",
-        "but She Has Stories From Twice Those Years"
+        "(If The FAA Can Keep It Quiet)",
+        "of Normalcy—as Far From Russia as Possible",
+        "Palo Alto Families Navigate Special Education"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Newsweek",
+      "date": "Dec 22",
+      "url": "https://www.newsweek.com/trump-reveals-new-white-house-communications-director-what-to-know-12858325",
+      "lead": "Trump Reveals New White House Communications Director:",
+      "rest": "What to Know",
+      "decoys": [
+        "Need a New Scraper",
+        "Dips Overnight: Here's Why",
+        "After Election Day"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Digg",
+      "date": "Dec 22",
+      "url": "https://digg.com/ai/7b6lk8yq",
+      "lead": "Evals for AI Engineers",
+      "rest": "is out, @aiwithaish says",
+      "decoys": [
+        "strategic resource for business",
+        "Premier League's switch-of-play experts",
+        "Inside the Leeds revival"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Apnews",
-      "date": "Dec 21",
-      "url": "https://apnews.com/article/china-tibet-forced-labor-transfer-xinjiang-f7ff668fce1efb7d910e69f104e67027",
-      "lead": "Report says China's labor programs",
-      "rest": "in Tibet use coercion",
+      "outlet": "Phys.org",
+      "date": "Dec 22",
+      "url": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+      "lead": "Testing a net-zero energy greenhouse concept",
+      "rest": "for more sustainable agriculture",
       "decoys": [
-        "across Bay Area airports",
-        "during holidays - AOL.com",
-        "into contemporary art space"
+        "into a record-setting source",
+        "with Claude, on SvelteKit",
+        "on India’s credit boom"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Hollywood Life",
+      "date": "Dec 22",
+      "url": "https://hollywoodlife.com/2026/12/22/clint-eastwood-last-movie/",
+      "lead": "What Was Clint Eastwood’s Last Movie?",
+      "rest": "His Final Film Roles Explained",
+      "decoys": [
+        "Could Spark Wider Legal Fight",
+        "Fix China’s Broader Economic Troubles",
+        "Nuclear Submarines Clogging Up Docks"
       ]
     },
     {
       "section": "Health",
       "outlet": "Google News",
-      "date": "Dec 21",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdV8xdGVOR2hBREpYclR2cnhIQXdFaGpsby1NWmhyRnF2R0RoU0x0XzNMX0JESGRmYUoxd0FjTmwyOFR5SEZ0TVZSdC1LVlRSZGJ4VmZUYWc1US0tTXFYOUtxcXNxVlpUenN6VEVoXzhtbEFjVFY5bkQxUmc3MWdWZVZ5ZnkyNGpU?oc=5",
-      "lead": "The holiday ‘tripledemic’: COVID, flu",
-      "rest": "and RSV are all rising - San Francisco Chronicle",
+      "date": "Dec 22",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTEhaMzhOUDZ2MUxFczdqN1Zkc3BtR3ZJZ0kyNUprOU94QzhCZ3BNcW9RcnhEWVhQcHFhN2lqeXZDUTlodGcyUGZIQlJnRE1EbmdxeU5sTUFyU2JMbzFYYjQxbzhPRHNMX1V5VkRkZkl0SFBjM2ZVR0RNa0tLeElwUEdDRUlJd0tJdWc?oc=5",
+      "lead": "They’re Inexperienced and Overwhelmed—and Administering Therapy",
+      "rest": "to Autistic Kids - WSJ",
       "decoys": [
-        "in the browser and works with the network off",
-        "to fall below 500 for 1st time since 1989",
-        "After five years of war, don’t expect Putin to waver"
+        "To Their 2027 Reading Lists",
+        "to Reviewing AI-Generated Pull Requests",
+        "To Fill 6 Commission Seats"
       ]
     },
     {
       "section": "Politics",
-      "outlet": "The Guardian",
-      "date": "Dec 21",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
-      "lead": "One Nation tells members of $16m",
-      "rest": "war chest ahead of next federal election",
+      "outlet": "The Hill",
+      "date": "Dec 22",
+      "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+      "lead": "Mullin sets mid-February 2027 self-deportation deadline",
+      "rest": "for Somali refugees",
       "decoys": [
-        "that is the Sydney Hobart Yacht Race",
-        "time—with a $2,200 computer on your face",
-        "inspire 75 years after their Christmas assassination"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "Abc News",
-      "date": "Dec 21",
-      "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
-      "lead": "Homicides in Jamaica on pace",
-      "rest": "to fall below 500 for 1st time since 1989",
-      "decoys": [
-        "in the browser and works with the network off",
-        "and RSV are all rising - San Francisco Chronicle",
-        "to tighten AI export controls amid Nvidia turmoil"
-      ]
-    },
-    {
-      "section": "Science",
-      "outlet": "Newsweek",
-      "date": "Dec 21",
-      "url": "https://www.newsweek.com/cancer-bleach-clinical-trial-tumor-fda-trump-covid-12848351",
-      "lead": "Cancer Bleach Trial:",
-      "rest": "Inventor Pushes FDA on Trump-Style Disinfectant Shots",
-      "decoys": [
-        "Madonna, Chase Infiniti, Lady Gaga and More",
-        "Restore CDC Staff as Measles Cases Surge",
-        "Dragonfire - One Eyed King Officially Announced"
-      ]
-    },
-    {
-      "section": "Health",
-      "outlet": "Cnbc",
-      "date": "Dec 21",
-      "url": "https://www.cnbc.com/video/2026/12/21/microsofts-nadella-warns-of-rising-ai-security-costs-as-openai-expands-access-to-unreleased-models.html",
-      "lead": "Microsoft’s Nadella warns of rising AI security costs",
-      "rest": "as OpenAI expands access to unreleased models",
-      "decoys": [
-        "on Claude research limits—with a Chinchilla citation",
-        "into a goalscoring machine for Aston Villa",
-        "as energy shortages, gas crisis spark blackouts"
+        "from around Massachusetts",
+        "into quantum magnetism",
+        "over research restrictions"
       ]
     }
   ]

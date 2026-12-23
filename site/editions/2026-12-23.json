@@ -1,0 +1,104 @@
+{
+  "number": 39,
+  "key": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "shortDate": "Dec 23, 2026",
+  "newsKey": "2026-12-22",
+  "newsDateLabel": "Tuesday, December 22, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-23T17:15:26.238Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 22",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-22/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber",
+      "lead": "US Judge Blocks New York City Delivery",
+      "rest": "Driver Protection Law in Win for Amazon, Uber",
+      "decoys": [
+        "(If The FAA Can Keep It Quiet)",
+        "of Normalcy—as Far From Russia as Possible",
+        "Palo Alto Families Navigate Special Education"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Newsweek",
+      "date": "Dec 22",
+      "url": "https://www.newsweek.com/trump-reveals-new-white-house-communications-director-what-to-know-12858325",
+      "lead": "Trump Reveals New White House Communications Director:",
+      "rest": "What to Know",
+      "decoys": [
+        "Need a New Scraper",
+        "Dips Overnight: Here's Why",
+        "After Election Day"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Digg",
+      "date": "Dec 22",
+      "url": "https://digg.com/ai/7b6lk8yq",
+      "lead": "Evals for AI Engineers",
+      "rest": "is out, @aiwithaish says",
+      "decoys": [
+        "strategic resource for business",
+        "Premier League's switch-of-play experts",
+        "Inside the Leeds revival"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Phys.org",
+      "date": "Dec 22",
+      "url": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+      "lead": "Testing a net-zero energy greenhouse concept",
+      "rest": "for more sustainable agriculture",
+      "decoys": [
+        "into a record-setting source",
+        "with Claude, on SvelteKit",
+        "on India’s credit boom"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Hollywood Life",
+      "date": "Dec 22",
+      "url": "https://hollywoodlife.com/2026/12/22/clint-eastwood-last-movie/",
+      "lead": "What Was Clint Eastwood’s Last Movie?",
+      "rest": "His Final Film Roles Explained",
+      "decoys": [
+        "Could Spark Wider Legal Fight",
+        "Fix China’s Broader Economic Troubles",
+        "Nuclear Submarines Clogging Up Docks"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Google News",
+      "date": "Dec 22",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTEhaMzhOUDZ2MUxFczdqN1Zkc3BtR3ZJZ0kyNUprOU94QzhCZ3BNcW9RcnhEWVhQcHFhN2lqeXZDUTlodGcyUGZIQlJnRE1EbmdxeU5sTUFyU2JMbzFYYjQxbzhPRHNMX1V5VkRkZkl0SFBjM2ZVR0RNa0tLeElwUEdDRUlJd0tJdWc?oc=5",
+      "lead": "They’re Inexperienced and Overwhelmed—and Administering Therapy",
+      "rest": "to Autistic Kids - WSJ",
+      "decoys": [
+        "To Their 2027 Reading Lists",
+        "to Reviewing AI-Generated Pull Requests",
+        "To Fill 6 Commission Seats"
+      ]
+    },
+    {
+      "section": "Politics",
+      "outlet": "The Hill",
+      "date": "Dec 22",
+      "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
+      "lead": "Mullin sets mid-February 2027 self-deportation deadline",
+      "rest": "for Somali refugees",
+      "decoys": [
+        "from around Massachusetts",
+        "into quantum magnetism",
+        "over research restrictions"
+      ]
+    }
+  ]
+}
