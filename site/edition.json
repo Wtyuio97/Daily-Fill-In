@@ -1,103 +1,103 @@
 {
-  "number": 40,
-  "key": "2026-12-24",
-  "dateLabel": "Thursday, December 24, 2026",
-  "shortDate": "Dec 24, 2026",
-  "newsKey": "2026-12-23",
-  "newsDateLabel": "Wednesday, December 23, 2026",
+  "number": 41,
+  "key": "2026-12-25",
+  "dateLabel": "Friday, December 25, 2026",
+  "shortDate": "Dec 25, 2026",
+  "newsKey": "2026-12-24",
+  "newsDateLabel": "Thursday, December 24, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-24T17:15:31.900Z",
+  "generatedAt": "2026-12-25T17:14:31.217Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Cnn",
-      "date": "Dec 23",
-      "url": "https://www.cnn.com/cnn-underscored/home/home-editor-favorites-2026",
-      "lead": "We’re home editors, and these were",
-      "rest": "our 28 favorite home products of 2026",
+      "outlet": "Npr",
+      "date": "Dec 24",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "lead": "Greetings from Nairobi's Machakos 'airport,'",
+      "rest": "a hub for holiday travel",
       "decoys": [
-        "NMR puzzles—with a simulator checking its work",
-        "blur the lines between security and privacy",
-        "molecular structures—with a simulator checking their work"
+        "the day it matters",
+        "to those grieving this Christmas",
+        "during urgent repair - BBC"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 23",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
-      "lead": "Rare-Earth Stocks Retreat",
-      "rest": "After US-China Trade Truce Extension - Bloomberg.com",
+      "date": "Dec 24",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
+      "lead": "China plans to boost spending next year",
+      "rest": "to prop up economy - Reuters",
       "decoys": [
-        "in Small SaaS Dashboards: Go in 2026",
-        "To Trump About Military Action Against Cuba",
-        "in Cuba as Top Advisers Debate Risks"
+        "before King Charles III’s annual broadcast",
+        "for US military bases by 50%",
+        "with Cuba as US tensions mount"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Benzinga",
-      "date": "Dec 23",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64425179/richard-blumenthal-whistleblower-meta",
-      "lead": "Meta, Google and SpaceX Must",
-      "rest": "Not Silence Whistleblowers, Says Richard Blumenthal",
+      "outlet": "Al Jazeera",
+      "date": "Dec 24",
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents",
+      "lead": "OpenAI reveals details about ‘wedding’ organised",
+      "rest": "by its AI agents",
       "decoys": [
-        "His New Superpower, And It's Mind-Blowing",
-        "Best Dark Lord in All Fantasy",
-        "$2K Each Remain In Menlo Park"
+        "into a human chatbot",
+        "and professional sports franchises",
+        "on its planet’s atmosphere"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Digg",
-      "date": "Dec 23",
-      "url": "https://digg.com/science/9x9bzerk",
-      "lead": "NASA’s Roman coronagraph beats its glare goal",
-      "rest": "with some very fussy mirrors",
+      "outlet": "Mashable",
+      "date": "Dec 24",
+      "url": "https://mashable.com/science/hubble-first-star-siphoning-planet-atmosphere",
+      "lead": "A star is slurping up",
+      "rest": "its planets atmosphere. Hubble caught it.",
       "decoys": [
-        "in Sudan paramilitary's makeshift prisons",
-        "but no signs of malice",
-        "for girls basketball from Wednesday"
+        "milk’s molecular messengers, small study finds",
+        "wife says in dementia awareness appeal",
+        "Arsenal triumph, and a jaw-dropping judgment"
       ]
     },
     {
       "section": "Entertainment",
-      "outlet": "The Hollywood Reporter",
-      "date": "Dec 23",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/heated-rivalry-season-two-first-look-same-smutty-show-1236783627/",
-      "lead": "‘Heated Rivalry’ Boss Promises the “Same Smutty Show”",
-      "rest": "for Highly Anticipated Season 2",
+      "outlet": "Buzzfeed",
+      "date": "Dec 24",
+      "url": "https://www.buzzfeed.com/hiddenpotato138/which-off-campus-hottie-is-your-soulmate-answer-t",
+      "lead": "Which \"Off Campus\" Hottie Is Your Soulmate?",
+      "rest": "Answer These Questions To Find Out",
       "decoys": [
-        "to Kevin Costner’s Near-Perfect Fantasy",
-        "For 2027 NFL Draft Early",
-        "After Collision with Rui Hachimura"
+        "Look the Same in the Editor",
+        "Alumina Clearance & Optical Lids FAQ",
+        "Row Is Not Model Authorization"
       ]
     },
     {
       "section": "Health",
-      "outlet": "New York Post",
-      "date": "Dec 23",
-      "url": "https://nypost.com/2026/12/23/health/doctors-use-germ-on-germ-warfare-tactic-to-save-mans-leg-from-amputation/",
-      "lead": "Doctors use germ-on-germ warfare tactic in final effort",
-      "rest": "to save man’s leg from amputation",
+      "outlet": "Nbc News",
+      "date": "Dec 24",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365",
+      "lead": "Bruce Willis can no longer say iconic ‘Die Hard’ line,",
+      "rest": "wife says in dementia awareness appeal",
       "decoys": [
-        "and gloves can capture human handiwork",
-        "as he weighs chip export curbs",
-        "across the state on Dec. 23"
+        "robot teamwork, minus the group chat",
+        "OpenAI's Altman urges stronger federal oversight",
+        "‘It’s a Wonderful Life’ - WRAL"
       ]
     },
     {
       "section": "Politics",
-      "outlet": "Abc News",
-      "date": "Dec 23",
-      "url": "https://abcnews.com/US/arkansas-lawyers-facing-suspension-amid-bar-exam-scandal/story?id=139159433",
-      "lead": "Arkansas lawyers facing suspension",
-      "rest": "amid bar exam scandal sue state's Supreme Court",
+      "outlet": "Cnn",
+      "date": "Dec 24",
+      "url": "https://www.cnn.com/2026/12/24/asia/japan-us-bases-spending-intl-hnk-ml",
+      "lead": "Japan to boost support",
+      "rest": "for US military bases by 50%",
       "decoys": [
-        "as Trump displays 'highly unusual' sign of breakdown",
-        "as a 1.84× compute multiplier over SFT alone",
-        "across the eastern US during busy travel season"
+        "before King Charles III’s annual broadcast",
+        "about Caleb Williams and the Bears",
+        "with Cuba as US tensions mount"
       ]
     }
   ]
