@@ -1,103 +1,103 @@
 {
-  "number": 41,
-  "key": "2026-12-25",
-  "dateLabel": "Friday, December 25, 2026",
-  "shortDate": "Dec 25, 2026",
-  "newsKey": "2026-12-24",
-  "newsDateLabel": "Thursday, December 24, 2026",
+  "number": 42,
+  "key": "2026-12-26",
+  "dateLabel": "Saturday, December 26, 2026",
+  "shortDate": "Dec 26, 2026",
+  "newsKey": "2026-12-25",
+  "newsDateLabel": "Friday, December 25, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-25T17:14:31.217Z",
+  "generatedAt": "2026-12-26T16:22:53.373Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Npr",
-      "date": "Dec 24",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "lead": "Greetings from Nairobi's Machakos 'airport,'",
-      "rest": "a hub for holiday travel",
+      "outlet": "Nbc News",
+      "date": "Dec 25",
+      "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+      "lead": "King Charles calls for humanity",
+      "rest": "amid the growth of AI in Christmas message",
       "decoys": [
-        "the day it matters",
-        "to those grieving this Christmas",
-        "during urgent repair - BBC"
+        "at new ski resort opening near Chinese border",
+        "on cusp of playoffs after beating the Rams",
+        "in second-largest Russian call-up in a decade: report"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 24",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
-      "lead": "China plans to boost spending next year",
-      "rest": "to prop up economy - Reuters",
+      "date": "Dec 25",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wd19BdjJVa1ZqdVVXS0tmaEhuaXM1U0JWZkUxelYtUTdEMjVNQmVyMzdoRlN1TEZ0c3R3VFh2dnhfSnY2cTR0RjdUdjZGSjNqLXNLU1RoLVkyQTdkTHFr?oc=5",
+      "lead": "UAE official backs out of Trump-linked",
+      "rest": "crypto firm investment - The Jerusalem Post",
       "decoys": [
-        "before King Charles III’s annual broadcast",
-        "for US military bases by 50%",
-        "with Cuba as US tensions mount"
+        "takes a $499.99 swing at the iPad",
+        "carols out of assemblies, Christian group warns",
+        "that roamed India millions of years ago"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Al Jazeera",
-      "date": "Dec 24",
-      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents",
-      "lead": "OpenAI reveals details about ‘wedding’ organised",
-      "rest": "by its AI agents",
+      "outlet": "Forbes",
+      "date": "Dec 25",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/25/wwe-reveals-oba-femis-return-date-and-a-john-cena-special-announcement-for-raw-in-chicago/",
+      "lead": "WWE Reveals Oba Femi’s Return Date",
+      "rest": "And A John Cena “Special Announcement” For Raw In Chicago",
       "decoys": [
-        "into a human chatbot",
-        "and professional sports franchises",
-        "on its planet’s atmosphere"
+        "To Share Health Care Resources At Imperial Beach Library",
+        "One Director Made an Even Better Vampire Comic Book Movie",
+        "To The Witch Clarified By Director Robert Eggers"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Mashable",
-      "date": "Dec 24",
-      "url": "https://mashable.com/science/hubble-first-star-siphoning-planet-atmosphere",
-      "lead": "A star is slurping up",
-      "rest": "its planets atmosphere. Hubble caught it.",
+      "outlet": "Npr",
+      "date": "Dec 25",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+      "lead": "Sound may someday be an",
+      "rest": "aspect of ice skating judging",
       "decoys": [
-        "milk’s molecular messengers, small study finds",
-        "wife says in dementia awareness appeal",
-        "Arsenal triumph, and a jaw-dropping judgment"
+        "green brings joy to neighborhood",
+        "beyond Vitamin D - ITVX",
+        "“Small” isn’t a dollar figure."
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 25",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-stumble-vs-seahawks-20-042055172.html",
+      "lead": "Rams stumble vs. Seahawks, 20-13:",
+      "rest": "Instant analysis of costly Christmas loss",
+      "decoys": [
+        "that upended Trump's 'desperate' Epstein gambit",
+        "artificial intelligence infrastructure if war resumes",
+        "hit mines near Strait of Hormuz"
       ]
     },
     {
       "section": "Entertainment",
       "outlet": "Buzzfeed",
-      "date": "Dec 24",
-      "url": "https://www.buzzfeed.com/hiddenpotato138/which-off-campus-hottie-is-your-soulmate-answer-t",
-      "lead": "Which \"Off Campus\" Hottie Is Your Soulmate?",
-      "rest": "Answer These Questions To Find Out",
+      "date": "Dec 25",
+      "url": "https://www.buzzfeed.com/foxt82530/if-you-were-in-the-supernatural-universe-would-you-be-an-ang",
+      "lead": "If You Were In The “Supernatural” Universe,",
+      "rest": "Would You Be An Angel Or A Demon?",
       "decoys": [
-        "Look the Same in the Editor",
-        "Alumina Clearance & Optical Lids FAQ",
-        "Row Is Not Model Authorization"
+        "Score Is The White Lotus Meets Sharp Objects",
+        "So We Rebuilt the Rules Until It Shipped",
+        "Anime Is Aging Better Than Fine Wine"
       ]
     },
     {
-      "section": "Health",
-      "outlet": "Nbc News",
-      "date": "Dec 24",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365",
-      "lead": "Bruce Willis can no longer say iconic ‘Die Hard’ line,",
-      "rest": "wife says in dementia awareness appeal",
+      "section": "Top story",
+      "outlet": "The Guardian",
+      "date": "Dec 25",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "lead": "More wild weather on way",
+      "rest": "for Australia’s south-east as Queensland braces for cyclone",
       "decoys": [
-        "robot teamwork, minus the group chat",
-        "OpenAI's Altman urges stronger federal oversight",
-        "‘It’s a Wonderful Life’ - WRAL"
-      ]
-    },
-    {
-      "section": "Politics",
-      "outlet": "Cnn",
-      "date": "Dec 24",
-      "url": "https://www.cnn.com/2026/12/24/asia/japan-us-bases-spending-intl-hnk-ml",
-      "lead": "Japan to boost support",
-      "rest": "for US military bases by 50%",
-      "decoys": [
-        "before King Charles III’s annual broadcast",
-        "about Caleb Williams and the Bears",
-        "with Cuba as US tensions mount"
+        "amid the growth of AI in Christmas message",
+        "and my research never leaves my own server",
+        "at new ski resort opening near Chinese border"
       ]
     }
   ]

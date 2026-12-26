@@ -1,0 +1,104 @@
+{
+  "number": 42,
+  "key": "2026-12-26",
+  "dateLabel": "Saturday, December 26, 2026",
+  "shortDate": "Dec 26, 2026",
+  "newsKey": "2026-12-25",
+  "newsDateLabel": "Friday, December 25, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-26T16:22:53.373Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Nbc News",
+      "date": "Dec 25",
+      "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+      "lead": "King Charles calls for humanity",
+      "rest": "amid the growth of AI in Christmas message",
+      "decoys": [
+        "at new ski resort opening near Chinese border",
+        "on cusp of playoffs after beating the Rams",
+        "in second-largest Russian call-up in a decade: report"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Dec 25",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wd19BdjJVa1ZqdVVXS0tmaEhuaXM1U0JWZkUxelYtUTdEMjVNQmVyMzdoRlN1TEZ0c3R3VFh2dnhfSnY2cTR0RjdUdjZGSjNqLXNLU1RoLVkyQTdkTHFr?oc=5",
+      "lead": "UAE official backs out of Trump-linked",
+      "rest": "crypto firm investment - The Jerusalem Post",
+      "decoys": [
+        "takes a $499.99 swing at the iPad",
+        "carols out of assemblies, Christian group warns",
+        "that roamed India millions of years ago"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Forbes",
+      "date": "Dec 25",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/25/wwe-reveals-oba-femis-return-date-and-a-john-cena-special-announcement-for-raw-in-chicago/",
+      "lead": "WWE Reveals Oba Femi’s Return Date",
+      "rest": "And A John Cena “Special Announcement” For Raw In Chicago",
+      "decoys": [
+        "To Share Health Care Resources At Imperial Beach Library",
+        "One Director Made an Even Better Vampire Comic Book Movie",
+        "To The Witch Clarified By Director Robert Eggers"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Npr",
+      "date": "Dec 25",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+      "lead": "Sound may someday be an",
+      "rest": "aspect of ice skating judging",
+      "decoys": [
+        "green brings joy to neighborhood",
+        "beyond Vitamin D - ITVX",
+        "“Small” isn’t a dollar figure."
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Dec 25",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-stumble-vs-seahawks-20-042055172.html",
+      "lead": "Rams stumble vs. Seahawks, 20-13:",
+      "rest": "Instant analysis of costly Christmas loss",
+      "decoys": [
+        "that upended Trump's 'desperate' Epstein gambit",
+        "artificial intelligence infrastructure if war resumes",
+        "hit mines near Strait of Hormuz"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Buzzfeed",
+      "date": "Dec 25",
+      "url": "https://www.buzzfeed.com/foxt82530/if-you-were-in-the-supernatural-universe-would-you-be-an-ang",
+      "lead": "If You Were In The “Supernatural” Universe,",
+      "rest": "Would You Be An Angel Or A Demon?",
+      "decoys": [
+        "Score Is The White Lotus Meets Sharp Objects",
+        "So We Rebuilt the Rules Until It Shipped",
+        "Anime Is Aging Better Than Fine Wine"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "The Guardian",
+      "date": "Dec 25",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "lead": "More wild weather on way",
+      "rest": "for Australia’s south-east as Queensland braces for cyclone",
+      "decoys": [
+        "amid the growth of AI in Christmas message",
+        "and my research never leaves my own server",
+        "at new ski resort opening near Chinese border"
+      ]
+    }
+  ]
+}
