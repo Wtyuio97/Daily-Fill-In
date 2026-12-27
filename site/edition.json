@@ -1,103 +1,103 @@
 {
-  "number": 42,
-  "key": "2026-12-26",
-  "dateLabel": "Saturday, December 26, 2026",
-  "shortDate": "Dec 26, 2026",
-  "newsKey": "2026-12-25",
-  "newsDateLabel": "Friday, December 25, 2026",
+  "number": 43,
+  "key": "2026-12-27",
+  "dateLabel": "Sunday, December 27, 2026",
+  "shortDate": "Dec 27, 2026",
+  "newsKey": "2026-12-26",
+  "newsDateLabel": "Saturday, December 26, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-26T16:22:53.373Z",
+  "generatedAt": "2026-12-27T16:58:11.718Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Nbc News",
-      "date": "Dec 25",
-      "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
-      "lead": "King Charles calls for humanity",
-      "rest": "amid the growth of AI in Christmas message",
+      "outlet": "Usnews",
+      "date": "Dec 26",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-26/osce-agrees-four-year-plan-for-future-chairs-switzerland-says",
+      "lead": "OSCE Agrees Four-Year Plan",
+      "rest": "for Future Chairs, Switzerland Says",
       "decoys": [
-        "at new ski resort opening near Chinese border",
-        "on cusp of playoffs after beating the Rams",
-        "in second-largest Russian call-up in a decade: report"
+        "as Research Questions Academic Gains",
+        "and Kings Before Trade Deadline?",
+        "After Thrilling Win vs. Vikings"
       ]
     },
     {
       "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 25",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wd19BdjJVa1ZqdVVXS0tmaEhuaXM1U0JWZkUxelYtUTdEMjVNQmVyMzdoRlN1TEZ0c3R3VFh2dnhfSnY2cTR0RjdUdjZGSjNqLXNLU1RoLVkyQTdkTHFr?oc=5",
-      "lead": "UAE official backs out of Trump-linked",
-      "rest": "crypto firm investment - The Jerusalem Post",
+      "date": "Dec 26",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5",
+      "lead": "China’s Stock Market Group Calls",
+      "rest": "for Coordinated Support: Report - Bloomberg.com",
       "decoys": [
-        "takes a $499.99 swing at the iPad",
-        "carols out of assemblies, Christian group warns",
-        "that roamed India millions of years ago"
+        "on AI Use by Its Consultants",
+        "to 2 Teams Amid Trade Rumors",
+        "After Congress Fails to Pass Defense Bill"
       ]
     },
     {
       "section": "Tech",
-      "outlet": "Forbes",
-      "date": "Dec 25",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/25/wwe-reveals-oba-femis-return-date-and-a-john-cena-special-announcement-for-raw-in-chicago/",
-      "lead": "WWE Reveals Oba Femi’s Return Date",
-      "rest": "And A John Cena “Special Announcement” For Raw In Chicago",
+      "outlet": "Newsweek",
+      "date": "Dec 26",
+      "url": "https://www.newsweek.com/sports/maple-leafs-14m-defenseman-linked-to-2-teams-amid-trade-rumors-12876434",
+      "lead": "Maple Leafs $14M Defenseman Linked",
+      "rest": "to 2 Teams Amid Trade Rumors",
       "decoys": [
-        "To Share Health Care Resources At Imperial Beach Library",
-        "One Director Made an Even Better Vampire Comic Book Movie",
-        "To The Witch Clarified By Director Robert Eggers"
+        "for Coordinated Support: Report - Bloomberg.com",
+        "on AI Use by Its Consultants",
+        "To 40% of America's Law Enforcement Agencies"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Npr",
-      "date": "Dec 25",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
-      "lead": "Sound may someday be an",
-      "rest": "aspect of ice skating judging",
+      "outlet": "New York Post",
+      "date": "Dec 26",
+      "url": "https://nypost.com/2026/12/26/us-news/inside-the-seven-hours-that-turned-jonbenet-ramseys-disappearance-into-a-mystery/",
+      "lead": "Inside the 7 hours that turned",
+      "rest": "JonBenét Ramsey’s disappearance into a 30-year-old mystery",
       "decoys": [
-        "green brings joy to neighborhood",
-        "beyond Vitamin D - ITVX",
-        "“Small” isn’t a dollar figure."
+        "own SSE service and compete with Zscaler",
+        "potential exoplanet in its star’s habitable zone",
+        "Patrick Lakamp’s 10 most-read stories of 2026"
       ]
     },
     {
       "section": "Sports",
       "outlet": "Yahoo! News",
-      "date": "Dec 25",
-      "url": "https://sports.yahoo.com/nfl/articles/rams-stumble-vs-seahawks-20-042055172.html",
-      "lead": "Rams stumble vs. Seahawks, 20-13:",
-      "rest": "Instant analysis of costly Christmas loss",
+      "date": "Dec 26",
+      "url": "https://sports.yahoo.com/nba/articles/next-lavine-kings-trade-deadline-045408832.html",
+      "lead": "What’s Next for LaVine",
+      "rest": "and Kings Before Trade Deadline?",
       "decoys": [
-        "that upended Trump's 'desperate' Epstein gambit",
-        "artificial intelligence infrastructure if war resumes",
-        "hit mines near Strait of Hormuz"
+        "as Research Questions Academic Gains",
+        "After Thrilling Win vs. Vikings",
+        "for Future Chairs, Switzerland Says"
       ]
     },
     {
       "section": "Entertainment",
       "outlet": "Buzzfeed",
-      "date": "Dec 25",
-      "url": "https://www.buzzfeed.com/foxt82530/if-you-were-in-the-supernatural-universe-would-you-be-an-ang",
-      "lead": "If You Were In The “Supernatural” Universe,",
-      "rest": "Would You Be An Angel Or A Demon?",
+      "date": "Dec 26",
+      "url": "https://www.buzzfeed.com/nicolebeckett/remember-the-90s-trivia-quiz",
+      "lead": "How Much Do You REALLY Remember",
+      "rest": "About The ‘90s?",
       "decoys": [
-        "Score Is The White Lotus Meets Sharp Objects",
-        "So We Rebuilt the Rules Until It Shipped",
-        "Anime Is Aging Better Than Fine Wine"
+        "in the Pacific",
+        "as Research Questions Academic Gains",
+        "for Future Chairs, Switzerland Says"
       ]
     },
     {
       "section": "Top story",
-      "outlet": "The Guardian",
-      "date": "Dec 25",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "lead": "More wild weather on way",
-      "rest": "for Australia’s south-east as Queensland braces for cyclone",
+      "outlet": "The Boston Globe",
+      "date": "Dec 26",
+      "url": "https://www.bostonglobe.com/2026/12/26/sports/commanders-vikings-jayden-daniels/",
+      "lead": "Commanders prevent Vikings from clinching playoff berth,",
+      "rest": "stay alive in NFC East race",
       "decoys": [
-        "amid the growth of AI in Christmas message",
-        "and my research never leaves my own server",
-        "at new ski resort opening near Chinese border"
+        "hits record high, new data shows",
+        "Work visas shrink, settlement gets harder",
+        "launches $70 bonus for Commanders-Vikings"
       ]
     }
   ]
