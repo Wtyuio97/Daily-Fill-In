@@ -1,103 +1,103 @@
 {
-  "number": 43,
-  "key": "2026-12-27",
-  "dateLabel": "Sunday, December 27, 2026",
-  "shortDate": "Dec 27, 2026",
-  "newsKey": "2026-12-26",
-  "newsDateLabel": "Saturday, December 26, 2026",
+  "number": 44,
+  "key": "2026-12-28",
+  "dateLabel": "Monday, December 28, 2026",
+  "shortDate": "Dec 28, 2026",
+  "newsKey": "2026-12-27",
+  "newsDateLabel": "Sunday, December 27, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-27T16:58:11.718Z",
+  "generatedAt": "2026-12-28T20:49:39.389Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Usnews",
-      "date": "Dec 26",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-26/osce-agrees-four-year-plan-for-future-chairs-switzerland-says",
-      "lead": "OSCE Agrees Four-Year Plan",
-      "rest": "for Future Chairs, Switzerland Says",
+      "outlet": "The Guardian",
+      "date": "Dec 27",
+      "url": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
+      "lead": "ABC Victorian election night coverage didn’t breach standards,",
+      "rest": "but not covering Greens leader a ‘shortcoming’",
       "decoys": [
-        "as Research Questions Academic Gains",
-        "and Kings Before Trade Deadline?",
-        "After Thrilling Win vs. Vikings"
+        "to International Space Station - The Independent",
+        "in federal grants to strengthen agriculture workforce",
+        "to wrap up repair - Spaceflight Now"
       ]
     },
     {
-      "section": "Business",
+      "section": "Science",
       "outlet": "Google News",
-      "date": "Dec 26",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5",
-      "lead": "China’s Stock Market Group Calls",
-      "rest": "for Coordinated Support: Report - Bloomberg.com",
+      "date": "Dec 27",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RRUFrZWQ3cE5LTWgxamxIOVdyNlY5Q3BudlpvckJYeklOc09JRlpfXzlQZHNYZW5ocXZxNVNMa3ptZ3VfTnpNN2RqSnQ?oc=5",
+      "lead": "Video Astronauts perform emergency spacewalk - ABC",
+      "rest": "News - Breaking News, Latest News and Videos",
       "decoys": [
-        "on AI Use by Its Consultants",
-        "to 2 Teams Amid Trade Rumors",
-        "After Congress Fails to Pass Defense Bill"
+        "Part of China - The New York Times",
+        "Culture Trivia Quiz, Your Brain Is Extremely Cultured",
+        "How Base64 Really Works (and the UTF-8 Fix)"
       ]
     },
     {
-      "section": "Tech",
-      "outlet": "Newsweek",
-      "date": "Dec 26",
-      "url": "https://www.newsweek.com/sports/maple-leafs-14m-defenseman-linked-to-2-teams-amid-trade-rumors-12876434",
-      "lead": "Maple Leafs $14M Defenseman Linked",
-      "rest": "to 2 Teams Amid Trade Rumors",
+      "section": "Health",
+      "outlet": "Wmur",
+      "date": "Dec 27",
+      "url": "https://www.wmur.com/article/organ-donation-new-england/74799694",
+      "lead": "Mother of organ donor shares",
+      "rest": "how son's donation impacted several lives",
       "decoys": [
-        "for Coordinated Support: Report - Bloomberg.com",
-        "on AI Use by Its Consultants",
-        "To 40% of America's Law Enforcement Agencies"
+        "sign—with a math caveat, Neowin reports",
+        "which one fits your business operations?",
+        "economy has been underway for months."
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Skynew",
+      "date": "Dec 27",
+      "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
+      "lead": "'A war is not the answer':",
+      "rest": "Trump urged not to invade Cuba as opposition grows",
+      "decoys": [
+        "Champions League prices, fixture information, last-minute sales & more",
+        "NeurIPS 2026 papers have a reproducibility problem",
+        "player fulfils Messi's wish at lightning speed"
       ]
     },
     {
       "section": "Science",
       "outlet": "New York Post",
-      "date": "Dec 26",
-      "url": "https://nypost.com/2026/12/26/us-news/inside-the-seven-hours-that-turned-jonbenet-ramseys-disappearance-into-a-mystery/",
-      "lead": "Inside the 7 hours that turned",
-      "rest": "JonBenét Ramsey’s disappearance into a 30-year-old mystery",
+      "date": "Dec 27",
+      "url": "https://nypost.com/2026/12/27/opinion/humans-really-need-to-get-busy-plummeting-birth-rates-put-race-on-path-to-extinction/",
+      "lead": "Humans really need to get busy —",
+      "rest": "plummeting birth rates put race on path to extinction",
       "decoys": [
-        "own SSE service and compete with Zscaler",
-        "potential exoplanet in its star’s habitable zone",
-        "Patrick Lakamp’s 10 most-read stories of 2026"
+        "since yesterday morning than anyone else, 8.3% of them",
+        "Trump urged not to invade Cuba as opposition grows",
+        "Champions League prices, fixture information, last-minute sales & more"
       ]
     },
     {
-      "section": "Sports",
-      "outlet": "Yahoo! News",
-      "date": "Dec 26",
-      "url": "https://sports.yahoo.com/nba/articles/next-lavine-kings-trade-deadline-045408832.html",
-      "lead": "What’s Next for LaVine",
-      "rest": "and Kings Before Trade Deadline?",
+      "section": "Health",
+      "outlet": "Health",
+      "date": "Dec 27",
+      "url": "https://www.health.com/psyllium-husk-fiber-ozempic-7974438",
+      "lead": "This Fiber Supplement Is Called the",
+      "rest": "Poor Man’s Ozempic—but Does It Work?",
       "decoys": [
-        "as Research Questions Academic Gains",
-        "After Thrilling Win vs. Vikings",
-        "for Future Chairs, Switzerland Says"
+        "Where to Stay, Shop, and Eat",
+        "First Update Following Lucasfilm Leadership Change",
+        "Military Launched 'Precision Strike' Against Cuba"
       ]
     },
     {
-      "section": "Entertainment",
-      "outlet": "Buzzfeed",
-      "date": "Dec 26",
-      "url": "https://www.buzzfeed.com/nicolebeckett/remember-the-90s-trivia-quiz",
-      "lead": "How Much Do You REALLY Remember",
-      "rest": "About The ‘90s?",
+      "section": "Science",
+      "outlet": "Digg",
+      "date": "Dec 27",
+      "url": "https://digg.com/ai/ru11xqq0",
+      "lead": "OpenAI claims a proof of the strong Birch",
+      "rest": "and Swinnerton-Dyer conjecture, with independent review still pending",
       "decoys": [
-        "in the Pacific",
-        "as Research Questions Academic Gains",
-        "for Future Chairs, Switzerland Says"
-      ]
-    },
-    {
-      "section": "Top story",
-      "outlet": "The Boston Globe",
-      "date": "Dec 26",
-      "url": "https://www.bostonglobe.com/2026/12/26/sports/commanders-vikings-jayden-daniels/",
-      "lead": "Commanders prevent Vikings from clinching playoff berth,",
-      "rest": "stay alive in NFC East race",
-      "decoys": [
-        "hits record high, new data shows",
-        "Work visas shrink, settlement gets harder",
-        "launches $70 bonus for Commanders-Vikings"
+        "in the latest steps of his return-to-play protocol.",
+        "from 100 JPEGs offline without changing their pixels?",
+        "to the final trading week of the year"
       ]
     }
   ]
