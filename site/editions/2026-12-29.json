@@ -1,0 +1,104 @@
+{
+  "number": 45,
+  "key": "2026-12-29",
+  "dateLabel": "Tuesday, December 29, 2026",
+  "shortDate": "Dec 29, 2026",
+  "newsKey": "2026-12-28",
+  "newsDateLabel": "Monday, December 28, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-29T17:59:06.617Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 28",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-28/new-bill-gates-nonprofit-received-10-billion-in-donations-in-2025",
+      "lead": "New Bill Gates Nonprofit Received $10 Billion",
+      "rest": "in Donations in 2025",
+      "decoys": [
+        "in Emily in Paris",
+        "In North Haven: Report",
+        "in the Orion Nebula"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Apnews",
+      "date": "Dec 28",
+      "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156",
+      "lead": "South Korea’s foreign adoptions are",
+      "rest": "at zero in 2026",
+      "decoys": [
+        "on Cuba – video",
+        "on digital, CinemaWireNews reports",
+        "in Escape from Tarkov"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Google News",
+      "date": "Dec 28",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMkY4VGtOcEdjTV9FWjdMVGIwRFZpZlkydGt4MnRHVy10M0JFYjBIOGhiVEFBR0xIRnFxbUtndnMyejhjd1RkNl9sbGlOT0J6SzI5blRCY2JTLW1QMDNXY3EtNGMzYmlZSnpqWGlfb3N4TS1sVFdJVzJENNIBgAFBVV95cUxPZk8yQnRoamlqQ01iU3BoZjZlbTNGLUdiVnJLYU5CQ3pHQWkzOFBZd0lYQ1BHalJISWlLalFHek96U3NEUHRNcWdhWHRuY09aUm5SZXMySVlRQzZSZnQxTi0tZmFsZGtzeVpGbXpZOURPcGgyZ1otQVByZ09ZVzg3SQ?oc=5",
+      "lead": "Allen County breaks 100",
+      "rest": "measles cases - WANE 15",
+      "decoys": [
+        "missed Monday's game vs. Giants",
+        "sees 'some softness' in 2027",
+        "Critical offensive area was nonexistent"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "The Washington Post",
+      "date": "Dec 28",
+      "url": "https://www.washingtonpost.com/world/2026/12/28/cuba-could-be-next-venezuela-trump-warns-its-vastly-different-foe/",
+      "lead": "Cuba could be the next Venezuela, Trump",
+      "rest": "warns. But it’s a vastly different foe.",
+      "decoys": [
+        "in 2027 despite geopolitical 'black swans': Winthrop",
+        "in rare glimpses of her festive season",
+        "on Cuba, call for end to intervention"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Business Insider",
+      "date": "Dec 28",
+      "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+      "lead": "Anthropic broke down how much device",
+      "rest": "data it collected in its controversial test",
+      "decoys": [
+        "fan film in five days with AI",
+        "card filing date advances by a year",
+        "could become a problem for Wall Street"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cnbc",
+      "date": "Dec 28",
+      "url": "https://www.cnbc.com/video/2026/12/29/dollar-to-stay-resilient-in-first-half-of-2027-before-softening.html",
+      "lead": "Dollar to stay resilient",
+      "rest": "in first half of 2027 before softening: Maybank",
+      "decoys": [
+        "in a day? What to know about \"fibermaxxing\"",
+        "but relief won't come from RBA: Mizuho Bank",
+        "for Russia-based ring in $3B Medicare catheter scam"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Wsj",
+      "date": "Dec 28",
+      "url": "https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews",
+      "lead": "The 32 Minutes From Order to Impact:",
+      "rest": "See How the U.S. Struck Cuba",
+      "decoys": [
+        "Brian Branch - Pride Of Detroit",
+        "What Made the Original a Masterpiece",
+        "Stop Losing State on Every Restart"
+      ]
+    }
+  ]
+}
