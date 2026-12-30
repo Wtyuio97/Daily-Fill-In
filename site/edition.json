@@ -1,103 +1,103 @@
 {
-  "number": 45,
-  "key": "2026-12-29",
-  "dateLabel": "Tuesday, December 29, 2026",
-  "shortDate": "Dec 29, 2026",
-  "newsKey": "2026-12-28",
-  "newsDateLabel": "Monday, December 28, 2026",
+  "number": 46,
+  "key": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "shortDate": "Dec 30, 2026",
+  "newsKey": "2026-12-29",
+  "newsDateLabel": "Tuesday, December 29, 2026",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2026-12-29T17:59:06.617Z",
+  "generatedAt": "2026-12-30T22:03:37.568Z",
   "headlines": [
     {
       "section": "World",
-      "outlet": "Usnews",
-      "date": "Dec 28",
-      "url": "https://www.usnews.com/news/top-news/articles/2026-12-28/new-bill-gates-nonprofit-received-10-billion-in-donations-in-2025",
-      "lead": "New Bill Gates Nonprofit Received $10 Billion",
-      "rest": "in Donations in 2025",
+      "outlet": "Nbc News",
+      "date": "Dec 29",
+      "url": "https://www.nbcnews.com/video/rubio-says-he-won-t-discuss-details-on-talks-with-cuba-276068421518",
+      "lead": "'It's not a town hall meeting':",
+      "rest": "Rubio refuses details on talks with Cuba",
       "decoys": [
-        "in Emily in Paris",
-        "In North Haven: Report",
-        "in the Orion Nebula"
+        "Travon Walker greets high school football's best",
+        "minimum wages at the start of January",
+        "coins honoring treasurer’s office -- here’s how"
       ]
     },
     {
       "section": "Science",
-      "outlet": "Apnews",
-      "date": "Dec 28",
-      "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156",
-      "lead": "South Korea’s foreign adoptions are",
-      "rest": "at zero in 2026",
+      "outlet": "Digg",
+      "date": "Dec 29",
+      "url": "https://digg.com/ai/p9y9ptd2",
+      "lead": "ReLay-LM skips the prompt stuffing—and beats RAG",
+      "rest": "in its authors’ multi-hop QA tests",
       "decoys": [
-        "on Cuba – video",
-        "on digital, CinemaWireNews reports",
-        "in Escape from Tarkov"
-      ]
-    },
-    {
-      "section": "Health",
-      "outlet": "Google News",
-      "date": "Dec 28",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMkY4VGtOcEdjTV9FWjdMVGIwRFZpZlkydGt4MnRHVy10M0JFYjBIOGhiVEFBR0xIRnFxbUtndnMyejhjd1RkNl9sbGlOT0J6SzI5blRCY2JTLW1QMDNXY3EtNGMzYmlZSnpqWGlfb3N4TS1sVFdJVzJENNIBgAFBVV95cUxPZk8yQnRoamlqQ01iU3BoZjZlbTNGLUdiVnJLYU5CQ3pHQWkzOFBZd0lYQ1BHalJISWlLalFHek96U3NEUHRNcWdhWHRuY09aUm5SZXMySVlRQzZSZnQxTi0tZmFsZGtzeVpGbXpZOURPcGgyZ1otQVByZ09ZVzg3SQ?oc=5",
-      "lead": "Allen County breaks 100",
-      "rest": "measles cases - WANE 15",
-      "decoys": [
-        "missed Monday's game vs. Giants",
-        "sees 'some softness' in 2027",
-        "Critical offensive area was nonexistent"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "The Washington Post",
-      "date": "Dec 28",
-      "url": "https://www.washingtonpost.com/world/2026/12/28/cuba-could-be-next-venezuela-trump-warns-its-vastly-different-foe/",
-      "lead": "Cuba could be the next Venezuela, Trump",
-      "rest": "warns. But it’s a vastly different foe.",
-      "decoys": [
-        "in 2027 despite geopolitical 'black swans': Winthrop",
-        "in rare glimpses of her festive season",
-        "on Cuba, call for end to intervention"
-      ]
-    },
-    {
-      "section": "Science",
-      "outlet": "Business Insider",
-      "date": "Dec 28",
-      "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
-      "lead": "Anthropic broke down how much device",
-      "rest": "data it collected in its controversial test",
-      "decoys": [
-        "fan film in five days with AI",
-        "card filing date advances by a year",
-        "could become a problem for Wall Street"
-      ]
-    },
-    {
-      "section": "Health",
-      "outlet": "Cnbc",
-      "date": "Dec 28",
-      "url": "https://www.cnbc.com/video/2026/12/29/dollar-to-stay-resilient-in-first-half-of-2027-before-softening.html",
-      "lead": "Dollar to stay resilient",
-      "rest": "in first half of 2027 before softening: Maybank",
-      "decoys": [
-        "in a day? What to know about \"fibermaxxing\"",
-        "but relief won't come from RBA: Mizuho Bank",
-        "for Russia-based ring in $3B Medicare catheter scam"
+        "and where to stream them now",
+        "into a bed for overnight guests",
+        "and deliver stimulation only when needed"
       ]
     },
     {
       "section": "World",
       "outlet": "Wsj",
-      "date": "Dec 28",
-      "url": "https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews",
-      "lead": "The 32 Minutes From Order to Impact:",
-      "rest": "See How the U.S. Struck Cuba",
+      "date": "Dec 29",
+      "url": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
+      "lead": "The Military Empire Behind Cuba’s",
+      "rest": "Economy Is Unraveling Under U.S. Pressure",
       "decoys": [
-        "Brian Branch - Pride Of Detroit",
-        "What Made the Original a Masterpiece",
-        "Stop Losing State on Every Restart"
+        "December 30, 2026 – Rates Increase",
+        "of ‘The Debut' and ‘Club Kid’",
+        "US Wasn't Ready for Iran War"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Universe Today",
+      "date": "Dec 29",
+      "url": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+      "lead": "Forming Planet WISPIT 2b",
+      "rest": "Shows Moderately Eccentric Orbit",
+      "decoys": [
+        "Drugs Again. Thank GLP-1s.",
+        "New 2027 Reading Challenge",
+        "New York in Pictures"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Fox News",
+      "date": "Dec 29",
+      "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+      "lead": "Pope Leo XIV's Vatican household welcomes",
+      "rest": "a 6-month-old Chow Chow puppy named Max",
+      "decoys": [
+        "the left’s anger when it can’t censor",
+        "as private as you think it is",
+        "as we head into 2027 - NPR"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "New Atlas",
+      "date": "Dec 29",
+      "url": "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks/",
+      "lead": "FDA raises safety concerns",
+      "rest": "over popular at-home LED face masks",
+      "decoys": [
+        "and deliver stimulation only when needed",
+        "from mysterious bodies to millennia-old spears",
+        "and where to stream them now"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Daily Express Us",
+      "date": "Dec 29",
+      "url": "https://www.the-express.com/news/politics/222291/kim-jong-un-trump-cuba",
+      "lead": "Kim Jong Un slams Donald Trump's",
+      "rest": "'barbaric violation' attack against Cuba",
+      "decoys": [
+        "someone who doesn’t stretch enough",
+        "updated its RSI disclosure scorecard",
+        "puts American security at risk"
       ]
     }
   ]
