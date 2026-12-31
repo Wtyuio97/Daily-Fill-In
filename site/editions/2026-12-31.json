@@ -1,0 +1,104 @@
+{
+  "number": 47,
+  "key": "2026-12-31",
+  "dateLabel": "Thursday, December 31, 2026",
+  "shortDate": "Dec 31, 2026",
+  "newsKey": "2026-12-30",
+  "newsDateLabel": "Wednesday, December 30, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2026-12-31T17:53:48.533Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 30",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-30/cambodia-detains-north-korean-on-1-2-billion-cryptocurrency-fraud-charges",
+      "lead": "Cambodia Detains North Korean",
+      "rest": "on $1.2 Billion Cryptocurrency Fraud Charges",
+      "decoys": [
+        "at 1.34x Median in CMC Data",
+        "from AIML Student to Government Employee",
+        "Over 2% Overnight: What's Going On?"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Business Insider",
+      "date": "Dec 30",
+      "url": "https://www.businessinsider.com/democrat-presidential-hopefuls-target-prediction-markets-2028-attacks-2026-12",
+      "lead": "'They are everywhere':",
+      "rest": "Dems target prediction markets for '28 attacks",
+      "decoys": [
+        "projects days before Democrats take over Congress",
+        "Exposure sites include NC airport and hospital",
+        "engineers used Claude examples to train Grok"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Digg",
+      "date": "Dec 30",
+      "url": "https://digg.com/entertainment/q01jf063",
+      "lead": "Avengers: Doomsday grosses keep",
+      "rest": "climbing per tracking accounts",
+      "decoys": [
+        "uniting football’s fiercest rivals?",
+        "mind-blowing neuroscience stories from 2026",
+        "and nutrition in 2026"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Cnbc",
+      "date": "Dec 30",
+      "url": "https://www.cnbc.com/video/2026/12/31/asia-needs-to-diversify-beyond-the-ai-boom-curtis-chin.html",
+      "lead": "Asia needs to diversify beyond the AI boom:",
+      "rest": "Milken Institute's Curtis Chin",
+      "decoys": [
+        "already have term limits",
+        "healthy senior is helpless",
+        "of attack on Cuba"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "The Guardian",
+      "date": "Dec 30",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "lead": "Trump reportedly mulling",
+      "rest": "new attacks on Iran",
+      "decoys": [
+        "healthy senior is helpless",
+        "already have term limits",
+        "that depicts Trump's assassination"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Nbc News",
+      "date": "Dec 30",
+      "url": "https://www.nbcnews.com/video/how-advanced-dna-testing-is-helping-police-solve-decades-old-cold-cases-276126277713",
+      "lead": "How advanced DNA testing is",
+      "rest": "helping police solve decades-old cold cases",
+      "decoys": [
+        "mind-blowing neuroscience stories from 2026",
+        "it sure didn't play like one",
+        "in Louisiana for 2027. Here's why"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Collider",
+      "date": "Dec 30",
+      "url": "https://collider.com/scarlett-johansson-ray-gunn-netflix-streaming-hit-january-2027/",
+      "lead": "Scarlett Johansson's Sci-Fi Noir",
+      "rest": "Officially Surges on Netflix",
+      "decoys": [
+        "Grants Hackers Root Access",
+        "Zealand’s Order of Merit",
+        "Tests Limits of Constitutional Power"
+      ]
+    }
+  ]
+}
