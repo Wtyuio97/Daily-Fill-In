@@ -1,0 +1,104 @@
+{
+  "number": 48,
+  "key": "2027-01-01",
+  "dateLabel": "Friday, January 1, 2027",
+  "shortDate": "Jan 1, 2027",
+  "newsKey": "2026-12-31",
+  "newsDateLabel": "Thursday, December 31, 2026",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2027-01-01T18:12:01.814Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Dec 31",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-31/north-korean-leader-kim-attends-new-years-celebration-ceremony-kcna-reports",
+      "lead": "North Korean Leader Kim Attends",
+      "rest": "New Year's Celebration Ceremony, KCNA Reports",
+      "decoys": [
+        "Is Not Proof of No Grant",
+        "Told by Homeowners on the Ground",
+        "Intervention Has Been Slipping for Decades"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Google News",
+      "date": "Dec 31",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWhMNGg1T2pqQkQyRC1McE4wSTlQWExFUnBncDU0RWRUVl9KeERXOU8tRVFLak9XUk5ydjljLXVzOTNJYnN1Vm5wU0lBR0N2M3AzbzNrZGtORV9qS1B5VUJRTUFlNXJPVS1aWHdwLUhmaEZzLW9ZTWZ6amk4c0pUWUpkd2taSkFkQWwtc1c0Tld2WFNmYWJWSjduVUtOOU43N3E5Tl9WZG9qbm50VVhQTzgwQ0dxYW1fVWROa2dVVVdVR25HczdoWXEwNDJRSllJSzZKSFlvLUYtVTVEOHMwcA?oc=5",
+      "lead": "8 leading scientists leaving overseas posts",
+      "rest": "for China's newly established universities - VnExpress International",
+      "decoys": [
+        "to leave Cuba at New Year's Eve bash",
+        "in US history in powerful NYE video message",
+        "to get stranded Americans out - The Independent"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Usa Today",
+      "date": "Dec 31",
+      "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/31/bengals-s-bryan-cook-wont-return-against-baltimore/93444954007/",
+      "lead": "Bryan Cook suffers concussion",
+      "rest": "in Week 17",
+      "decoys": [
+        "by January 8",
+        "at UC Davis",
+        "to lose weight"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Cnn",
+      "date": "Dec 31",
+      "url": "https://www.cnn.com/2026/12/31/us/video/patti-labelle-new-album-new-years-eve-anderson-cooper-andy-cohen-full-digvid",
+      "lead": "Patti LaBelle describes the excitement",
+      "rest": "of making a new album",
+      "decoys": [
+        "shelter-in-place order issued for residents",
+        "It switches on sweetness anyway.",
+        "Massachusetts lawmakers traveled the world"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "The Hollywood Reporter",
+      "date": "Dec 31",
+      "url": "https://www.hollywoodreporter.com/news/general-news/pangram-ai-tool-race-tuhin-chakrabarty-roxane-gay-1236787991/",
+      "lead": "The Year of Pangram",
+      "rest": "and the Researcher Who Made It So",
+      "decoys": [
+        "from JSON with HTML, CSS, and Playwright",
+        "and Turnover in Focus in CMC Data",
+        "but Troops Still Don't Know How Much"
+      ]
+    },
+    {
+      "section": "Health",
+      "outlet": "Kansas City Star",
+      "date": "Dec 31",
+      "url": "https://www.kansascity.com/living/article318816509.html",
+      "lead": "Hearing Loss, Tinnitus and Vertigo Show Up Often",
+      "rest": "in Breast Cancer Survivorship Data",
+      "decoys": [
+        "From Inside Cuban Government: Officials",
+        "in 2026 on Chip Boom",
+        "on CNN’s New Year’s Eve Live"
+      ]
+    },
+    {
+      "section": "World",
+      "outlet": "Wsj",
+      "date": "Dec 31",
+      "url": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
+      "lead": "The Toll of China’s Real-Estate Crisis,",
+      "rest": "Told by Homeowners on the Ground",
+      "decoys": [
+        "Intervention Has Been Slipping for Decades",
+        "Members List Is Not a Revocation",
+        "We’ve Forgotten How to End Them."
+      ]
+    }
+  ]
+}
