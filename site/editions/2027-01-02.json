@@ -1,0 +1,104 @@
+{
+  "number": 49,
+  "key": "2027-01-02",
+  "dateLabel": "Saturday, January 2, 2027",
+  "shortDate": "Jan 2, 2027",
+  "newsKey": "2027-01-01",
+  "newsDateLabel": "Friday, January 1, 2027",
+  "seconds": 20,
+  "decoySource": "borrowed",
+  "generatedAt": "2027-01-02T16:54:32.495Z",
+  "headlines": [
+    {
+      "section": "World",
+      "outlet": "Usnews",
+      "date": "Jan 1",
+      "url": "https://www.usnews.com/news/world/articles/2027-01-01/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
+      "lead": "Saudi Arabia Says It Intercepts Five Missiles Launched",
+      "rest": "From Iran, Reserves Right to Respond",
+      "decoys": [
+        "in Netflix’s New 6-Episode Psychological Thriller",
+        "at the Center of France’s Election",
+        "for Season 2 – Watch Trailer"
+      ]
+    },
+    {
+      "section": "Business",
+      "outlet": "Google News",
+      "date": "Jan 1",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXM3WXR5TVZGMnhMYTVwWHNwZno0a1RoUkFyNjBKMGM5QWt2NHRyemdLdENaaXFiVXNtOVN3b1NIaDhFcEJjTm1NVDhUYnpOQ1NTNV9CVW91TXM1cG1rMGl0ak5rRHdEZ0FhZDFRcTN0WExGRW9WN3pPdmZ2THROcVlKQml4bGxmM2lZVmR6YXJzQUo1cTVmMGxCS0dKcHFwRWtTLUI5MG9OZ05i?oc=5",
+      "lead": "JetBlue landing issue prompts ground stop",
+      "rest": "at FLL; passenger shares experience - WPEC",
+      "decoys": [
+        "into rocket fuel for future lunar missions",
+        "after Trump strikes to rally against U.S.",
+        "into an Apple Watch at the gym"
+      ]
+    },
+    {
+      "section": "Tech",
+      "outlet": "Digg",
+      "date": "Jan 1",
+      "url": "https://digg.com/ai/em45sxga",
+      "lead": "The Rumpus removed works by nine authors",
+      "rest": "accused of AI use, New York Times reports",
+      "decoys": [
+        "so I started building an engine from scratch",
+        "travel advisory to Level 4, ‘do not travel.’",
+        "could bring apartment complex to South Wilson Avenue"
+      ]
+    },
+    {
+      "section": "Science",
+      "outlet": "Coin Market Cap",
+      "date": "Jan 1",
+      "url": "https://coinmarketcap.com/top-stories/6b3822944926ba39ffb0f8ac/",
+      "lead": "TAO at $146.31 Crosses an",
+      "rest": "Arithmetic Price Level in CMC Data",
+      "decoys": [
+        "Businesses Are Putting Up a Fight.",
+        "Deranged War Hours Before Taking Power",
+        "Saved the Hero More Than Once"
+      ]
+    },
+    {
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Jan 1",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-analyst-believes-book-carolina-045236766.html",
+      "lead": "NFL Analyst Believes the 'Book is Out'",
+      "rest": "on Carolina Panthers' Offense",
+      "decoys": [
+        "With Lifetime Cigarette Ban",
+        "in My Own Prompt",
+        "to Enter Transfer Portal"
+      ]
+    },
+    {
+      "section": "Entertainment",
+      "outlet": "Comic Book",
+      "date": "Jan 1",
+      "url": "https://comicbook.com/anime/news/legendary-anime-reboot-confirms-new-streaming-home-date-for-season-2-watch-trailer/",
+      "lead": "Legendary Anime Reboot Confirms New Streaming Home & Date",
+      "rest": "for Season 2 – Watch Trailer",
+      "decoys": [
+        "From Iran, Reserves Right to Respond",
+        "at the Center of France’s Election",
+        "in Netflix’s New 6-Episode Psychological Thriller"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "New York Post",
+      "date": "Jan 1",
+      "url": "https://nypost.com/2027/01/01/world-news/israeli-pm-eisenkot-warns-iran-offensive-could-be-prolonged/",
+      "lead": "Israeli PM Eisenkot warns Iran offensive could be prolonged:",
+      "rest": "‘The time has come’",
+      "decoys": [
+        "a news conference Saturday morning.",
+        "withhold funding over war.",
+        "to help train Optimus"
+      ]
+    }
+  ]
+}

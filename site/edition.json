@@ -1,103 +1,103 @@
 {
-  "number": 48,
-  "key": "2027-01-01",
-  "dateLabel": "Friday, January 1, 2027",
-  "shortDate": "Jan 1, 2027",
-  "newsKey": "2026-12-31",
-  "newsDateLabel": "Thursday, December 31, 2026",
+  "number": 49,
+  "key": "2027-01-02",
+  "dateLabel": "Saturday, January 2, 2027",
+  "shortDate": "Jan 2, 2027",
+  "newsKey": "2027-01-01",
+  "newsDateLabel": "Friday, January 1, 2027",
   "seconds": 20,
   "decoySource": "borrowed",
-  "generatedAt": "2027-01-01T18:12:01.814Z",
+  "generatedAt": "2027-01-02T16:54:32.495Z",
   "headlines": [
     {
       "section": "World",
       "outlet": "Usnews",
-      "date": "Dec 31",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-31/north-korean-leader-kim-attends-new-years-celebration-ceremony-kcna-reports",
-      "lead": "North Korean Leader Kim Attends",
-      "rest": "New Year's Celebration Ceremony, KCNA Reports",
+      "date": "Jan 1",
+      "url": "https://www.usnews.com/news/world/articles/2027-01-01/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond",
+      "lead": "Saudi Arabia Says It Intercepts Five Missiles Launched",
+      "rest": "From Iran, Reserves Right to Respond",
       "decoys": [
-        "Is Not Proof of No Grant",
-        "Told by Homeowners on the Ground",
-        "Intervention Has Been Slipping for Decades"
+        "in Netflix’s New 6-Episode Psychological Thriller",
+        "at the Center of France’s Election",
+        "for Season 2 – Watch Trailer"
       ]
     },
     {
-      "section": "Science",
+      "section": "Business",
       "outlet": "Google News",
-      "date": "Dec 31",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWhMNGg1T2pqQkQyRC1McE4wSTlQWExFUnBncDU0RWRUVl9KeERXOU8tRVFLak9XUk5ydjljLXVzOTNJYnN1Vm5wU0lBR0N2M3AzbzNrZGtORV9qS1B5VUJRTUFlNXJPVS1aWHdwLUhmaEZzLW9ZTWZ6amk4c0pUWUpkd2taSkFkQWwtc1c0Tld2WFNmYWJWSjduVUtOOU43N3E5Tl9WZG9qbm50VVhQTzgwQ0dxYW1fVWROa2dVVVdVR25HczdoWXEwNDJRSllJSzZKSFlvLUYtVTVEOHMwcA?oc=5",
-      "lead": "8 leading scientists leaving overseas posts",
-      "rest": "for China's newly established universities - VnExpress International",
+      "date": "Jan 1",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXM3WXR5TVZGMnhMYTVwWHNwZno0a1RoUkFyNjBKMGM5QWt2NHRyemdLdENaaXFiVXNtOVN3b1NIaDhFcEJjTm1NVDhUYnpOQ1NTNV9CVW91TXM1cG1rMGl0ak5rRHdEZ0FhZDFRcTN0WExGRW9WN3pPdmZ2THROcVlKQml4bGxmM2lZVmR6YXJzQUo1cTVmMGxCS0dKcHFwRWtTLUI5MG9OZ05i?oc=5",
+      "lead": "JetBlue landing issue prompts ground stop",
+      "rest": "at FLL; passenger shares experience - WPEC",
       "decoys": [
-        "to leave Cuba at New Year's Eve bash",
-        "in US history in powerful NYE video message",
-        "to get stranded Americans out - The Independent"
+        "into rocket fuel for future lunar missions",
+        "after Trump strikes to rally against U.S.",
+        "into an Apple Watch at the gym"
       ]
     },
     {
-      "section": "Health",
-      "outlet": "Usa Today",
-      "date": "Dec 31",
-      "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/31/bengals-s-bryan-cook-wont-return-against-baltimore/93444954007/",
-      "lead": "Bryan Cook suffers concussion",
-      "rest": "in Week 17",
+      "section": "Tech",
+      "outlet": "Digg",
+      "date": "Jan 1",
+      "url": "https://digg.com/ai/em45sxga",
+      "lead": "The Rumpus removed works by nine authors",
+      "rest": "accused of AI use, New York Times reports",
       "decoys": [
-        "by January 8",
-        "at UC Davis",
-        "to lose weight"
-      ]
-    },
-    {
-      "section": "World",
-      "outlet": "Cnn",
-      "date": "Dec 31",
-      "url": "https://www.cnn.com/2026/12/31/us/video/patti-labelle-new-album-new-years-eve-anderson-cooper-andy-cohen-full-digvid",
-      "lead": "Patti LaBelle describes the excitement",
-      "rest": "of making a new album",
-      "decoys": [
-        "shelter-in-place order issued for residents",
-        "It switches on sweetness anyway.",
-        "Massachusetts lawmakers traveled the world"
+        "so I started building an engine from scratch",
+        "travel advisory to Level 4, ‘do not travel.’",
+        "could bring apartment complex to South Wilson Avenue"
       ]
     },
     {
       "section": "Science",
-      "outlet": "The Hollywood Reporter",
-      "date": "Dec 31",
-      "url": "https://www.hollywoodreporter.com/news/general-news/pangram-ai-tool-race-tuhin-chakrabarty-roxane-gay-1236787991/",
-      "lead": "The Year of Pangram",
-      "rest": "and the Researcher Who Made It So",
+      "outlet": "Coin Market Cap",
+      "date": "Jan 1",
+      "url": "https://coinmarketcap.com/top-stories/6b3822944926ba39ffb0f8ac/",
+      "lead": "TAO at $146.31 Crosses an",
+      "rest": "Arithmetic Price Level in CMC Data",
       "decoys": [
-        "from JSON with HTML, CSS, and Playwright",
-        "and Turnover in Focus in CMC Data",
-        "but Troops Still Don't Know How Much"
+        "Businesses Are Putting Up a Fight.",
+        "Deranged War Hours Before Taking Power",
+        "Saved the Hero More Than Once"
       ]
     },
     {
-      "section": "Health",
-      "outlet": "Kansas City Star",
-      "date": "Dec 31",
-      "url": "https://www.kansascity.com/living/article318816509.html",
-      "lead": "Hearing Loss, Tinnitus and Vertigo Show Up Often",
-      "rest": "in Breast Cancer Survivorship Data",
+      "section": "Sports",
+      "outlet": "Yahoo! News",
+      "date": "Jan 1",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-analyst-believes-book-carolina-045236766.html",
+      "lead": "NFL Analyst Believes the 'Book is Out'",
+      "rest": "on Carolina Panthers' Offense",
       "decoys": [
-        "From Inside Cuban Government: Officials",
-        "in 2026 on Chip Boom",
-        "on CNN’s New Year’s Eve Live"
+        "With Lifetime Cigarette Ban",
+        "in My Own Prompt",
+        "to Enter Transfer Portal"
       ]
     },
     {
-      "section": "World",
-      "outlet": "Wsj",
-      "date": "Dec 31",
-      "url": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=rss_worldnews",
-      "lead": "The Toll of China’s Real-Estate Crisis,",
-      "rest": "Told by Homeowners on the Ground",
+      "section": "Entertainment",
+      "outlet": "Comic Book",
+      "date": "Jan 1",
+      "url": "https://comicbook.com/anime/news/legendary-anime-reboot-confirms-new-streaming-home-date-for-season-2-watch-trailer/",
+      "lead": "Legendary Anime Reboot Confirms New Streaming Home & Date",
+      "rest": "for Season 2 – Watch Trailer",
       "decoys": [
-        "Intervention Has Been Slipping for Decades",
-        "Members List Is Not a Revocation",
-        "We’ve Forgotten How to End Them."
+        "From Iran, Reserves Right to Respond",
+        "at the Center of France’s Election",
+        "in Netflix’s New 6-Episode Psychological Thriller"
+      ]
+    },
+    {
+      "section": "Top story",
+      "outlet": "New York Post",
+      "date": "Jan 1",
+      "url": "https://nypost.com/2027/01/01/world-news/israeli-pm-eisenkot-warns-iran-offensive-could-be-prolonged/",
+      "lead": "Israeli PM Eisenkot warns Iran offensive could be prolonged:",
+      "rest": "‘The time has come’",
+      "decoys": [
+        "a news conference Saturday morning.",
+        "withhold funding over war.",
+        "to help train Optimus"
       ]
     }
   ]
